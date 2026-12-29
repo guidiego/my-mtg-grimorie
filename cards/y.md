@@ -8,28 +8,28 @@
 
 1 owned
 
-- 1x DMU 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L512)
+- 1x DMU 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L507)
 
 ## Yavimaya Sapherd
 
 1 owned
 
-- 1x DOM 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L675)
+- 1x DOM 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L670)
 
 ## Yedora, Grave Gardener
 
 1 owned
 
-- 1x DSC 209 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L718)
+- 1x DSC 209 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L713)
 
 ## Yoshimaru, Scrappy Stray
 
 1 owned
 
-- 1x FRA 269 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L550)
+- 1x FRA 269 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L545)
 
 ## Yuyan Archers
 
 3 owned
 
-- 3x TLA 161 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L272)
+- 3x TLA 161 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L267)

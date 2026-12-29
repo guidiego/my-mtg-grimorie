@@ -8,63 +8,63 @@
 
 1 owned
 
-- 1x PIP 53 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L69)
+- 1x PIP 53 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L66)
 
 ## Act of Treason
 
 4 owned
 
-- 1x JMP 289 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L155)
-- 1x M19 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L154)
-- 2x M20 124 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L285)
+- 1x JMP 289 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L152)
+- 1x M19 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L151)
+- 2x M20 124 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L280)
 
 ## Adaptive Sporesinger
 
 1 owned
 
-- 1x ONE 157 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L637)
+- 1x ONE 157 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L632)
 
 ## Affectionate Indrik
 
 1 owned
 
-- 1x FDN 211 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L728)
+- 1x FDN 211 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L723)
 
 ## Ahn-Crop Invader
 
 3 owned
 
-- 3x WAR 113 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L284)
+- 3x WAR 113 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L279)
 
 ## Ainok Artillerist
 
 1 owned
 
-- 1x DTK 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L638)
+- 1x DTK 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L633)
 
 ## Ainok Wayfarer
 
 4 owned
 
-- 4x TDM 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L589)
+- 4x TDM 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L584)
 
 ## Akki Blizzard-Herder
 
 1 owned
 
-- 1x BOK 91 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L68)
+- 1x BOK 91 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L65)
 
 ## Akki Drillmaster
 
 2 owned
 
-- 2x SOK 92 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L286)
+- 2x SOK 92 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L281)
 
 ## Akki Ember-Keeper
 
 2 owned
 
-- 2x NEO 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L235)
+- 2x NEO 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L231)
 
 ## Akki War Paint
 
@@ -76,43 +76,43 @@
 
 1 owned
 
-- 1x DFT 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L710)
+- 1x DFT 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L705)
 
 ## Alania's Pathmaker
 
 5 owned
 
-- 5x BLB 123 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L420)
+- 5x BLB 123 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L415)
 
 ## Almighty Brushwagg
 
 4 owned
 
-- 4x IKO 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L574)
+- 4x IKO 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L569)
 
 ## Ambush Viper
 
 1 owned
 
-- 1x CMR 213 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L500)
+- 1x CMR 213 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L495)
 
 ## Ambush Wolf
 
 4 owned
 
-- 4x FDN 98 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L755)
+- 4x FDN 98 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L750)
 
 ## Ana Battlemage
 
 1 owned
 
-- 1x PLC 124 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L627)
+- 1x PLC 124 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L622)
 
 ## Ancestors' Aid
 
 1 owned
 
-- 1x LCI 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L73)
+- 1x LCI 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L70)
 
 ## Ancestral Anger
 
@@ -125,71 +125,71 @@
 
 2 owned
 
-- 2x OTJ 153 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L575)
+- 2x OTJ 153 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L570)
 
 ## Anthropede
 
 4 owned
 
-- 4x DSK 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L790)
+- 4x DSK 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L785)
 
 ## Apothecary Stomper
 
 3 owned
 
-- 3x FDN 99 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L830)
+- 3x FDN 99 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L825)
 
 ## Arc Trail
 
 1 owned
 
-- 1x PCA 39 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L70)
+- 1x PCA 39 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L67)
 
 ## Arena Trickster
 
 1 owned
 
-- 1x THB 126 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L337)
+- 1x THB 126 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L332)
 
 ## Arlinn's Wolf
 
 3 owned
 
-- 3x WAR 151 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L754)
+- 3x WAR 151 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L749)
 
 ## Arms Dealer
 
 1 owned
 
-- 1x MMQ 172 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L156)
+- 1x MMQ 172 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L153)
 
 ## Atmospheric Greenhouse
 
 1 owned
 
-- 1x EOE 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L709)
+- 1x EOE 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L704)
 
 ## Attercop
 
 8 owned
 
-- 8x HOB 116 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L621)
+- 8x HOB 116 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L616)
 
 ## Avalanche Riders
 
 2 owned
 
-- 1x TSB 55 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L336)
-- 1x WC00 jk74 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L335)
+- 1x TSB 55 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L331)
+- 1x WC00 jk74 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L330)
 
 ## Axgard Cavalry
 
 1 owned
 
-- 1x FDN 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L72)
+- 1x FDN 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L69)
 
 ## Axiom Engraver
 
 1 owned
 
-- 1x ONE 120 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L71)
+- 1x ONE 120 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L68)

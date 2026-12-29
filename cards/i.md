@@ -8,92 +8,92 @@
 
 1 owned
 
-- 1x PIP 59 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L101)
+- 1x PIP 59 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L98)
 
 ## Icecave Crasher
 
 1 owned
 
-- 1x EOE 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L697)
+- 1x EOE 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L692)
 
 ## Ichorspit Basilisk
 
 1 owned
 
-- 1x ONE 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L656)
+- 1x ONE 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L651)
 
 ## Impossible Inferno
 
 2 owned
 
-- 2x DSK 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L462)
+- 2x DSK 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L457)
 
 ## Improvised Club
 
 1 owned
 
-- 1x HOC 197 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L105)
+- 1x HOC 197 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L102)
 
 ## In Thrall to the Pit
 
 1 owned
 
-- 1x DMU 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L353)
+- 1x DMU 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L348)
 
 ## Incinerate
 
 2 owned
 
-- 1x ICE 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L100)
-- 1x MIR 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L99)
+- 1x ICE 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L97)
+- 1x MIR 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L96)
 
 ## Incinerating Blast
 
 2 owned
 
-- 2x FDN 90 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L461)
+- 2x FDN 90 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L456)
 
 ## Incite Hysteria
 
 1 owned
 
-- 1x RAV 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L140)
+- 1x RAV 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L137)
 
 ## Incite War
 
 1 owned
 
-- 1x MRD 96 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L150)
+- 1x MRD 96 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L147)
 
 ## Infernal Phantom
 
 2 owned
 
-- 2x DSK 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L434)
+- 2x DSK 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L429)
 
 ## Infirmary Healer // Stream of Life
 
 1 owned
 
-- 1x SOS 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L549)
+- 1x SOS 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L544)
 
 ## Inner Struggle
 
 1 owned
 
-- 1x SOI 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L355)
+- 1x SOI 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L350)
 
 ## Inordinate Rage
 
 1 owned
 
-- 1x ZNR 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L102)
+- 1x ZNR 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L99)
 
 ## Inspired Tethermage
 
 2 owned
 
-- 2x FRA 109 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L751)
+- 2x FRA 109 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L746)
 
 ## Inspiring Call
 
@@ -105,65 +105,65 @@
 
 1 owned
 
-- 1x OTJ 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L533)
+- 1x OTJ 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L528)
 
 ## Intrepid Tenderfoot
 
 2 owned
 
-- 2x EOE 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L606)
+- 2x EOE 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L601)
 
 ## Invading Manticore
 
 3 owned
 
-- 3x WAR 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L470)
+- 3x WAR 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L465)
 
 ## Involuntary Employment
 
 5 owned
 
-- 2x FDN 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L435)
-- 3x SNC 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L433)
+- 2x FDN 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L430)
+- 3x SNC 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L428)
 
 ## Iroas's Blessing
 
 1 owned
 
-- 1x THB 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L354)
+- 1x THB 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L349)
 
 ## Iroh's Demonstration
 
 1 owned
 
-- 1x TLA 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L104)
+- 1x TLA 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L101)
 
 ## Iron Fist, Living Weapon
 
 2 owned
 
-- 2x MSH 138 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L280)
+- 2x MSH 138 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L275)
 
 ## Iron Hills Stalwart
 
 3 owned
 
-- 3x HOB 102 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L453)
+- 3x HOB 102 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L448)
 
 ## Ironhoof Boar
 
 2 owned
 
-- 2x NEO 148 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L469)
+- 2x NEO 148 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L464)
 
 ## Ironshell Beetle
 
 1 owned
 
-- 1x GRN 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L554)
+- 1x GRN 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L549)
 
 ## Item Shopkeep
 
 1 owned
 
-- 1x FIN 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L103)
+- 1x FIN 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L100)

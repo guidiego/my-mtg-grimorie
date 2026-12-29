@@ -8,7 +8,7 @@
 
 1 owned
 
-- 1x DDL 22 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L58)
+- 1x DDL 22 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L56)
 
 ## Malevolent Rumble
 
@@ -20,19 +20,19 @@
 
 1 owned
 
-- 1x TMT 94 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L53)
+- 1x TMT 94 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L51)
 
 ## Manifest Dread
 
 4 owned
 
-- 4x DSK 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L601)
+- 4x DSK 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L596)
 
 ## Mark of Mutiny
 
 1 owned
 
-- 1x M13 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L187)
+- 1x M13 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L184)
 
 ## Mark of Sakiko
 
@@ -44,13 +44,13 @@
 
 1 owned
 
-- 1x MSC 549 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L371)
+- 1x MSC 549 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L366)
 
 ## Massive Raid
 
 1 owned
 
-- 1x GTC 100 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L189)
+- 1x GTC 100 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L186)
 
 ## Maximize Velocity
 
@@ -62,178 +62,178 @@
 
 1 owned
 
-- 1x ONE 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L662)
+- 1x ONE 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L657)
 
 ## Meltstrider's Gear
 
 2 owned
 
-- 2x EOE 198 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L570)
+- 2x EOE 198 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L565)
 
 ## Memorial Team Leader
 
 1 owned
 
-- 1x EOE 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L356)
+- 1x EOE 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L351)
 
 ## Meteoric Mace
 
 1 owned
 
-- 1x MH3 283 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L414)
+- 1x MH3 283 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L409)
 
 ## Meticulous Artisan
 
 2 owned
 
-- 2x TDM 112 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L438)
+- 2x TDM 112 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L433)
 
 ## Midnight Tilling
 
 1 owned
 
-- 1x ECL 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L517)
+- 1x ECL 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L512)
 
 ## Might of the Meek
 
 2 owned
 
-- 2x BLB 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L219)
+- 2x BLB 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L216)
 
 ## Migrating Ketradon
 
 3 owned
 
-- 3x DFT 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L835)
+- 3x DFT 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L830)
 
 ## Migratory Greathorn
 
 4 owned
 
-- 4x IKO 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L801)
+- 4x IKO 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L796)
 
 ## Mild-Mannered Librarian
 
 1 owned
 
-- 1x J22 41 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L482)
+- 1x J22 41 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L477)
 
 ## Mineshaft Spider
 
 1 owned
 
-- 1x LCI 202 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L699)
+- 1x LCI 202 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L694)
 
 ## Mister Hyde, Monster Within
 
 1 owned
 
-- 1x MSH 176 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L629)
+- 1x MSH 176 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L624)
 
 ## Misty Knight, Hero for Hire
 
 1 owned
 
-- 1x MSH 145 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L62)
+- 1x MSH 145 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L59)
 
 ## Misty Mountains Raider
 
 1 owned
 
-- 1x HOB 105 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L369)
+- 1x HOB 105 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L364)
 
 ## Mogg War Marshal
 
 2 owned
 
-- 2x DD1 45 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L251)
+- 2x DD1 45 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L246)
 
 ## Moldering Gym // Weight Room
 
 6 owned
 
-- 6x DSK 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L776)
+- 6x DSK 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L771)
 
 ## Molt Tender
 
 1 owned
 
-- 1x DFT 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L481)
+- 1x DFT 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L476)
 
 ## Molten Exhale
 
 2 owned
 
-- 2x TDM 113 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L250)
+- 2x TDM 113 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L245)
 
 ## Molten Monstrosity
 
 2 owned
 
-- 2x DMU 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L472)
+- 2x DMU 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L467)
 
 ## Molten Rain
 
 1 owned
 
-- 1x MRD 101 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L188)
+- 1x MRD 101 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L185)
 
 ## Molten Rebuke
 
 1 owned
 
-- 1x ONE 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L394)
+- 1x ONE 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L389)
 
 ## Mona Lisa, Science Geek
 
 1 owned
 
-- 1x TMT 123 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L661)
+- 1x TMT 123 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L656)
 
 ## Mongoose Lizard
 
 5 owned
 
-- 5x TLA 148 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L466)
+- 5x TLA 148 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L461)
 
 ## Monstrous Emergence
 
 2 owned
 
-- 2x DSK 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L602)
+- 2x DSK 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L597)
 
 ## Mosscoat Goriak
 
 4 owned
 
-- 4x IKO 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L777)
+- 4x IKO 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L772)
 
 ## Most Valuable Slayer
 
 4 owned
 
-- 4x DSK 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L437)
+- 4x DSK 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L432)
 
 ## Mouser Attack!
 
 1 owned
 
-- 1x TMT 95 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L109)
+- 1x TMT 95 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L106)
 
 ## Mouser Foundry
 
 1 owned
 
-- 1x TMT 96 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L54)
+- 1x TMT 96 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L52)
 
 ## Mowu, Loyal Companion
 
 1 owned
 
-- 1x J25 79 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L700)
+- 1x J25 79 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L695)
 
 ## Mutant Chain Reaction
 
 2 owned
 
-- 2x TMT 125 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L775)
+- 2x TMT 125 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L770)

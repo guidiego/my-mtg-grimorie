@@ -8,25 +8,25 @@
 
 1 owned
 
-- 1x BLB 394 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L556)
+- 1x BLB 394 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L551)
 
 ## Rabid Gnaw
 
 1 owned
 
-- 1x BLB 147 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L50)
+- 1x BLB 147 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L48)
 
 ## Ragamuffin Raptor
 
 2 owned
 
-- 2x TMT 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L819)
+- 2x TMT 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L814)
 
 ## Ragged Playmate
 
 2 owned
 
-- 2x DSK 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L256)
+- 2x DSK 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L251)
 
 ## Ragged Short Spear
 
@@ -44,25 +44,25 @@
 
 2 owned
 
-- 2x FDN 543 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L308)
+- 2x FDN 543 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L303)
 
 ## Rain of Rust
 
 1 owned
 
-- 1x 5DN 76 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L398)
+- 1x 5DN 76 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L393)
 
 ## Rakdos Pit Dragon
 
 2 owned
 
-- 2x JVC 44 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L445)
+- 2x JVC 44 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L440)
 
 ## Raking Claws
 
 4 owned
 
-- 4x IKO 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L257)
+- 4x IKO 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L252)
 
 ## Rally at the Hornburg
 
@@ -74,245 +74,245 @@
 
 2 owned
 
-- 2x SPE 16 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L275)
+- 2x SPE 16 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L270)
 
 ## Rampaging Cyclops
 
 1 owned
 
-- 1x DOM 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L361)
+- 1x DOM 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L356)
 
 ## Rampaging Soulrager
 
 2 owned
 
-- 2x DSK 151 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L310)
+- 2x DSK 151 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L305)
 
 ## Random Encounter
 
 1 owned
 
-- 1x FIN 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L417)
+- 1x FIN 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L412)
 
 ## Rapid Rescue
 
 2 owned
 
-- 2x MSH 181 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L579)
+- 2x MSH 181 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L574)
 
 ## Raucous Audience
 
 3 owned
 
-- 3x TLA 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L615)
+- 3x TLA 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L610)
 
 ## Razorkin Hordecaller
 
 1 owned
 
-- 1x DSK 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L397)
+- 1x DSK 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L392)
 
 ## Rearing Embermare
 
 1 owned
 
-- 1x SOS 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L373)
+- 1x SOS 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L368)
 
 ## Rebellious Captives
 
 4 owned
 
-- 4x TLA 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L614)
+- 4x TLA 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L609)
 
 ## Reckless Velocitaur
 
 1 owned
 
-- 1x DFT 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L360)
+- 1x DFT 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L355)
 
 ## Red Mage's Rapier
 
 2 owned
 
-- 2x FIN 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L255)
+- 2x FIN 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L250)
 
 ## Reiterating Bolt
 
 1 owned
 
-- 1x MH3 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L113)
+- 1x MH3 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L110)
 
 ## Reptilian Recruiter
 
 1 owned
 
-- 1x BLB 149 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L396)
+- 1x BLB 149 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L391)
 
 ## Repulsor Blast
 
 1 owned
 
-- 1x MSH 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L333)
+- 1x MSH 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L328)
 
 ## Rescue Leopard
 
 2 owned
 
-- 2x TDM 116 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L311)
+- 2x TDM 116 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L306)
 
 ## Return to Nature
 
 1 owned
 
-- 1x AFC 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L539)
+- 1x AFC 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L534)
 
 ## Reverberating Summons
 
 1 owned
 
-- 1x TDM 117 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L112)
+- 1x TDM 117 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L109)
 
 ## Rig for War
 
 1 owned
 
-- 1x EOE 156 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L114)
+- 1x EOE 156 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L111)
 
 ## Ripchain Razorkin
 
 2 owned
 
-- 2x DSK 154 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L446)
+- 2x DSK 154 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L441)
 
 ## Rivals' Duel
 
 1 owned
 
-- 1x MOR 99 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L359)
+- 1x MOR 99 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L354)
 
 ## Road Rage
 
 2 owned
 
-- 2x DFT 145 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L222)
+- 2x DFT 145 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L219)
 
 ## Roar of the Wurm
 
 1 owned
 
-- 1x EMA 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L738)
+- 1x EMA 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L733)
 
 ## Rock Soldiers
 
 1 owned
 
-- 1x TMT 107 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L362)
+- 1x TMT 107 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L357)
 
 ## Rocksteady, Crash Courser
 
 1 owned
 
-- 1x TMT 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L745)
+- 1x TMT 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L740)
 
 ## Rocky Rebuke
 
 3 owned
 
-- 3x TLA 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L612)
+- 3x TLA 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L607)
 
 ## Rodeo Pyromancers
 
 2 owned
 
-- 2x OTJ 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L444)
+- 2x OTJ 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L439)
 
 ## Rootwise Survivor
 
 2 owned
 
-- 2x DSK 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L818)
+- 2x DSK 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L813)
 
 ## Rough Rhino Cavalry
 
 3 owned
 
-- 3x TLA 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L464)
+- 3x TLA 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L459)
 
 ## Roughshod Duo
 
 3 owned
 
-- 3x BLB 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L309)
+- 3x BLB 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L304)
 
 ## Roving Actuator
 
 2 owned
 
-- 2x EOE 157 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L443)
+- 2x EOE 157 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L438)
 
 ## Rubblebelt Braggart
 
 1 owned
 
-- 1x MKM 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L399)
+- 1x MKM 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L394)
 
 ## Rubblebelt Recluse
 
 1 owned
 
-- 1x M20 334 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L370)
+- 1x M20 334 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L365)
 
 ## Rumbling Rockslide
 
 4 owned
 
-- 4x IKO 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L441)
+- 4x IKO 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L436)
 
 ## Rummaging Goblin
 
 2 owned
 
-- 1x CMR 198 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L193)
-- 1x XLN 160 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L194)
+- 1x CMR 198 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L190)
+- 1x XLN 160 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L191)
 
 ## Run Over
 
 2 owned
 
-- 2x DFT 179 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L617)
+- 2x DFT 179 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L612)
 
 ## Runebound Wolf
 
 1 owned
 
-- 1x INR 168 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L115)
+- 1x INR 168 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L112)
 
 ## Rust Goliath
 
 2 owned
 
-- 2x BRO 204 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L837)
+- 2x BRO 204 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L832)
 
 ## Rust-Shield Rampager
 
 1 owned
 
-- 1x BLB 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L703)
+- 1x BLB 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L698)
 
 ## Rustvine Cultivator
 
 2 owned
 
-- 2x ONE 295 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L568)
+- 2x ONE 295 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L563)
 
 ## Ruthless Predation
 
 1 owned
 
-- 1x ONE 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L540)
+- 1x ONE 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L535)
 
 ## Rydia's Return
 
 1 owned
 
-- 1x FIN 198 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L721)
+- 1x FIN 198 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L716)

@@ -1,9 +1,9 @@
 {
   "format": "grimoire/1",
   "name": "my-mtg-grimorie",
-  "revision": 9,
-  "digest": "sha256:cfeb9148457ee8eada6d42abf541c73b7b49ed1c9128176e59871c587197baf8",
-  "updated_at": "2026-12-29T19:08:40+00:00",
+  "revision": 10,
+  "digest": "sha256:652e24287ce70c9c748c51b7df008a214549ea41946faff558819c68e454d215",
+  "updated_at": "2026-12-29T20:28:17+00:00",
   "history": [
     "sha256:2463409be6e297d77abc0047997c0b68cdac73b483cc7026e80110f0c45f6553",
     "sha256:eae2b5ac7ece24f1aaef56eaf7c1833577b6f59f012ba9605eb93692c958d4af",
@@ -12,7 +12,8 @@
     "sha256:fef81780cd436ef83c4b184742ded2b71a565c0dc5295114de6aade95cc864e8",
     "sha256:6e9b527722814570d42b123a405cb05c90a0e6ce517e4607722a358604489274",
     "sha256:acc8cba92a2f6659e9e5f30a508cd2f7100013bf976a8a344993bf90a97597f4",
-    "sha256:1df30dddc0154425dc51cb4c5076a819233fabef634964267ab24e86bc9bd179"
+    "sha256:1df30dddc0154425dc51cb4c5076a819233fabef634964267ab24e86bc9bd179",
+    "sha256:cfeb9148457ee8eada6d42abf541c73b7b49ed1c9128176e59871c587197baf8"
   ],
   "containers": [
     {
@@ -609,6 +610,56 @@
           "number": "84",
           "condition": "NM",
           "scryfall_id": "759522b6-264c-4a02-ad0a-e767e20f0ab1"
+        },
+        {
+          "qty": 1,
+          "name": "Goblin Cratermaker",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ltc",
+          "number": "218",
+          "condition": "NM",
+          "scryfall_id": "88670dcc-715e-4570-8b0c-f4772a2c99e2"
+        },
+        {
+          "qty": 1,
+          "name": "Lightning Strike",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "136",
+          "condition": "NM",
+          "scryfall_id": "30077b49-b825-4dbb-a0c7-f3992f647df0"
+        },
+        {
+          "qty": 1,
+          "name": "Lightning Strike",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "142",
+          "condition": "NM",
+          "scryfall_id": "88b13bc0-da54-4c3b-917c-7c8345a329f5"
+        },
+        {
+          "qty": 3,
+          "name": "Lightning Strike",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "146",
+          "condition": "NM",
+          "scryfall_id": "5787b0e0-9469-4a6d-8b81-c992628e28c0"
+        },
+        {
+          "qty": 2,
+          "name": "Firebrand Archer",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "196",
+          "condition": "NM",
+          "scryfall_id": "fe0312f1-4c98-4b7f-8a34-0059ea80edef"
         }
       ]
     },
@@ -1029,16 +1080,6 @@
         },
         {
           "qty": 1,
-          "name": "Goblin Cratermaker",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "ltc",
-          "number": "218",
-          "condition": "NM",
-          "scryfall_id": "88670dcc-715e-4570-8b0c-f4772a2c99e2"
-        },
-        {
-          "qty": 1,
           "name": "Devoted Duelist",
           "finish": "nonfoil",
           "lang": "en",
@@ -1046,16 +1087,6 @@
           "number": "104",
           "condition": "NM",
           "scryfall_id": "bbf9c673-37b4-48ed-a9ea-13f8e3e6c47b"
-        },
-        {
-          "qty": 1,
-          "name": "Lightning Strike",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "dft",
-          "number": "136",
-          "condition": "NM",
-          "scryfall_id": "30077b49-b825-4dbb-a0c7-f3992f647df0"
         },
         {
           "qty": 1,
@@ -1176,16 +1207,6 @@
           "number": "107",
           "condition": "NM",
           "scryfall_id": "ea174cea-40e5-424e-9734-e39aae6c6b17"
-        },
-        {
-          "qty": 1,
-          "name": "Lightning Strike",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "msh",
-          "number": "142",
-          "condition": "NM",
-          "scryfall_id": "88b13bc0-da54-4c3b-917c-7c8345a329f5"
         },
         {
           "qty": 1,
@@ -2859,16 +2880,6 @@
         },
         {
           "qty": 3,
-          "name": "Lightning Strike",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "tla",
-          "number": "146",
-          "condition": "NM",
-          "scryfall_id": "5787b0e0-9469-4a6d-8b81-c992628e28c0"
-        },
-        {
-          "qty": 3,
           "name": "Goblin-town Flunkies",
           "finish": "nonfoil",
           "lang": "en",
@@ -2986,16 +2997,6 @@
           "number": "171",
           "condition": "NM",
           "scryfall_id": "fb7bff44-36e1-4855-aa2d-5c7bd6bf6f10"
-        },
-        {
-          "qty": 2,
-          "name": "Firebrand Archer",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "fdn",
-          "number": "196",
-          "condition": "NM",
-          "scryfall_id": "fe0312f1-4c98-4b7f-8a34-0059ea80edef"
         },
         {
           "qty": 2,

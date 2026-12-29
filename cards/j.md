@@ -14,28 +14,28 @@
 
 1 owned
 
-- 1x TMT 93 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L142)
+- 1x TMT 93 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L139)
 
 ## Jeskai Devotee
 
 2 owned
 
-- 2x TDM 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L248)
+- 2x TDM 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L243)
 
 ## Jessica Jones, Private Eye
 
 1 owned
 
-- 1x MSH 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L145)
+- 1x MSH 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L142)
 
 ## Jibbirik Omnivore
 
 3 owned
 
-- 3x DFT 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L604)
+- 3x DFT 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L599)
 
 ## Jukai Trainee
 
 1 owned
 
-- 1x NEO 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L531)
+- 1x NEO 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L526)
