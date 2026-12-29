@@ -14,7 +14,7 @@
 
 2 owned
 
-- 2x DSK 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L776)
+- 2x DSK 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L775)
 
 ## Undercover Skrull
 

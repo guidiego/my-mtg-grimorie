@@ -32,7 +32,7 @@
 
 2 owned
 
-- 2x FDN 108 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L810)
+- 2x FDN 108 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L809)
 
 ## Neonate's Rush
 

@@ -38,7 +38,7 @@
 
 1 owned
 
-- 1x NEO 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L689)
+- 1x NEO 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L688)
 
 ## Haste Magic
 
@@ -56,7 +56,7 @@
 
 1 owned
 
-- 1x DFT 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L687)
+- 1x DFT 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L686)
 
 ## Hazardous Blast
 
@@ -68,7 +68,7 @@
 
 2 owned
 
-- 2x BLB 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L763)
+- 2x BLB 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L762)
 
 ## Healing Leaves
 
@@ -80,7 +80,7 @@
 
 2 owned
 
-- 2x BLB 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L764)
+- 2x BLB 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L763)
 
 ## Heartfire Immolator
 
@@ -176,25 +176,25 @@
 
 1 owned
 
-- 1x BRO 186 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L688)
+- 1x BRO 186 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L687)
 
 ## Honey Mammoth
 
 4 owned
 
-- 4x IKO 158 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L827)
+- 4x IKO 158 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L826)
 
 ## Honored Dreyleader
 
 2 owned
 
-- 2x BLB 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L765)
+- 2x BLB 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L764)
 
 ## Hooting Mandrills
 
 1 owned
 
-- 1x UMA 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L727)
+- 1x UMA 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L726)
 
 ## Horned Sliver
 
@@ -284,4 +284,4 @@
 
 2 owned
 
-- 2x THB 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L762)
+- 2x THB 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L761)

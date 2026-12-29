@@ -20,7 +20,7 @@
 
 1 owned
 
-- 1x FIN 211 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L701)
+- 1x FIN 211 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L700)
 
 ## Vaultguard Trooper
 
@@ -32,7 +32,7 @@
 
 3 owned
 
-- 2x DFT 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L778)
+- 2x DFT 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L777)
 - 1x DFT 318 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L666)
 
 ## Vengeful Possession
@@ -45,7 +45,7 @@
 
 1 owned
 
-- 1x ONE 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L708)
+- 1x ONE 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L707)
 
 ## Venomsac Lagac
 
@@ -57,7 +57,7 @@
 
 1 owned
 
-- 1x TMT 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L710)
+- 1x TMT 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L709)
 
 ## Vessel of Volatility
 
@@ -87,7 +87,7 @@
 
 2 owned
 
-- 2x INR 224 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L777)
+- 2x INR 224 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L776)
 
 ## Virulent Sliver
 
@@ -111,7 +111,7 @@
 
 1 owned
 
-- 1x SNC 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L709)
+- 1x SNC 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L708)
 
 ## Voidpouncer
 
@@ -154,7 +154,7 @@
 
 2 owned
 
-- 2x THB 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L801)
+- 2x THB 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L800)
 
 ## Vulshok Berserker
 

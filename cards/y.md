@@ -20,7 +20,7 @@
 
 1 owned
 
-- 1x DSC 209 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L711)
+- 1x DSC 209 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L710)
 
 ## Yoshimaru, Scrappy Stray
 

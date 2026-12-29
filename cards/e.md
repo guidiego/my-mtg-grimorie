@@ -8,7 +8,7 @@
 
 2 owned
 
-- 2x FDN 102 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L758)
+- 2x FDN 102 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L757)
 
 ## Eardrum Rattler
 
@@ -20,25 +20,25 @@
 
 2 owned
 
-- 2x TLA 176 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L789)
+- 2x TLA 176 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L788)
 
 ## Earthrumbler
 
 1 owned
 
-- 1x DFT 160 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L684)
+- 1x DFT 160 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L683)
 
 ## Edgar, Moonlit Sovereign
 
 2 owned
 
-- 2x FRA 257 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L819)
+- 2x FRA 257 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L818)
 
 ## Efflorescence
 
 2 owned
 
-- 2x SOS 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L745)
+- 2x SOS 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L744)
 
 ## Eldrazi Repurposer
 
@@ -68,19 +68,19 @@
 
 1 owned
 
-- 1x DMU 161 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L705)
+- 1x DMU 161 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L704)
 
 ## Elfsworn Giant
 
 2 owned
 
-- 2x FDN 103 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L804)
+- 2x FDN 103 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L803)
 
 ## Elvish Regrower
 
 2 owned
 
-- 2x FDN 104 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L782)
+- 2x FDN 104 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L781)
 
 ## Ember Weaver
 
@@ -92,7 +92,7 @@
 
 1 owned
 
-- 1x TDM 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L683)
+- 1x TDM 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L682)
 
 ## Endrider Catalyzer
 
@@ -152,7 +152,7 @@
 
 4 owned
 
-- 4x IKO 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L757)
+- 4x IKO 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L756)
 
 ## Experimental Synthesizer
 

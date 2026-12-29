@@ -14,7 +14,7 @@
 
 1 owned
 
-- 1x EOE 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L690)
+- 1x EOE 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L689)
 
 ## Ichorspit Basilisk
 
@@ -93,7 +93,7 @@
 
 2 owned
 
-- 2x FRA 109 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L744)
+- 2x FRA 109 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L743)
 
 ## Inspiring Call
 

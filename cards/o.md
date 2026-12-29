@@ -14,13 +14,13 @@
 
 1 owned
 
-- 1x ONE 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L713)
+- 1x ONE 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L712)
 
 ## Old Fat Spider
 
 3 owned
 
-- 3x HOB 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L821)
+- 3x HOB 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L820)
 
 ## Old Hob, Alleycat Blues
 
@@ -62,7 +62,7 @@
 
 5 owned
 
-- 5x HOB 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L780)
+- 5x HOB 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L779)
 
 ## Origin of Metalbending
 
@@ -80,7 +80,7 @@
 
 3 owned
 
-- 3x TLA 188 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L771)
+- 3x TLA 188 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L770)
 
 ## Outlaws' Fury
 

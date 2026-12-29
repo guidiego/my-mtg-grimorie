@@ -28,7 +28,7 @@
 
 1 owned
 
-- 1x FDN 211 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L721)
+- 1x FDN 211 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L720)
 
 ## Ahn-Crop Invader
 
@@ -76,7 +76,7 @@
 
 1 owned
 
-- 1x DFT 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L703)
+- 1x DFT 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L702)
 
 ## Alania's Pathmaker
 
@@ -100,7 +100,7 @@
 
 4 owned
 
-- 4x FDN 98 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L748)
+- 4x FDN 98 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L747)
 
 ## Ana Battlemage
 
@@ -131,13 +131,13 @@
 
 4 owned
 
-- 4x DSK 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L783)
+- 4x DSK 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L782)
 
 ## Apothecary Stomper
 
 3 owned
 
-- 3x FDN 99 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L823)
+- 3x FDN 99 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L822)
 
 ## Arc Trail
 
@@ -155,7 +155,7 @@
 
 3 owned
 
-- 3x WAR 151 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L747)
+- 3x WAR 151 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L746)
 
 ## Arms Dealer
 
@@ -167,7 +167,7 @@
 
 1 owned
 
-- 1x EOE 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L702)
+- 1x EOE 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L701)
 
 ## Attercop
 

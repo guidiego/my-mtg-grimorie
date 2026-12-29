@@ -44,13 +44,13 @@
 
 2 owned
 
-- 2x M19 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L803)
+- 2x M19 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L802)
 
 ## Defiant Survivor
 
 2 owned
 
-- 2x DSK 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L756)
+- 2x DSK 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L755)
 
 ## Demolish
 
@@ -74,13 +74,13 @@
 
 1 owned
 
-- 1x FIN 183 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L723)
+- 1x FIN 183 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L722)
 
 ## Diplomatic Relations
 
 2 owned
 
-- 2x EOE 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L755)
+- 2x EOE 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L754)
 
 ## Disintegrate
 
@@ -98,7 +98,7 @@
 
 1 owned
 
-- 1x MSH 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L720)
+- 1x MSH 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L719)
 
 ## Dori, Bearer of Friends
 
@@ -146,19 +146,19 @@
 
 2 owned
 
-- 2x EOE 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L788)
+- 2x EOE 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L787)
 
 ## Druid of the Spade
 
 3 owned
 
-- 3x BLB 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L741)
+- 3x BLB 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L740)
 
 ## Dusyut Earthcarver
 
 1 owned
 
-- 1x TDM 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L724)
+- 1x TDM 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L723)
 
 ## Dwarven Mauler
 
@@ -177,4 +177,4 @@
 
 1 owned
 
-- 1x FDN 217 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L682)
+- 1x FDN 217 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L70)

@@ -14,13 +14,13 @@
 
 1 owned
 
-- 1x EOE 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L728)
+- 1x EOE 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L727)
 
 ## Lattice-Blade Mantis
 
 1 owned
 
-- 1x ONE 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L691)
+- 1x ONE 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L690)
 
 ## Laughing Mad
 
@@ -76,7 +76,7 @@
 
 1 owned
 
-- 1x DMU 168 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L712)
+- 1x DMU 168 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L711)
 
 ## Lithobraking
 
@@ -88,7 +88,7 @@
 
 2 owned
 
-- 2x HOB 128 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L743)
+- 2x HOB 128 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L742)
 
 ## Living History
 
@@ -124,7 +124,7 @@
 
 2 owned
 
-- 2x FIN 192 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L767)
+- 2x FIN 192 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L766)
 
 ## Loxodon Surveyor
 

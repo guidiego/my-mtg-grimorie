@@ -8,7 +8,7 @@
 
 1 owned
 
-- 1x FDN 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L729)
+- 1x FDN 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L728)
 
 ## Quaketusk Boar
 
@@ -26,7 +26,7 @@
 
 1 owned
 
-- 1x LTR 183 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L730)
+- 1x LTR 183 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L729)
 
 ## Quicksilver, Pietro Maximoff
 

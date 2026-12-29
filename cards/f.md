@@ -21,7 +21,7 @@
 
 3 owned
 
-- 3x DFT 162 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L790)
+- 3x DFT 162 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L789)
 
 ## Fang of Shigeki
 
@@ -244,7 +244,7 @@
 
 1 owned
 
-- 1x TLA 179 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L725)
+- 1x TLA 179 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L724)
 
 ## Flourishing Bloom-Kin
 
@@ -268,13 +268,13 @@
 
 4 owned
 
-- 4x IKO 153 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L805)
+- 4x IKO 153 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L804)
 
 ## Foggy Swamp Vinebender
 
 2 owned
 
-- 2x TLA 180 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L791)
+- 2x TLA 180 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L790)
 
 ## Fomori Nomad
 
@@ -323,7 +323,7 @@
 
 2 owned
 
-- 2x DSK 179 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L759)
+- 2x DSK 179 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L758)
 
 ## Free from Flesh
 
@@ -390,13 +390,13 @@
 
 2 owned
 
-- 2x OTJ 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L806)
+- 2x OTJ 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L805)
 
 ## Fungal Colossus
 
 3 owned
 
-- 3x EOE 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L825)
+- 3x EOE 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L824)
 
 ## Furious Bellow
 

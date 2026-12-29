@@ -104,13 +104,13 @@
 
 3 owned
 
-- 3x DFT 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L828)
+- 3x DFT 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L827)
 
 ## Migratory Greathorn
 
 4 owned
 
-- 4x IKO 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L794)
+- 4x IKO 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L793)
 
 ## Mild-Mannered Librarian
 
@@ -122,7 +122,7 @@
 
 1 owned
 
-- 1x LCI 202 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L692)
+- 1x LCI 202 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L691)
 
 ## Mister Hyde, Monster Within
 
@@ -152,7 +152,7 @@
 
 6 owned
 
-- 6x DSK 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L769)
+- 6x DSK 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L768)
 
 ## Molt Tender
 
@@ -206,7 +206,7 @@
 
 4 owned
 
-- 4x IKO 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L770)
+- 4x IKO 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L769)
 
 ## Most Valuable Slayer
 
@@ -230,10 +230,10 @@
 
 1 owned
 
-- 1x J25 79 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L693)
+- 1x J25 79 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L692)
 
 ## Mutant Chain Reaction
 
 2 owned
 
-- 2x TMT 125 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L768)
+- 2x TMT 125 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L767)

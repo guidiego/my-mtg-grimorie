@@ -2,14 +2,14 @@
 
 # my-mtg-grimorie
 
-Revision 11 · format `grimoire/1` · [everything as one JSON file](collection.json)
+Revision 12 · format `grimoire/1` · [everything as one JSON file](collection.json)
 
 ## Where the cards are
 
 | Container | Kind | Cards | Proxies |
 |---|---|---:|---:|
-| [Bulk Box](containers/bulk-box.grimoire) | box | 101 | 0 |
-| [To Sell Box](containers/to-sell-box.grimoire) | box | 1399 | 0 |
+| [Bulk Box](containers/bulk-box.grimoire) | box | 102 | 0 |
+| [To Sell Box](containers/to-sell-box.grimoire) | box | 1398 | 0 |
 
 ## Find a card
 

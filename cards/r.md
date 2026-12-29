@@ -20,7 +20,7 @@
 
 2 owned
 
-- 2x TMT 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L812)
+- 2x TMT 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L811)
 
 ## Ragged Playmate
 
@@ -200,7 +200,7 @@
 
 1 owned
 
-- 1x EMA 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L731)
+- 1x EMA 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L730)
 
 ## Rock Soldiers
 
@@ -212,7 +212,7 @@
 
 1 owned
 
-- 1x TMT 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L738)
+- 1x TMT 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L737)
 
 ## Rocky Rebuke
 
@@ -230,7 +230,7 @@
 
 2 owned
 
-- 2x DSK 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L811)
+- 2x DSK 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L810)
 
 ## Rough Rhino Cavalry
 
@@ -291,13 +291,13 @@
 
 2 owned
 
-- 2x BRO 204 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L830)
+- 2x BRO 204 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L829)
 
 ## Rust-Shield Rampager
 
 1 owned
 
-- 1x BLB 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L696)
+- 1x BLB 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L695)
 
 ## Rustvine Cultivator
 
@@ -315,4 +315,4 @@
 
 1 owned
 
-- 1x FIN 198 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L714)
+- 1x FIN 198 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L713)

@@ -14,7 +14,7 @@
 
 4 owned
 
-- 4x FDN 101 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L786)
+- 4x FDN 101 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L785)
 
 ## Call the Mountain Chocobo
 
@@ -74,7 +74,7 @@
 
 2 owned
 
-- 2x WAR 156 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L787)
+- 2x WAR 156 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L786)
 
 ## Chainwhip Cyclops
 
@@ -87,7 +87,7 @@
 
 2 owned
 
-- 2x TDM 137 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L754)
+- 2x TDM 137 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L753)
 
 ## Channeled Dragonfire
 
@@ -141,7 +141,7 @@
 
 2 owned
 
-- 2x FDC 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L740)
+- 2x FDC 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L739)
 
 ## Clockwork Percussionist
 
@@ -166,7 +166,7 @@
 
 1 owned
 
-- 1x MH3 148 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L722)
+- 1x MH3 148 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L721)
 
 ## Combustion Man
 

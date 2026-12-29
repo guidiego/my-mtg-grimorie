@@ -93,13 +93,13 @@
 
 1 owned
 
-- 1x J22 682 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L707)
+- 1x J22 682 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L706)
 
 ## Kraul Stinger
 
 3 owned
 
-- 3x WAR 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L766)
+- 3x WAR 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L765)
 
 ## Kree Sentinel
 

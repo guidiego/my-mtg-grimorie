@@ -50,7 +50,7 @@
 
 1 owned
 
-- 1x MMA 157 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L695)
+- 1x MMA 157 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L694)
 
 ## Peregrin Took
 
@@ -99,7 +99,7 @@
 
 1 owned
 
-- 1x ONE 179 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L694)
+- 1x ONE 179 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L693)
 
 ## Plasma Bolt
 
@@ -123,7 +123,7 @@
 
 4 owned
 
-- 4x BLB 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L795)
+- 4x BLB 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L794)
 
 ## Portent of Betrayal
 
@@ -135,7 +135,7 @@
 
 2 owned
 
-- 2x DFT 176 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L772)
+- 2x DFT 176 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L771)
 
 ## Pounce
 
@@ -177,7 +177,7 @@
 
 4 owned
 
-- 4x WAR 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L829)
+- 4x WAR 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L828)
 
 ## Propagator Drone
 
