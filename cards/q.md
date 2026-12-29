@@ -8,7 +8,7 @@
 
 1 owned
 
-- 1x FDN 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L731)
+- 1x FDN 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L729)
 
 ## Quaketusk Boar
 
@@ -20,13 +20,13 @@
 
 5 owned
 
-- 5x HOB 135 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L617)
+- 5x HOB 135 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L615)
 
 ## Quickbeam, Upstart Ent
 
 1 owned
 
-- 1x LTR 183 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L732)
+- 1x LTR 183 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L730)
 
 ## Quicksilver, Pietro Maximoff
 
@@ -38,4 +38,4 @@
 
 1 owned
 
-- 1x FIN 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L659)
+- 1x FIN 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L657)

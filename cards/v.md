@@ -20,7 +20,7 @@
 
 1 owned
 
-- 1x FIN 211 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L703)
+- 1x FIN 211 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L701)
 
 ## Vaultguard Trooper
 
@@ -32,8 +32,8 @@
 
 3 owned
 
-- 2x DFT 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L780)
-- 1x DFT 318 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L668)
+- 2x DFT 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L778)
+- 1x DFT 318 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L666)
 
 ## Vengeful Possession
 
@@ -45,19 +45,19 @@
 
 1 owned
 
-- 1x ONE 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L710)
+- 1x ONE 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L708)
 
 ## Venomsac Lagac
 
 3 owned
 
-- 3x DFT 185 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L594)
+- 3x DFT 185 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L592)
 
 ## Venus, Torn Between Worlds
 
 1 owned
 
-- 1x TMT 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L712)
+- 1x TMT 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L710)
 
 ## Vessel of Volatility
 
@@ -87,7 +87,7 @@
 
 2 owned
 
-- 2x INR 224 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L779)
+- 2x INR 224 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L777)
 
 ## Virulent Sliver
 
@@ -105,13 +105,13 @@
 
 1 owned
 
-- 1x PLC 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L510)
+- 1x PLC 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L509)
 
 ## Voice of the Vermin
 
 1 owned
 
-- 1x SNC 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L711)
+- 1x SNC 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L709)
 
 ## Voidpouncer
 
@@ -154,7 +154,7 @@
 
 2 owned
 
-- 2x THB 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L803)
+- 2x THB 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L801)
 
 ## Vulshok Berserker
 

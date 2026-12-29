@@ -8,7 +8,7 @@
 
 1 owned
 
-- 1x FIN 186 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L532)
+- 1x FIN 186 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L530)
 
 ## Galvanic Discharge
 
@@ -50,13 +50,13 @@
 
 2 owned
 
-- 2x NEO 186 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L795)
+- 2x NEO 186 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L793)
 
 ## Germinating Wurm
 
 1 owned
 
-- 1x EOE 187 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L708)
+- 1x EOE 187 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L706)
 
 ## Get a Leg Up
 
@@ -68,7 +68,7 @@
 
 2 owned
 
-- 2x FRA 260 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L824)
+- 2x FRA 260 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L822)
 
 ## Ghitu Journeymage
 
@@ -86,21 +86,21 @@
 
 5 owned
 
-- 2x BLB 393 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L572)
+- 2x BLB 393 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L570)
 - 1x E02 32 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L487)
-- 2x MSH 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L571)
+- 2x MSH 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L569)
 
 ## Giant Spider
 
 1 owned
 
-- 1x DMR 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L688)
+- 1x DMR 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L686)
 
 ## Gift of Strands
 
 1 owned
 
-- 1x LTR 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L687)
+- 1x LTR 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L685)
 
 ## Gift of Strength
 
@@ -118,7 +118,7 @@
 
 2 owned
 
-- 2x FIN 187 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L794)
+- 2x FIN 187 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L792)
 
 ## Gilded Ghoda
 
@@ -130,7 +130,7 @@
 
 1 owned
 
-- 1x ECL 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L647)
+- 1x ECL 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L645)
 
 ## Glassworks // Shattered Yard
 
@@ -142,7 +142,7 @@
 
 1 owned
 
-- 1x LCI 186 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L543)
+- 1x LCI 186 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L541)
 
 ## Glimpse the Impossible
 
@@ -154,7 +154,7 @@
 
 4 owned
 
-- 4x FDN 224 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L611)
+- 4x FDN 224 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L609)
 
 ## Go for Blood
 
@@ -287,13 +287,13 @@
 
 1 owned
 
-- 1x MSC 766 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L557)
+- 1x MSC 766 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L555)
 
 ## Goobbue Gardener
 
 3 owned
 
-- 3x FIN 188 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L613)
+- 3x FIN 188 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L611)
 
 ## Gorehorn Raider
 
@@ -317,37 +317,37 @@
 
 1 owned
 
-- 1x GRN 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L548)
+- 1x GRN 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L546)
 
 ## Grasping Longneck
 
 2 owned
 
-- 2x DSK 180 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L762)
+- 2x DSK 180 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L760)
 
 ## Great Forest Druid
 
 1 owned
 
-- 1x ECL 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L530)
+- 1x ECL 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L528)
 
 ## Greater Sandwurm
 
 4 owned
 
-- 4x IKO 157 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L828)
+- 4x IKO 157 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L826)
 
 ## Greenhouse // Rickety Gazebo
 
 3 owned
 
-- 3x DSK 181 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L763)
+- 3x DSK 181 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L761)
 
 ## Greenhouse Propagator
 
 2 owned
 
-- 2x FRA 104 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L748)
+- 2x FRA 104 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L746)
 
 ## Grishnákh, Brash Instigator
 
@@ -365,7 +365,7 @@
 
 1 owned
 
-- 1x MRD 121 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L728)
+- 1x MRD 121 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L726)
 
 ## Groundswell
 
@@ -377,13 +377,13 @@
 
 1 owned
 
-- 1x FDN 225 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L646)
+- 1x FDN 225 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L644)
 
 ## Guardian of the Halls
 
 4 owned
 
-- 4x HOB 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L615)
+- 4x HOB 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L613)
 
 ## Gundabad Opportunist
 
@@ -395,7 +395,7 @@
 
 1 owned
 
-- 1x PIP 77 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L533)
+- 1x PIP 77 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L531)
 
 ## Guttersnipe
 
@@ -407,4 +407,4 @@
 
 1 owned
 
-- 1x FIN 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L531)
+- 1x FIN 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L529)

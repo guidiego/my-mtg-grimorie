@@ -8,19 +8,19 @@
 
 2 owned
 
-- 2x TLA 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L834)
+- 2x TLA 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L832)
 
 ## Safewright Cavalry
 
 1 owned
 
-- 1x ECL 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L678)
+- 1x ECL 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L676)
 
 ## Sagu Pummeler
 
 4 owned
 
-- 4x TDM 156 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L798)
+- 4x TDM 156 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L796)
 
 ## Sami's Curiosity
 
@@ -38,7 +38,7 @@
 
 1 owned
 
-- 1x DOM 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L525)
+- 1x DOM 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L523)
 
 ## Sarkhan's Catharsis
 
@@ -56,7 +56,7 @@
 
 1 owned
 
-- 1x TMT 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L517)
+- 1x TMT 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L515)
 
 ## Sawblade Scamp
 
@@ -68,7 +68,7 @@
 
 3 owned
 
-- 3x DSK 197 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L598)
+- 3x DSK 197 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L596)
 
 ## Sazacap's Brew
 
@@ -98,7 +98,7 @@
 
 1 owned
 
-- 1x DMU 176 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L661)
+- 1x DMU 176 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L659)
 
 ## Sear
 
@@ -110,7 +110,7 @@
 
 1 owned
 
-- 1x NEO 205 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L662)
+- 1x NEO 205 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L660)
 
 ## Seismic Shift
 
@@ -146,7 +146,7 @@
 
 1 owned
 
-- 1x THB 200 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L518)
+- 1x THB 200 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L516)
 
 ## Shatter
 
@@ -158,13 +158,13 @@
 
 1 owned
 
-- 1x EOE 206 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L660)
+- 1x EOE 206 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L658)
 
 ## Sheltering Word
 
 1 owned
 
-- 1x AVR 192 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L527)
+- 1x AVR 192 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L525)
 
 ## Shinka Gatekeeper
 
@@ -214,7 +214,7 @@
 
 1 owned
 
-- 1x RVR 155 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L735)
+- 1x RVR 155 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L733)
 
 ## Sif's Spearmaster
 
@@ -226,19 +226,19 @@
 
 2 owned
 
-- 2x MH3 168 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L776)
+- 2x MH3 168 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L774)
 
 ## Silken Strength
 
 2 owned
 
-- 2x DFT 180 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L606)
+- 2x DFT 180 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L604)
 
 ## Silverback Shaman
 
 2 owned
 
-- 2x M20 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L815)
+- 2x M20 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L813)
 
 ## Sizzling Soloist
 
@@ -286,7 +286,7 @@
 
 1 owned
 
-- 1x ONE 183 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L736)
+- 1x ONE 183 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L734)
 
 ## Skyshroud Elite
 
@@ -298,19 +298,19 @@
 
 2 owned
 
-- 2x EOE 207 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L777)
+- 2x EOE 207 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L775)
 
 ## Slavering Branchsnapper
 
 2 owned
 
-- 2x DSK 198 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L833)
+- 2x DSK 198 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L831)
 
 ## Slimefoot's Survey
 
 1 owned
 
-- 1x DMU 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L717)
+- 1x DMU 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L715)
 
 ## Slumbering Cerberus
 
@@ -358,13 +358,13 @@
 
 4 owned
 
-- 4x TDM 159 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L562)
+- 4x TDM 159 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L560)
 
 ## Snapping Gnarlid
 
 1 owned
 
-- 1x BFZ 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L522)
+- 1x BFZ 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L520)
 
 ## Snowslope Hunter
 
@@ -388,7 +388,7 @@
 
 2 owned
 
-- 2x FRA 114 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L614)
+- 2x FRA 114 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L612)
 
 ## Soulbright Flamekin
 
@@ -412,7 +412,7 @@
 
 2 owned
 
-- 2x TLA 197 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L621)
+- 2x TLA 197 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L619)
 
 ## Spawn-Gang Commander
 
@@ -448,19 +448,19 @@
 
 1 owned
 
-- 1x J25 26 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L700)
+- 1x J25 26 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L698)
 
 ## Spineseeker Centipede
 
 2 owned
 
-- 2x DSK 199 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L775)
+- 2x DSK 199 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L773)
 
 ## Spinning Wheel Kick
 
 1 owned
 
-- 1x NEO 207 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L520)
+- 1x NEO 207 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L518)
 
 ## Spitting Earth
 
@@ -472,7 +472,7 @@
 
 1 owned
 
-- 1x INR 218 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L664)
+- 1x INR 218 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L662)
 
 ## Sprouting Goblin
 
@@ -484,13 +484,13 @@
 
 1 owned
 
-- 1x BLC 240 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L555)
+- 1x BLC 240 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L553)
 
 ## Staggering Size
 
 1 owned
 
-- 1x LCI 214 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L554)
+- 1x LCI 214 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L552)
 
 ## Stampede Rider
 
@@ -514,7 +514,7 @@
 
 3 owned
 
-- 3x WAR 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L602)
+- 3x WAR 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L600)
 
 ## Steampath Charger
 
@@ -556,7 +556,7 @@
 
 4 owned
 
-- 4x IKO 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L561)
+- 4x IKO 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L559)
 
 ## Summit Intimidator
 
@@ -568,7 +568,7 @@
 
 2 owned
 
-- 2x FIN 202 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L816)
+- 2x FIN 202 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L814)
 
 ## Summon: G.F. Ifrit
 
@@ -580,7 +580,7 @@
 
 1 owned
 
-- 1x DMU 181 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L523)
+- 1x DMU 181 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L521)
 
 ## Sunset Strikemaster
 
@@ -598,7 +598,7 @@
 
 1 owned
 
-- 1x PIP 85 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L699)
+- 1x PIP 85 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L697)
 
 ## Super Speed
 
@@ -610,7 +610,7 @@
 
 2 owned
 
-- 2x MSH 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L818)
+- 2x MSH 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L816)
 
 ## Sure Strike
 
@@ -623,7 +623,7 @@
 
 1 owned
 
-- 1x ECL 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L519)
+- 1x ECL 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L517)
 
 ## Survey the Wreckage
 
@@ -635,16 +635,16 @@
 
 4 owned
 
-- 4x IKO 172 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L600)
+- 4x IKO 172 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L598)
 
 ## Sylvan Scrying
 
 1 owned
 
-- 1x 10E 302 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L556)
+- 1x 10E 302 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L554)
 
 ## Symbiotic Beast
 
 1 owned
 
-- 1x DMR 180 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L734)
+- 1x DMR 180 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L732)

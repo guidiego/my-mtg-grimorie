@@ -14,13 +14,13 @@
 
 1 owned
 
-- 1x EOE 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L692)
+- 1x EOE 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L690)
 
 ## Ichorspit Basilisk
 
 1 owned
 
-- 1x ONE 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L651)
+- 1x ONE 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L649)
 
 ## Impossible Inferno
 
@@ -75,7 +75,7 @@
 
 1 owned
 
-- 1x SOS 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L544)
+- 1x SOS 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L542)
 
 ## Inner Struggle
 
@@ -93,7 +93,7 @@
 
 2 owned
 
-- 2x FRA 109 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L746)
+- 2x FRA 109 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L744)
 
 ## Inspiring Call
 
@@ -105,13 +105,13 @@
 
 1 owned
 
-- 1x OTJ 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L528)
+- 1x OTJ 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L526)
 
 ## Intrepid Tenderfoot
 
 2 owned
 
-- 2x EOE 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L601)
+- 2x EOE 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L599)
 
 ## Invading Manticore
 
@@ -160,7 +160,7 @@
 
 1 owned
 
-- 1x GRN 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L549)
+- 1x GRN 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L547)
 
 ## Item Shopkeep
 

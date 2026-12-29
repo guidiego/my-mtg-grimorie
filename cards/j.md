@@ -32,10 +32,10 @@
 
 3 owned
 
-- 3x DFT 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L599)
+- 3x DFT 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L597)
 
 ## Jukai Trainee
 
 1 owned
 
-- 1x NEO 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L526)
+- 1x NEO 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L524)

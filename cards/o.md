@@ -8,19 +8,19 @@
 
 1 owned
 
-- 1x W17 25 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L625)
+- 1x W17 25 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L623)
 
 ## Oil-Gorger Troll
 
 1 owned
 
-- 1x ONE 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L715)
+- 1x ONE 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L713)
 
 ## Old Fat Spider
 
 3 owned
 
-- 3x HOB 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L823)
+- 3x HOB 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L821)
 
 ## Old Hob, Alleycat Blues
 
@@ -44,7 +44,7 @@
 
 2 owned
 
-- 2x RNA 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L573)
+- 2x RNA 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L571)
 
 ## Orbital Plunge
 
@@ -62,7 +62,7 @@
 
 5 owned
 
-- 5x HOB 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L782)
+- 5x HOB 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L780)
 
 ## Origin of Metalbending
 
@@ -74,13 +74,13 @@
 
 1 owned
 
-- 1x NEO 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L521)
+- 1x NEO 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L519)
 
 ## Ostrich-Horse
 
 3 owned
 
-- 3x TLA 188 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L773)
+- 3x TLA 188 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L771)
 
 ## Outlaws' Fury
 

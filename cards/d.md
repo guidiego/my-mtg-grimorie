@@ -44,13 +44,13 @@
 
 2 owned
 
-- 2x M19 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L805)
+- 2x M19 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L803)
 
 ## Defiant Survivor
 
 2 owned
 
-- 2x DSK 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L758)
+- 2x DSK 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L756)
 
 ## Demolish
 
@@ -74,13 +74,13 @@
 
 1 owned
 
-- 1x FIN 183 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L725)
+- 1x FIN 183 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L723)
 
 ## Diplomatic Relations
 
 2 owned
 
-- 2x EOE 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L757)
+- 2x EOE 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L755)
 
 ## Disintegrate
 
@@ -98,7 +98,7 @@
 
 1 owned
 
-- 1x MSH 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L722)
+- 1x MSH 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L720)
 
 ## Dori, Bearer of Friends
 
@@ -146,19 +146,19 @@
 
 2 owned
 
-- 2x EOE 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L790)
+- 2x EOE 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L788)
 
 ## Druid of the Spade
 
 3 owned
 
-- 3x BLB 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L743)
+- 3x BLB 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L741)
 
 ## Dusyut Earthcarver
 
 1 owned
 
-- 1x TDM 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L726)
+- 1x TDM 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L724)
 
 ## Dwarven Mauler
 
@@ -171,10 +171,10 @@
 3 owned
 
 - 1x DDU 3 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L500)
-- 2x JMP 389 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L585)
+- 2x JMP 389 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L583)
 
 ## Dwynen, Gilt-Leaf Daen
 
 1 owned
 
-- 1x FDN 217 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L684)
+- 1x FDN 217 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L682)

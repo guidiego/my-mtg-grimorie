@@ -20,7 +20,7 @@
 
 1 owned
 
-- 1x SPM 103 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L623)
+- 1x SPM 103 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L621)
 
 ## Kav Landseeker
 
@@ -87,19 +87,19 @@
 
 2 owned
 
-- 2x MSH 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L620)
+- 2x MSH 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L618)
 
 ## Kraul Foragers
 
 1 owned
 
-- 1x J22 682 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L709)
+- 1x J22 682 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L707)
 
 ## Kraul Stinger
 
 3 owned
 
-- 3x WAR 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L768)
+- 3x WAR 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L766)
 
 ## Kree Sentinel
 
@@ -111,13 +111,13 @@
 
 1 owned
 
-- 1x DOM 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L629)
+- 1x DOM 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L627)
 
 ## Krosan Grip
 
 1 owned
 
-- 1x C21 198 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L652)
+- 1x C21 198 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L650)
 
 ## Kuldotha Cackler
 
@@ -135,4 +135,4 @@
 
 1 owned
 
-- 1x TLA 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L673)
+- 1x TLA 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L671)

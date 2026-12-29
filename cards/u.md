@@ -14,13 +14,13 @@
 
 2 owned
 
-- 2x DSK 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L778)
+- 2x DSK 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L776)
 
 ## Undercover Skrull
 
 3 owned
 
-- 3x MSH 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L619)
+- 3x MSH 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L617)
 
 ## Underfoot Underdogs
 
@@ -38,7 +38,7 @@
 
 1 owned
 
-- 1x ECL 200 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L667)
+- 1x ECL 200 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L665)
 
 ## Unholy Heat
 

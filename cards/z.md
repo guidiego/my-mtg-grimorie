@@ -14,7 +14,7 @@
 
 1 owned
 
-- 1x TMT 138 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L547)
+- 1x TMT 138 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L545)
 
 ## Zookeeper Mechan
 

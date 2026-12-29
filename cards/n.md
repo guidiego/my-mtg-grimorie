@@ -32,7 +32,7 @@
 
 2 owned
 
-- 2x FDN 108 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L812)
+- 2x FDN 108 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L810)
 
 ## Neonate's Rush
 
@@ -44,14 +44,14 @@
 
 2 owned
 
-- 1x JMP 413 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L511)
-- 1x THB 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L509)
+- 1x JMP 413 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L69)
+- 1x THB 182 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L68)
 
 ## Nightshade Dryad
 
 2 owned
 
-- 2x MH3 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L593)
+- 2x MH3 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L591)
 
 ## Norin, Swift Survivalist
 
@@ -63,7 +63,7 @@
 
 1 owned
 
-- 1x TMT 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L658)
+- 1x TMT 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L656)
 
 ## Null Group Biological Assets
 
@@ -75,7 +75,7 @@
 
 1 owned
 
-- 1x PSAL B2 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L677)
+- 1x PSAL B2 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L675)
 
 ## Nyxborn Brute
 

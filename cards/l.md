@@ -8,19 +8,19 @@
 
 1 owned
 
-- 1x EOE 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L654)
+- 1x EOE 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L652)
 
 ## Lashwhip Predator
 
 1 owned
 
-- 1x EOE 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L730)
+- 1x EOE 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L728)
 
 ## Lattice-Blade Mantis
 
 1 owned
 
-- 1x ONE 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L693)
+- 1x ONE 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L691)
 
 ## Laughing Mad
 
@@ -76,7 +76,7 @@
 
 1 owned
 
-- 1x DMU 168 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L714)
+- 1x DMU 168 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L712)
 
 ## Lithobraking
 
@@ -88,7 +88,7 @@
 
 2 owned
 
-- 2x HOB 128 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L745)
+- 2x HOB 128 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L743)
 
 ## Living History
 
@@ -106,13 +106,13 @@
 
 1 owned
 
-- 1x DOM 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L524)
+- 1x DOM 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L522)
 
 ## Loathsome Chimera
 
 1 owned
 
-- 1x THB 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L655)
+- 1x THB 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L653)
 
 ## Longstalk Brawl
 
@@ -124,16 +124,16 @@
 
 2 owned
 
-- 2x FIN 192 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L769)
+- 2x FIN 192 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L767)
 
 ## Loxodon Surveyor
 
 1 owned
 
-- 1x DFT 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L653)
+- 1x DFT 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L651)
 
 ## Luxurious Libation
 
 2 owned
 
-- 2x SNC 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L566)
+- 2x SNC 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L564)
