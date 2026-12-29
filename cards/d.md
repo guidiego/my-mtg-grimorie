@@ -8,61 +8,61 @@
 
 1 owned
 
-- 1x 2X2 106 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L88)
+- 1x 2X2 106 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L87)
 
 ## Dawnhart Disciple
 
 1 owned
 
-- 1x VOW 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L514)
+- 1x VOW 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L508)
 
 ## Dead // Gone
 
 1 owned
 
-- 1x TSR 161 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L86)
+- 1x TSR 161 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L85)
 
 ## Deadeye Duelist
 
 1 owned
 
-- 1x OTJ 119 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L89)
+- 1x OTJ 119 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L88)
 
 ## Deadly Recluse
 
 1 owned
 
-- 1x DDL 45 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L513)
+- 1x DDL 45 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L507)
 
 ## Debris Field Crusher
 
 1 owned
 
-- 1x EOE 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L384)
+- 1x EOE 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L380)
 
 ## Declare Dominance
 
 2 owned
 
-- 2x M19 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L819)
+- 2x M19 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L810)
 
 ## Defiant Survivor
 
 2 owned
 
-- 2x DSK 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L772)
+- 2x DSK 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L763)
 
 ## Demolish
 
 3 owned
 
-- 3x RVR 106 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L430)
+- 3x RVR 106 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L426)
 
 ## Deserter's Disciple
 
 4 owned
 
-- 4x TLA 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L242)
+- 4x TLA 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L239)
 
 ## Devoted Duelist
 
@@ -74,91 +74,91 @@
 
 1 owned
 
-- 1x FIN 183 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L738)
+- 1x FIN 183 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L730)
 
 ## Diplomatic Relations
 
 2 owned
 
-- 2x EOE 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L771)
+- 2x EOE 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L762)
 
 ## Disintegrate
 
 1 owned
 
-- 1x 5ED 219 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L58)
+- 1x 5ED 219 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L57)
 
 ## Diversion Specialist
 
 2 owned
 
-- 2x DSK 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L429)
+- 2x DSK 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L425)
 
 ## Doc Samson, Super Psychiatrist
 
 1 owned
 
-- 1x MSH 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L735)
+- 1x MSH 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L727)
 
 ## Dori, Bearer of Friends
 
 7 owned
 
-- 7x HOB 94 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L281)
+- 7x HOB 94 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L278)
 
 ## Dracosaur Auxiliary
 
 1 owned
 
-- 1x DFT 122 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L414)
+- 1x DFT 122 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L410)
 
 ## Dragon Fodder
 
 2 owned
 
-- 2x MM3 93 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L241)
+- 2x MM3 93 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L238)
 
 ## Dragon Trainer
 
 1 owned
 
-- 1x FDN 84 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L385)
+- 1x FDN 84 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L381)
 
 ## Dragonbroods' Relic
 
 1 owned
 
-- 1x TDM 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L512)
+- 1x TDM 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L506)
 
 ## Drannith Stinger
 
 4 owned
 
-- 4x IKO 113 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L226)
+- 4x IKO 113 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L223)
 
 ## Drill Too Deep
 
 1 owned
 
-- 1x EOE 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L87)
+- 1x EOE 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L86)
 
 ## Drix Fatemaker
 
 2 owned
 
-- 2x EOE 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L804)
+- 2x EOE 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L795)
 
 ## Druid of the Spade
 
 3 owned
 
-- 3x BLB 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L756)
+- 3x BLB 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L748)
 
 ## Dusyut Earthcarver
 
 1 owned
 
-- 1x TDM 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L739)
+- 1x TDM 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L731)
 
 ## Dwarven Mauler
 
@@ -170,11 +170,11 @@
 
 3 owned
 
-- 1x DDU 3 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L511)
-- 2x JMP 389 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L597)
+- 1x DDU 3 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L505)
+- 2x JMP 389 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L590)
 
 ## Dwynen, Gilt-Leaf Daen
 
 1 owned
 
-- 1x FDN 217 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L697)
+- 1x FDN 217 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L689)

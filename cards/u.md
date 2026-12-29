@@ -8,37 +8,37 @@
 
 2 owned
 
-- 2x SOI 187 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L326)
+- 2x SOI 187 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L323)
 
 ## Under the Skin
 
 2 owned
 
-- 2x DSK 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L792)
+- 2x DSK 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L783)
 
 ## Undercover Skrull
 
 3 owned
 
-- 3x MSH 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L631)
+- 3x MSH 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L624)
 
 ## Underfoot Underdogs
 
 2 owned
 
-- 2x TDM 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L327)
+- 2x TDM 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L324)
 
 ## Unexpected Request
 
 1 owned
 
-- 1x FIN 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L155)
+- 1x FIN 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L153)
 
 ## Unforgiving Aim
 
 1 owned
 
-- 1x ECL 200 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L680)
+- 1x ECL 200 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L672)
 
 ## Unholy Heat
 
@@ -50,16 +50,16 @@
 
 3 owned
 
-- 3x TDM 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L328)
+- 3x TDM 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L325)
 
 ## Unstable Amulet
 
 1 owned
 
-- 1x MH3 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L125)
+- 1x MH3 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L124)
 
 ## Unsubtle Mockery
 
 1 owned
 
-- 1x SOS 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L147)
+- 1x SOS 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L146)

@@ -8,86 +8,86 @@
 
 1 owned
 
-- 1x ONE 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L111)
+- 1x ONE 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L110)
 
 ## Narset's Rebuke
 
 1 owned
 
-- 1x TDM 114 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L399)
+- 1x TDM 114 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L395)
 
 ## Nebula Dragon
 
 2 owned
 
-- 2x EOE 147 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L477)
+- 2x EOE 147 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L473)
 
 ## Needlepeak Spider
 
 1 owned
 
-- 1x PLC 105 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L360)
+- 1x PLC 105 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L357)
 
 ## Needletooth Pack
 
 2 owned
 
-- 2x FDN 108 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L826)
+- 2x FDN 108 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L817)
 
 ## Neonate's Rush
 
 1 owned
 
-- 1x MID 151 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L150)
+- 1x MID 151 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L149)
 
 ## Nessian Hornbeetle
 
 2 owned
 
-- 1x JMP 413 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L522)
-- 1x THB 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L520)
+- 1x JMP 413 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L516)
+- 1x THB 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L514)
 
 ## Nightshade Dryad
 
 2 owned
 
-- 2x MH3 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L605)
+- 2x MH3 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L598)
 
 ## Norin, Swift Survivalist
 
 2 owned
 
-- 2x DSK 145 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L223)
+- 2x DSK 145 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L220)
 
 ## Novel Nunchaku
 
 1 owned
 
-- 1x TMT 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L671)
+- 1x TMT 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L663)
 
 ## Null Group Biological Assets
 
 1 owned
 
-- 1x TMT 98 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L193)
+- 1x TMT 98 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L190)
 
 ## Nullmage Shepherd
 
 1 owned
 
-- 1x PSAL B2 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L690)
+- 1x PSAL B2 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L682)
 
 ## Nyxborn Brute
 
 2 owned
 
-- 2x THB 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L467)
+- 2x THB 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L463)
 
 ## Nyxborn Colossus
 
 1 owned
 
-- 1x THB 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L485)
+- 1x THB 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L480)
 
 ## Nyxborn Hydra
 

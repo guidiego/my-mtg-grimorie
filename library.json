@@ -1,9 +1,9 @@
 {
   "format": "grimoire/1",
   "name": "my-mtg-grimorie",
-  "revision": 8,
-  "digest": "sha256:1df30dddc0154425dc51cb4c5076a819233fabef634964267ab24e86bc9bd179",
-  "updated_at": "2026-12-29T18:55:06+00:00",
+  "revision": 9,
+  "digest": "sha256:cfeb9148457ee8eada6d42abf541c73b7b49ed1c9128176e59871c587197baf8",
+  "updated_at": "2026-12-29T19:08:40+00:00",
   "history": [
     "sha256:2463409be6e297d77abc0047997c0b68cdac73b483cc7026e80110f0c45f6553",
     "sha256:eae2b5ac7ece24f1aaef56eaf7c1833577b6f59f012ba9605eb93692c958d4af",
@@ -11,7 +11,8 @@
     "sha256:920a976c737abdffcbaf37bc767648ed407ad9e7ce5decbe9d9d4778e754f383",
     "sha256:fef81780cd436ef83c4b184742ded2b71a565c0dc5295114de6aade95cc864e8",
     "sha256:6e9b527722814570d42b123a405cb05c90a0e6ce517e4607722a358604489274",
-    "sha256:acc8cba92a2f6659e9e5f30a508cd2f7100013bf976a8a344993bf90a97597f4"
+    "sha256:acc8cba92a2f6659e9e5f30a508cd2f7100013bf976a8a344993bf90a97597f4",
+    "sha256:1df30dddc0154425dc51cb4c5076a819233fabef634964267ab24e86bc9bd179"
   ],
   "files": [
     "containers/bulk-box.grimoire",

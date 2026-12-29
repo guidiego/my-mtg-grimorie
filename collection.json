@@ -1,9 +1,9 @@
 {
   "format": "grimoire/1",
   "name": "my-mtg-grimorie",
-  "revision": 8,
-  "digest": "sha256:1df30dddc0154425dc51cb4c5076a819233fabef634964267ab24e86bc9bd179",
-  "updated_at": "2026-12-29T18:55:06+00:00",
+  "revision": 9,
+  "digest": "sha256:cfeb9148457ee8eada6d42abf541c73b7b49ed1c9128176e59871c587197baf8",
+  "updated_at": "2026-12-29T19:08:40+00:00",
   "history": [
     "sha256:2463409be6e297d77abc0047997c0b68cdac73b483cc7026e80110f0c45f6553",
     "sha256:eae2b5ac7ece24f1aaef56eaf7c1833577b6f59f012ba9605eb93692c958d4af",
@@ -11,7 +11,8 @@
     "sha256:920a976c737abdffcbaf37bc767648ed407ad9e7ce5decbe9d9d4778e754f383",
     "sha256:fef81780cd436ef83c4b184742ded2b71a565c0dc5295114de6aade95cc864e8",
     "sha256:6e9b527722814570d42b123a405cb05c90a0e6ce517e4607722a358604489274",
-    "sha256:acc8cba92a2f6659e9e5f30a508cd2f7100013bf976a8a344993bf90a97597f4"
+    "sha256:acc8cba92a2f6659e9e5f30a508cd2f7100013bf976a8a344993bf90a97597f4",
+    "sha256:1df30dddc0154425dc51cb4c5076a819233fabef634964267ab24e86bc9bd179"
   ],
   "containers": [
     {
@@ -518,6 +519,96 @@
           "number": "181",
           "condition": "NM",
           "scryfall_id": "f5baee8d-88e7-4468-94a9-66ca8e2caf15"
+        },
+        {
+          "qty": 1,
+          "name": "Electrostatic Field",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "otc",
+          "number": "164",
+          "condition": "NM",
+          "scryfall_id": "21923a95-e65e-4f4a-81f8-fc0895beb107"
+        },
+        {
+          "qty": 1,
+          "name": "Gempalm Incinerator",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "lgn",
+          "number": "94",
+          "condition": "NM",
+          "scryfall_id": "2687c311-fd0c-4fe0-bce8-e3f412216796"
+        },
+        {
+          "qty": 1,
+          "name": "Starke of Rath",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tmp",
+          "number": "205",
+          "condition": "NM",
+          "scryfall_id": "de398b32-10a3-45aa-9886-76806e1602c6"
+        },
+        {
+          "qty": 1,
+          "name": "Bottle-Cap Blast",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "pip",
+          "number": "55",
+          "condition": "NM",
+          "scryfall_id": "8bdceec0-0950-4d52-86fc-d0f04e8487ce"
+        },
+        {
+          "qty": 1,
+          "name": "Skyshroud Elite",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "exo",
+          "number": "123",
+          "condition": "NM",
+          "scryfall_id": "f6a496a4-1b4c-4c5d-99e5-ec40601c759d"
+        },
+        {
+          "qty": 1,
+          "name": "Veteran Explorer",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "wth",
+          "number": "144",
+          "condition": "NM",
+          "scryfall_id": "bdac36f2-99ce-4d48-90fa-aa7439778ffc"
+        },
+        {
+          "qty": 1,
+          "name": "Mark of Sakiko",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "bok",
+          "number": "135",
+          "condition": "NM",
+          "scryfall_id": "7611a97d-6500-4311-baa1-be3ee0791f3a"
+        },
+        {
+          "qty": 1,
+          "name": "Horned Sliver",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tmp",
+          "number": "234",
+          "condition": "NM",
+          "scryfall_id": "d0175cec-e64c-45c6-9208-76127e76a7cf"
+        },
+        {
+          "qty": 3,
+          "name": "Spike Feeder",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tsb",
+          "number": "84",
+          "condition": "NM",
+          "scryfall_id": "759522b6-264c-4a02-ad0a-e767e20f0ab1"
         }
       ]
     },
@@ -1045,16 +1136,6 @@
           "number": "116",
           "condition": "NM",
           "scryfall_id": "802c39df-4b92-4acc-92f9-bebd3d405471"
-        },
-        {
-          "qty": 1,
-          "name": "Electrostatic Field",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "otc",
-          "number": "164",
-          "condition": "NM",
-          "scryfall_id": "21923a95-e65e-4f4a-81f8-fc0895beb107"
         },
         {
           "qty": 1,
@@ -2018,16 +2099,6 @@
         },
         {
           "qty": 1,
-          "name": "Gempalm Incinerator",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "lgn",
-          "number": "94",
-          "condition": "NM",
-          "scryfall_id": "2687c311-fd0c-4fe0-bce8-e3f412216796"
-        },
-        {
-          "qty": 1,
           "name": "Wrath of the Bloodmane",
           "finish": "nonfoil",
           "lang": "en",
@@ -2065,16 +2136,6 @@
           "number": "289",
           "condition": "NM",
           "scryfall_id": "78fec7e6-5ed9-46dc-93b4-7a054d763403"
-        },
-        {
-          "qty": 1,
-          "name": "Starke of Rath",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "tmp",
-          "number": "205",
-          "condition": "NM",
-          "scryfall_id": "de398b32-10a3-45aa-9886-76806e1602c6"
         },
         {
           "qty": 1,
@@ -4288,16 +4349,6 @@
         },
         {
           "qty": 1,
-          "name": "Bottle-Cap Blast",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "pip",
-          "number": "55",
-          "condition": "NM",
-          "scryfall_id": "8bdceec0-0950-4d52-86fc-d0f04e8487ce"
-        },
-        {
-          "qty": 1,
           "name": "Chainwhip Cyclops",
           "finish": "nonfoil",
           "lang": "en",
@@ -5328,16 +5379,6 @@
         },
         {
           "qty": 1,
-          "name": "Skyshroud Elite",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "exo",
-          "number": "123",
-          "condition": "NM",
-          "scryfall_id": "f6a496a4-1b4c-4c5d-99e5-ec40601c759d"
-        },
-        {
-          "qty": 1,
           "name": "Nyxborn Colossus",
           "finish": "nonfoil",
           "lang": "en",
@@ -5495,16 +5536,6 @@
           "number": "150",
           "condition": "NM",
           "scryfall_id": "d6f58258-a1bd-4364-954e-c39938f7dab2"
-        },
-        {
-          "qty": 1,
-          "name": "Veteran Explorer",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "wth",
-          "number": "144",
-          "condition": "NM",
-          "scryfall_id": "bdac36f2-99ce-4d48-90fa-aa7439778ffc"
         },
         {
           "qty": 1,
@@ -6075,16 +6106,6 @@
           "number": "138",
           "condition": "NM",
           "scryfall_id": "f57ba8ff-2f8c-4ca1-9b13-42a7cc213e99"
-        },
-        {
-          "qty": 1,
-          "name": "Mark of Sakiko",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "bok",
-          "number": "135",
-          "condition": "NM",
-          "scryfall_id": "7611a97d-6500-4311-baa1-be3ee0791f3a"
         },
         {
           "qty": 1,
@@ -7118,16 +7139,6 @@
         },
         {
           "qty": 1,
-          "name": "Horned Sliver",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "tmp",
-          "number": "234",
-          "condition": "NM",
-          "scryfall_id": "d0175cec-e64c-45c6-9208-76127e76a7cf"
-        },
-        {
-          "qty": 1,
           "name": "Ichorspit Basilisk",
           "finish": "nonfoil",
           "lang": "en",
@@ -8055,16 +8066,6 @@
           "number": "170",
           "condition": "NM",
           "scryfall_id": "6b485cf7-bad0-4824-9ba7-cb112ce4769f"
-        },
-        {
-          "qty": 3,
-          "name": "Spike Feeder",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "tsb",
-          "number": "84",
-          "condition": "NM",
-          "scryfall_id": "759522b6-264c-4a02-ad0a-e767e20f0ab1"
         },
         {
           "qty": 2,
