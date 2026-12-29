@@ -10,6 +10,18 @@
 
 - 1x PIP 59 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L116)
 
+## Icecave Crasher
+
+1 owned
+
+- 1x EOE 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L753)
+
+## Ichorspit Basilisk
+
+1 owned
+
+- 1x ONE 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L710)
+
 ## Impossible Inferno
 
 2 owned
@@ -59,6 +71,12 @@
 
 - 2x DSK 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L474)
 
+## Infirmary Healer // Stream of Life
+
+1 owned
+
+- 1x SOS 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L595)
+
 ## Inner Struggle
 
 1 owned
@@ -70,6 +88,30 @@
 1 owned
 
 - 1x ZNR 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L117)
+
+## Inspired Tethermage
+
+2 owned
+
+- 2x FRA 109 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L808)
+
+## Inspiring Call
+
+2 owned
+
+- 2x FDN 226 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L831)
+
+## Intrepid Stablemaster
+
+1 owned
+
+- 1x OTJ 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L579)
+
+## Intrepid Tenderfoot
+
+2 owned
+
+- 2x EOE 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L656)
 
 ## Invading Manticore
 
@@ -113,6 +155,12 @@
 2 owned
 
 - 2x NEO 148 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L509)
+
+## Ironshell Beetle
+
+1 owned
+
+- 1x GRN 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L601)
 
 ## Item Shopkeep
 

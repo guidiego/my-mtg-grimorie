@@ -10,6 +10,12 @@
 
 - 1x TMT 111 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L448)
 
+## Zoo Escapees
+
+1 owned
+
+- 1x TMT 138 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L598)
+
 ## Zookeeper Mechan
 
 3 owned

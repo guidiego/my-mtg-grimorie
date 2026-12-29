@@ -22,11 +22,23 @@
 
 - 3x 9ED 207 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L345)
 
+## Pawpatch Formation
+
+2 owned
+
+- 2x BLB 186 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L642)
+
 ## Pedal to the Metal
 
 1 owned
 
 - 1x DFT 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L47)
+
+## Peerless Recycling
+
+1 owned
+
+- 1x BLB 188 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L588)
 
 ## Peerless Samurai
 
@@ -34,17 +46,60 @@
 
 - 1x NEO 322 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L218)
 
+## Penumbra Spider
+
+1 owned
+
+- 1x MMA 157 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L758)
+
+## Peregrin Took
+
+2 owned
+
+- 1x LTR 181 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L719)
+- 1x LTR 315 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L718)
+
+## Pestbrood Sloth
+
+1 owned
+
+- 1x SOS 157 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L737)
+
+## Petalmane Baku
+
+1 owned
+
+- 1x BOK 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L604)
+
+## Piercing Exhale
+
+2 owned
+
+- 2x TDM 151 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L640)
+
 ## Piggy Bank
 
 2 owned
 
 - 2x DSK 148 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L288)
 
+## Pillar Launch
+
+2 owned
+
+- 2x TLA 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L617)
+
 ## Pinecone Strike
 
 1 owned
 
 - 1x HOB 107 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L70)
+
+## Plague Nurse
+
+1 owned
+
+- 1x ONE 179 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L757)
 
 ## Plasma Bolt
 
@@ -58,11 +113,47 @@
 
 - 1x BLB 145 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L126)
 
+## Plummet
+
+4 owned
+
+- 4x IKO 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L634)
+
+## Polliwallop
+
+4 owned
+
+- 4x BLB 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L861)
+
 ## Portent of Betrayal
 
 1 owned
 
 - 1x THB 149 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L396)
+
+## Pothole Mole
+
+2 owned
+
+- 2x DFT 176 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L838)
+
+## Pounce
+
+1 owned
+
+- 1x XLN 200 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L554)
+
+## Predation Steward
+
+1 owned
+
+- 1x ONE 180 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L555)
+
+## Prey Upon
+
+1 owned
+
+- 1x GRN 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L536)
 
 ## Price of Freedom
 
@@ -75,6 +166,24 @@
 4 owned
 
 - 4x IKO 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L342)
+
+## Primal Druid
+
+1 owned
+
+- 1x EMN 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L587)
+
+## Primordial Wurm
+
+4 owned
+
+- 4x WAR 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L895)
+
+## Propagator Drone
+
+3 owned
+
+- 3x MH3 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L631)
 
 ## Prowcatcher Specialist
 

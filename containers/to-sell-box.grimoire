@@ -511,3 +511,389 @@
 4 Lava Serpent (IKO) 124 cond:NM id:00ebd57f-7f7c-41b0-aa56-511c1816bc14
 2 Molten Monstrosity (DMU) 139 cond:NM id:240957e5-ab0a-443f-92de-ae999b08c44f
 2 Nebula Dragon (EOE) 147 cond:NM id:0ee509dd-9fba-4b6d-a9d4-cc8bf5822ddd
+1 Tail Swipe (DMU) 182 cond:NM id:95a39b26-8c83-40ea-b492-036251366d73
+1 Sami's Curiosity (EOE) 203 cond:NM id:703ad0f3-bd05-42b0-85fb-0cd37807dc91
+1 Servant of the Scale (DTK) 203 cond:NM id:ca887c41-a8ee-4751-a902-87149c29a9df
+1 Skyclave Pick-Axe (ZNR) 204 cond:NM id:9965a54b-8b22-418c-9a0d-bf154932f2e2
+1 Stampeding Scurryfoot (DFT) 181 cond:NM id:7fc713d7-4a7e-4f1f-b461-e89bb1457d7d
+1 Sunshower Druid (BLB) 195 cond:NM id:7740abc5-54e1-478d-966e-0fa64e727995
+1 Skyshroud Elite (EXO) 123 cond:NM id:f6a496a4-1b4c-4c5d-99e5-ec40601c759d
+1 Nyxborn Colossus (THB) 191 cond:NM id:8b4f003c-1e99-4e53-ad6d-81ff3c592b2c
+1 Molt Tender (DFT) 171 cond:NM id:f800bf4e-4bfb-45b6-950b-c76952f52bb1
+1 Mild-Mannered Librarian (J22) 41 cond:NM id:3eee6f29-ef06-47f6-99af-fb0ff88f09d0
+1 Longstalk Brawl (BLB) 182 cond:NM id:c7ef748c-b5e5-4e7d-bf2e-d3e6c08edb42
+1 Groundswell (DDP) 15 cond:NM id:821e9cb9-f78e-4d11-9c36-42e8b84b49cd
+1 Generous Visitor (NEO) 185 cond:NM id:d1066ccd-a932-4d05-98da-11ae4675364e
+1 Get a Leg Up (MKM) 161 cond:NM id:34e61e0f-d0f3-492a-92f1-36f72a91583a
+1 For the Family (SNC) 146 cond:NM id:052be93c-1970-4d05-a3d1-e87a6e51c423
+1 Gene Pollinator (EOE) 186 cond:NM id:ce7a8eec-a029-4ee1-b2d6-405d903d4640
+1 Gran Pulse Ochu (FIN) 189 cond:NM id:4dced21f-478c-4500-9484-af5864dea5cc
+1 Blossoming Defense (ECL) 167 cond:NM id:3cce80d0-b937-4325-a603-1278c110f244
+1 Warbriar Blessing (WOC) 137 cond:NM id:76fd958e-bcc6-4f6d-9566-b6cd875fa6c4
+1 Stocking the Pantry (BLB) 194 cond:NM id:50e95c7b-f0b2-4276-8c5e-4191b7ba35d1
+1 Gift of Strength (THB) 171 cond:NM id:75f5e144-4dd6-441f-b3e2-433aa82bdf7b
+1 Giant Growth (E02) 32 cond:NM id:f237ecfe-ecb0-42e6-852f-4a7c61652803
+1 Prey Upon (GRN) 143 cond:NM id:16979827-4011-454a-9886-18326cfa3e77
+1 Child of Thorns (BOK) 123 cond:NM id:b32c342f-ee1a-461c-9082-d2f6d9412f54
+1 Healing Leaves (PLC) 150 cond:NM id:d6f58258-a1bd-4364-954e-c39938f7dab2
+1 Veteran Explorer (WTH) 144 cond:NM id:bdac36f2-99ce-4d48-90fa-aa7439778ffc
+1 Virulent Sliver (FUT) 155 cond:NM id:66de9c95-e590-4b0d-a2d7-886d7a488a10
+1 Serpent Specialist (MSH) 186 cond:NM id:72727c2a-08a9-47bc-a5eb-cda52e21684b
+1 Branchblight Stalker (ONE) 160 cond:NM id:e5290a4c-1f98-4e97-a407-f951e386b8b0
+1 Bonds of Mortality (OGW) 128 cond:NM id:ff50de00-115f-41ed-892b-aac9bd13b9b9
+1 Ambush Viper (CMR) 213 cond:NM id:0e386888-57f5-4eb6-88e8-5679bb8eb290
+1 Cathedral Acolyte (PIP) 75 cond:NM id:84118221-20a3-46a9-9e6e-a928b46a8633
+1 Cathartic Parting (DSK) 171 cond:NM id:6afc250a-854d-4555-ba78-db9283fa7c22
+1 Copper Longlegs (ONE) 165 cond:NM id:f8855fbf-4f1e-4c44-9653-bbbfc3f2fafd
+1 Courier of Comestibles (TMT) 112 cond:NM id:53f5f704-2265-42bb-bff5-fd9d85bc2bfb
+1 Dwynen's Elite (DDU) 3 cond:NM id:8abb79f6-e54c-4c37-8cc5-115a737898a0
+1 Dragonbroods' Relic (TDM) 140 cond:NM id:3d634087-77ba-4543-aa7a-8a3774d69cd7
+1 Deadly Recluse (DDL) 45 cond:NM id:880ba2a5-2cca-406d-804b-3250c25027d3
+1 Dawnhart Disciple (VOW) 196 cond:NM id:c4bb669c-155e-4002-ba55-7e901760c0e8
+1 Explorer's Cache (LCI) 184 cond:NM id:86b36214-9c7e-4a24-93d4-17b2d00cbc51
+1 Pounce (XLN) 200 cond:NM id:2b96cba6-33d7-4e1d-88f7-da3da681540d
+1 Predation Steward (ONE) 180 cond:NM id:419fab07-f921-4eff-91e2-1974ae121077
+1 Yavimaya Iconoclast (DMU) 190 cond:NM id:1b1af9be-7f5e-48e9-a6e7-9261e199812e
+1 Wary Thespian (MOM) 215 cond:NM id:675b29bf-0b64-410f-9a92-c88e5615c27f
+1 Nessian Hornbeetle (THB) 182 cond:NM id:8200fcda-e30c-460f-9964-47e657b7c758
+1 Vitaspore Thallid (PLC) 143 cond:NM id:cad14bc9-b90e-48e0-9e72-173874dab6bc
+1 Nessian Hornbeetle (JMP) 413 cond:NM id:e1900efd-262a-4eef-a8e8-238801466a88
+1 Midnight Tilling (ECL) 182 cond:NM id:c5112bbf-752c-41e7-9c61-4c81e6a77463
+1 Three Tree Scribe (BLB) 199 cond:NM id:ea2ca1b3-4c1a-4be5-b321-f57db5ff0528
+1 Tenderize (TMT) 133 cond:NM id:bc19807b-09e8-4923-abc3-d4bbe8cde5fc
+1 Terrain Elemental (KLD) 272 cond:NM id:32b89e5c-ffb4-406f-99d1-ec2797aca061
+1 Troublemaker Ouphe (WOE) 194 cond:NM id:7f7b2fc0-d3f6-4c4d-a163-986a372e5b12
+1 Titanic Growth (M20) 343 cond:NM id:0db41405-87a2-4a91-97f4-a8af2ffe8313
+1 Malevolent Rumble (MH3) 161 cond:NM id:a178cfe8-f9fa-4255-88d0-54a0bed079f5
+1 Saved by the Shell (TMT) 132 cond:NM id:f6314c7f-41dc-4bbd-99db-3a8a1d2977b2
+1 Setessan Skirmisher (THB) 200 cond:NM id:46739993-6afe-428d-bf63-b57649e38a65
+1 Surly Farrier (ECL) 196 cond:NM id:056f7f51-18a9-4d80-8928-decaf4d12c0d
+1 Spinning Wheel Kick (NEO) 207 cond:NM id:5f36ddd7-82c1-45ef-a966-ae2a34c540e1
+1 Orochi Merge-Keeper (NEO) 203 cond:NM id:736c3278-6ee2-47f9-aab0-1457e90137b1
+1 Snapping Gnarlid (BFZ) 190 cond:NM id:834409e3-134e-4a34-89cb-53e2a039e980
+1 Sunbathing Rootwalla (DMU) 181 cond:NM id:7ae6f015-2ad6-4b8e-8590-c2c2d01b6d98
+1 Llanowar Scout (DOM) 170 cond:NM id:c8026d80-2e91-46f9-ae97-1f137848236c
+1 Saproling Migration (DOM) 178 cond:NM id:2578d25e-5f8d-42ff-90ce-4e7d100cbbb6
+1 Jukai Trainee (NEO) 196 cond:NM id:8be526cd-1480-4661-a05b-e004d7b4656c
+1 Sheltering Word (AVR) 192 cond:NM id:93cd9be4-1ce4-4a7c-b2a6-98d3fde0a92b
+1 Intrepid Stablemaster (OTJ) 169 cond:NM id:4d6cdf2a-026a-41ba-87d9-8fcd8a67f06e
+1 Hamlet Captain (INR) 201 cond:NM id:06e5d76a-0cec-40e0-b694-2b5c8484f6c0
+1 Great Forest Druid (ECL) 178 cond:NM id:8793a19e-6743-4031-86d9-2ff55f384549
+1 Gysahl Greens (FIN) 190 cond:NM id:020dee17-d85b-44c4-9faa-b1ef977956f4
+1 Galuf's Final Act (FIN) 186 cond:NM id:0ce05634-6c01-4941-a135-904cb4e33ac4
+1 Gunner Conscript (PIP) 77 cond:NM id:4f6d444f-9ffb-4dc2-b668-738d45aec2c3
+1 Return to Nature (AFC) 169 cond:NM id:4bebe9fa-1697-48fc-9044-cd58a3eab836
+1 Ruthless Predation (ONE) 182 cond:NM id:123f0c76-1fde-439e-a76d-eccf96f8d941
+1 Primal Druid (EMN) 167 cond:NM id:e928f694-c53b-46c5-8390-fa24b53f559c
+1 Peerless Recycling (BLB) 188 cond:NM id:5f72466c-505b-4371-9366-0fde525a37e6
+1 Fanatical Strength (MKM) 159 cond:NM id:4941fa74-c7b9-4468-8080-de8057d3d27b
+1 Frog Butler (TMT) 114 cond:NM id:d1a72d09-9cfc-463a-a9ec-3359003d54da
+1 Fanatical Strength (MKM) 310 cond:NM id:28ee8b5b-ab55-4a26-9491-a0dc20cf54c8
+1 Formation Breaker (TDM) 143 cond:NM id:67ab8e8f-3ef6-4339-8c66-68c5aca4867a
+1 Flourishing Bloom-Kin (MKM) 160 cond:NM id:5ddcb31e-9301-44f1-b138-0573fbf56a47
+1 Glimpse the Core (LCI) 186 cond:NM id:de7d6aed-3dc8-417d-a190-1660cfc8ee4a
+1 Infirmary Healer // Stream of Life (SOS) 152 cond:NM id:911442e3-3003-4683-a766-e791e9553667
+1 Yoshimaru, Scrappy Stray (FRA) 269 cond:NM id:b8dfd087-2434-42c6-ac4c-1decbcdde2db
+1 Environmental Scientist (SOS) 147 cond:NM id:f2bf6b36-43e4-49d9-98b2-cbb4304c248b
+1 Zoo Escapees (TMT) 138 cond:NM id:f57ba8ff-2f8c-4ca1-9b13-42a7cc213e99
+1 Mark of Sakiko (BOK) 135 cond:NM id:7611a97d-6500-4311-baa1-be3ee0791f3a
+1 Grappling Sundew (GRN) 131 cond:NM id:f74d8d76-8091-424d-ad11-e8a1faae584d
+1 Ironshell Beetle (GRN) 134 cond:NM id:57f8b6b0-f858-41d5-9839-fd1247b9477f
+1 Territorial Boar (CLU) 175 cond:NM id:5c8e201d-b182-47fc-830e-a2d0345a5e98
+1 Rabid Bite (BLB) 394 cond:NM id:53a73200-b798-4bfd-a431-8b94e17b70be
+1 Petalmane Baku (BOK) 139 cond:NM id:7c7ba032-66d6-41bd-af4f-9853b031a474
+1 Hunter's Talent (BLB) 179 cond:NM id:e9a31863-9649-4a4f-99e4-c93729938bd7
+1 Nyxborn Hydra (MH3) 164 cond:NM id:902a969e-9f22-4e92-93eb-9d4536ca82e5
+1 Staggering Size (LCI) 214 cond:NM id:e34c4946-6c21-4ae1-9595-35933d38da52
+1 Squirrel Sovereign (BLC) 240 cond:NM id:b4356e13-655b-40b8-ad08-4e28b7464a3c
+1 Sylvan Scrying (10E) 302 cond:NM id:fafa5aac-d4b6-47c8-b148-3077e2077e53
+1 Goliath, Mass Manipulator (MSC) 766 cond:NM id:78216454-a0d5-4b4d-bd72-b96c742202b4
+1 Wolfsbane, Highland Hero (MSC) 767 cond:NM id:81c604fd-9e3e-4527-9ed8-2fdeaabf0870
+3 Turtle-Duck (TLA) 200 cond:NM id:aefcd734-3916-4c77-9d98-3ea2c2795658
+2 Wall of Vines (M19) 210 cond:NM id:7327e768-d90d-4677-b4dd-10837ffe8be2
+4 Sudden Spinnerets (IKO) 171 cond:NM id:3730996a-96d2-4311-a4dc-0045a2f8ccc9
+4 Snakeskin Veil (TDM) 159 cond:NM id:a3d2c692-7566-468e-9c86-47a9f768fde2
+2 Rustvine Cultivator (ONE) 295 cond:NM id:cd8ef6fc-a81b-4354-aa65-c88590522d30
+2 Pillar Launch (TLA) 189 cond:NM id:f177e9cc-0c41-417d-9215-5ff23a1a0657
+2 Meltstrider's Gear (EOE) 198 cond:NM id:d75629cb-91e2-46fa-9c80-6feb29e1ceb8
+2 Luxurious Libation (SNC) 152 cond:NM id:b3e0e818-db6a-453a-a1f0-a7fade6509d3
+2 Hemosymbic Mite (EOE) 190 cond:NM id:c14137a4-2d44-444c-ad50-e2edf9380571
+2 Horrific Assault (MH3) 157 cond:NM id:cfa6ed13-7bba-40c0-8e0e-4ffd3cea6241
+2 Fang of Shigeki (NEO) 183 cond:NM id:2dd0fef1-209f-4de5-a736-8f9bca2faa0a
+4 Almighty Brushwagg (IKO) 143 cond:NM id:71f2b7ac-8742-468d-b6a3-87881cb522ff
+2 Ankle Biter (OTJ) 153 cond:NM id:424972d6-3b2c-449b-b786-749a77020fa1
+2 Giant Growth (MSH) 167 cond:NM id:fd1f95bf-48ea-455a-8a6c-0249b11c8900
+2 Giant Growth (BLB) 393 cond:NM id:e70722d6-b4d5-45c2-9488-9a5eb0bdb9bd
+2 Open the Gates (RNA) 133 cond:NM id:ff326c57-accb-4b75-9bc9-b5ef1a85f38d
+2 Rapid Rescue (MSH) 181 cond:NM id:d739e636-681e-4423-84e3-91efd02b2c94
+2 Cache Grab (BLB) 167 cond:NM id:dfd977dc-a7c3-4d0a-aca7-b25bd154e963
+2 Coiling Stalker (NEO) 346 cond:NM id:8297592c-3036-434a-9dbb-5f0af804dd13
+3 Propagator Drone (MH3) 167 cond:NM id:4f5b2d89-d641-4815-8e6c-5dba0d31419e
+2 Blooming Stinger (EOE) 174 cond:NM id:2ee859bd-d99c-4b1d-9372-7ff4fc1e8c6a
+2 Basking Broodscale (MH3) 145 cond:NM id:5feba5d6-99a6-4e9b-8a7d-90d955868fc3
+4 Plummet (IKO) 169 cond:NM id:d884b2f2-946e-4d5d-b8cf-ef035726a188
+2 Beastrider Vanguard (DFT) 154 cond:NM id:f4b99a61-49f1-46a2-9eb7-b6c88c236215
+2 Bakersbane Duo (BLB) 163 cond:NM id:5309354f-1ff4-4fa9-9141-01ea2f7588ab
+2 Bite Down (FDN) 212 cond:NM id:f8d70b3b-f6f9-4b3c-ad70-0ce369e812b5
+4 Ainok Wayfarer (TDM) 134 cond:NM id:57695a9b-8f72-4ccc-a946-5d5037b09b8f
+2 Dwynen's Elite (JMP) 389 cond:NM id:d95d4f15-613c-42f1-a49b-f4f604e69feb
+2 Piercing Exhale (TDM) 151 cond:NM id:b2a0deb9-5bc3-42d5-9e1e-5f463d176aef
+2 Eumidian Terrabotanist (EOE) 180 cond:NM id:64fb2981-86ed-478a-89cd-c6bb078a5bc7
+2 Pawpatch Formation (BLB) 186 cond:NM id:b82c20ad-0f69-4822-ae76-770832cccdf7
+3 Flesh Burrower (DSK) 178 cond:NM id:60499c90-a512-4abb-98eb-0735a7138421
+2 Fowl Strike (MH3) 155 cond:NM id:83b6c7ab-f42f-40d2-9cb6-89291d57e27f
+4 Wary Watchdog (DSK) 206 cond:NM id:25ed97f2-b47e-49b7-9b1a-694c4bbeca3b
+3 Origin of Metalbending (TLA) 187 cond:NM id:25749f9a-260d-4bdc-bd28-429c12faa4a5
+3 Wary Thespian (FDN) 235 cond:NM id:a3d62d04-0974-4cb5-9a35-5e996c6456e2
+2 Nightshade Dryad (MH3) 163 cond:NM id:71f9252d-241f-45ea-9d80-663150963b59
+3 Venomsac Lagac (DFT) 185 cond:NM id:9142b1c9-09d7-42e4-8138-6c15d31f2470
+3 Tunnel Tipster (MKM) 180 cond:NM id:3e29b890-35b9-4e2a-9b4c-9417ca7db31d
+4 Manifest Dread (DSK) 189 cond:NM id:a649265b-6c32-49e7-b6cb-6086c40d26e8
+2 Monstrous Emergence (DSK) 191 cond:NM id:b999eb47-b842-47f1-be91-c79fc46e1896
+3 Say Its Name (DSK) 197 cond:NM id:94c58683-b5f2-4863-9562-6f6be1ec21fe
+3 Jibbirik Omnivore (DFT) 166 cond:NM id:68a0569b-65c8-49ce-91ac-e639b8faf939
+4 Survivors' Bond (IKO) 172 cond:NM id:530ff2a1-6447-4653-a661-d9a39156d6fa
+2 Intrepid Tenderfoot (EOE) 193 cond:NM id:809df0ea-deff-47b9-83df-cc1f360d377e
+3 Steady Aim (WAR) 177 cond:NM id:4af6a1b5-a561-4d92-b429-de13b2ccaf81
+2 Hydra Trainer (MH3) 159 cond:NM id:9d28ae5c-eec3-445a-81d6-42bf9789afce
+2 House Cartographer (DSK) 185 cond:NM id:2a534918-a009-4f7d-87c9-5ef600b6e7c2
+2 Horrid Vigor (DSK) 184 cond:NM id:c175c998-7b80-4187-bdbc-5b6e0d7eac91
+2 Silken Strength (DFT) 180 cond:NM id:ce0e1ded-9b00-4d7b-884c-70a429783b1f
+3 Rocky Rebuke (TLA) 193 cond:NM id:52fd910f-6d42-41f5-a4be-f375aa254ea2
+4 Humble Naturalist (IKO) 160 cond:NM id:8f56705d-eb64-4cef-b716-edbeac60bf79
+4 Rebellious Captives (TLA) 191 cond:NM id:e64a4a8b-323c-4c8b-92af-1a3295799e65
+3 Raucous Audience (TLA) 190 cond:NM id:ccd03ec3-0fae-48b2-9f04-9c57d2f94267
+4 Gnarlid Colony (FDN) 224 cond:NM id:47565d10-96bf-4fb0-820f-f20a44a76b6f
+2 Run Over (DFT) 179 cond:NM id:642f8fdd-6c58-49a3-904c-27f717cae980
+3 Goobbue Gardener (FIN) 188 cond:NM id:b7c3544a-5dd5-423e-8a40-ac4803db8adc
+2 Something Worth Saving (FRA) 114 cond:NM id:02ee7817-40af-4fcf-a2df-eb218b669281
+4 Guardian of the Halls (HOB) 127 cond:NM id:4265caec-8c28-44cd-8e6b-90b5af926d3c
+6 Warg Tactics (HOB) 139 cond:NM id:b06d9cee-bb0f-4fe7-ab2a-b55d36461aec
+8 Attercop (HOB) 116 cond:NM id:81263d5d-e402-4813-9458-161112da27ab
+5 Quarrel (HOB) 135 cond:NM id:5900a0b4-aa89-4019-94c9-7e9ea3b4792e
+3 Wargling (HOB) 140 cond:NM id:1ccbf823-846f-4f09-9c67-1deebb5d1d92
+3 Undercover Skrull (MSH) 194 cond:NM id:90b9a3c0-3fd6-403e-9d6c-201342fea0ad
+2 Knight of Wundagore (MSH) 175 cond:NM id:f3003766-9383-44e0-8b51-35ccbed137ed
+2 Sparring Dummy (TLA) 197 cond:NM id:520f5a03-ff5a-43ed-8f15-cf24596d60cd
+1 Ana Battlemage (PLC) 124 cond:NM id:dafbeae0-17e3-4a29-bd02-9f45b549b990
+1 Kapow! (SPM) 103 cond:NM id:cec575f6-43c9-41c6-a996-bb806bf82185
+1 Mister Hyde, Monster Within (MSH) 176 cond:NM id:3cf30476-ed92-4dc2-86b7-2b5fd60a2de7
+1 Oakenform (W17) 25 cond:NM id:aae3e893-cc4c-46a2-882f-a3126ef39c57
+1 Wood Elves (HOB) 142 cond:NM id:2476e42b-b209-4207-8ed9-cb668f89b218
+1 Felling Blow (FDN) 105 cond:NM id:96948ae3-b15d-4d6d-aa73-9f52084cd903
+1 Wary Okapi (GRN) 149 cond:NM id:54f26697-0d4b-4af4-a644-3d0ae13f1d2e
+1 Krosan Druid (DOM) 167 cond:NM id:c332dc82-7664-44d0-b92a-a3d867399884
+1 Thornfist Striker (SOS) 164 cond:NM id:f6cb838e-a06a-46ae-a30f-e5192178c1cc
+1 Fblthp, Knows the Way (FRA) 258 cond:NM id:28fbb55a-5c9d-45ee-bf42-a84b1048f5d2
+1 Adaptive Sporesinger (ONE) 157 cond:NM id:3db6d202-9c6f-4485-9224-173b23de7054
+1 Ainok Artillerist (DTK) 171 cond:NM id:3a4c8964-06e4-4a24-9a7e-9cac0fb8518e
+1 Brambleguard Veteran (BLB) 165 cond:NM id:bac9f6f8-6797-4580-9fc4-9a825872e017
+1 Beast Within (SOC) 263 cond:NM id:2a000bb0-1dc4-4fda-b26d-d89cc8daf930
+1 Blanchwood Armor (FDN) 213 cond:NM id:1fd7ec1a-dafa-42ca-bc25-f6848fb03f60
+1 Break Down (PIP) 74 cond:NM id:3389f9d7-b8ae-4c51-90f9-b6385517914a
+1 Bearer of Memory (NEO) 174 cond:NM id:540ba70a-bea8-4512-83ba-92dab6d25b52
+1 Brandywine Farmer (LTR) 155 cond:NM id:1c24b5fa-506d-4eaf-881b-bc282c74a16c
+1 Cryptid Inspector (DSK) 174 cond:NM id:820c2932-2e23-4f67-92d0-a630aec6f1b4
+1 Careful Cultivation (WOC) 122 cond:NM id:68d56fac-4dca-47b8-b48e-0a3d532004a5
+1 Carnivorous Canopy (ONE) 162 cond:NM id:7b43ba43-f7ae-4e00-b797-2360c3ccd839
+1 Crossroads Watcher (ECL) 173 cond:NM id:6d62fcbb-f1a0-46ce-a4af-2a33bcc3ac8e
+1 Contagious Vorrac (ONE) 164 cond:NM id:18af2c85-e58f-4043-99d3-e90121348aca
+1 Evolution Witness (MH3) 151 cond:NM id:4d89283e-9783-4006-9294-4ae0473d2ce6
+1 Ember Weaver (A25) 169 cond:NM id:b3215b51-01df-4670-994d-b4d7a57b80f8
+1 Fear of Exposure (DSK) 177 cond:NM id:93bb4abc-5af1-4cf5-919b-244b6a36f8ec
+1 Grow from the Ashes (FDN) 225 cond:NM id:42525f8a-aee7-4811-8f05-471b559c2c4a
+1 Gilt-Leaf's Embrace (ECL) 177 cond:NM id:739e5ab5-d562-407a-906e-c5c5173ad325
+1 Hexbane Tortoise (DMU) 166 cond:NM id:acd5a635-bcf5-4a05-b00b-bf40322823fe
+1 Historian's Wisdom (NEO) 192 cond:NM id:941f91bb-f5a3-4cca-85b5-b610502460bb
+1 Heir of the Ancient Fang (NEO) 191 cond:NM id:d45daa56-6ad8-4df7-9d81-3193fd32e574
+1 Horned Sliver (TMP) 234 cond:NM id:d0175cec-e64c-45c6-9208-76127e76a7cf
+1 Ichorspit Basilisk (ONE) 170 cond:NM id:0955b64f-6721-4fa6-b161-cae404cb5b9f
+1 Krosan Grip (C21) 198 cond:NM id:d3571dee-7b90-4c0c-abc7-59b515ffa129
+1 Loxodon Surveyor (DFT) 167 cond:NM id:cd1cecb1-6776-4495-be56-b7dde65453f1
+1 Larval Scoutlander (EOE) 194 cond:NM id:d6083f43-58dc-46fc-aeff-347b1080417b
+1 Loathsome Chimera (THB) 177 cond:NM id:3afe6283-3642-4883-ac6e-83ae3280af9c
+1 Mona Lisa, Science Geek (TMT) 123 cond:NM id:c2164204-120c-4dff-86ac-46ca9012ccd9
+1 Maze's Mantle (ONE) 174 cond:NM id:bc79106b-9aa2-4add-b9ca-e3c7aafd9821
+1 Novel Nunchaku (TMT) 127 cond:NM id:f37ef012-c566-4d16-acf8-6079244907be
+1 Peregrin Took (LTR) 315 cond:NM id:fbbdd288-83ec-4be9-b55f-17771fd5ecc4
+1 Peregrin Took (LTR) 181 cond:NM id:f5baee8d-88e7-4468-94a9-66ca8e2caf15
+1 Quina, Qu Gourmet (FIN) 194 cond:NM id:4f352b5e-9731-4a8e-b872-db5d3bf32211
+1 Shattered Wings (EOE) 206 cond:NM id:bbece737-bd4f-4dc8-bf5c-f77930246ab1
+1 Scout the Wilderness (DMU) 176 cond:NM id:5ccd67d4-1a22-4378-804d-6e2c93dc4938
+1 Season of Renewal (NEO) 205 cond:NM id:841f0ec2-94c7-4cec-94bb-b365084ca45f
+1 Thrashing Brontodon (FDN) 560 cond:NM id:592364bf-68b5-4ea0-97d6-c7cadce940fd
+1 Spore Crawler (INR) 218 cond:NM id:a2a37c40-6d33-4e32-ab7b-4a7c2d10b757
+1 Thrashing Brontodon (FDC) 237 cond:NM id:d268088d-a929-44eb-804c-02d625a7b019
+1 The Hunger Tide Rises (MH3) 158 cond:NM id:4b44f01b-17e8-4d49-8f38-fd1128114b2f
+1 Unforgiving Aim (ECL) 200 cond:NM id:0bef3905-24f8-419b-aeca-396adfc6d0dc
+1 Veloheart Bike (DFT) 318 cond:NM id:cfdffb27-5035-49c2-b214-abe46a17433d
+1 Wild Hunger (INR) 225 cond:NM id:5d42861d-4dff-41c6-83bb-d599230f7ed1
+1 Yavimaya Sapherd (DOM) 189 cond:NM id:5ef6b657-7273-4abe-92f4-e1e4cda78f96
+1 Thing Swing (MSC) 564 cond:NM id:6db37ee7-4669-4eac-8365-5b20c021691d
+1 Warriors of Wakanda (MSC) 565 cond:NM id:c8a5b28b-ff0d-4680-81cd-0d61e0e55e8e
+1 Kyoshi Island Plaza (TLA) 184 cond:NM id:9c25ea98-9823-4487-bf6b-ee29ce5a4ed8
+1 Training Regimen (MSH) 192 cond:NM id:a27aee6d-1fc3-4307-bb16-b964d723fe2f
+1 Hungry Graffalon (SOS) 151 cond:NM id:030b1272-5990-4bc9-8fc1-82cc05602060
+1 Pestbrood Sloth (SOS) 157 cond:NM id:c1251ae6-2f19-4f84-ab02-6a6cc7ce6056
+1 Nullmage Shepherd (PSAL) B2 cond:NM id:3ac0447a-d873-4d87-b10b-1aab89d48929
+1 Safewright Cavalry (ECL) 191 cond:NM id:f7de412a-9731-4bfc-8fbc-c95988a3dd70
+1 Brood Weaver (MID) 173 cond:NM id:e24e2f49-70f9-445f-af03-2ef43798004a
+1 Break Asunder (DMR) 152 cond:NM id:80f334d2-d450-4a36-9b2e-ce81297b22e3
+1 Bloom Hulk (WAR) 154 cond:NM id:fd1c9129-254d-4d1d-9d95-112292bd6bcc
+1 Cautious Survivor (DSK) 172 cond:NM id:ee2b4c1a-e058-4e06-bc46-e250fd9c9b54
+1 Canopy Baloth (ZNR) 182 cond:NM id:6b04160c-89a7-4dcd-b05d-5dc846824d64
+1 Dwynen, Gilt-Leaf Daen (FDN) 217 cond:NM id:01c00d7b-7fac-4f8c-a1ea-de2cf4d06627
+1 Encroaching Dragonstorm (TDM) 142 cond:NM id:4ddd4477-f8c9-4d05-9177-f8344ba8f40b
+1 Earthrumbler (DFT) 160 cond:NM id:ee386cd0-934a-4b33-9db3-0a9033ab577e
+1 Gift of Strands (LTR) 170 cond:NM id:8c54ee0c-1432-4f20-9a92-2cdfcbab30ac
+1 Giant Spider (DMR) 163 cond:NM id:213c9202-b6f4-43ab-b57f-b97a1da5e263
+1 Hazard of the Dunes (DFT) 165 cond:NM id:c3fbee7a-7e73-43cf-bc39-ccb1c63bf837
+1 Hoarding Recluse (BRO) 186 cond:NM id:6559afec-6bb8-4501-8805-4eb108443048
+1 Harmonious Emergence (NEO) 190 cond:NM id:c92ff968-b436-4313-8375-8a3bb41f9892
+1 Icecave Crasher (EOE) 191 cond:NM id:e6c1ed0c-0c0d-47a7-8ebc-67854cb226e0
+1 Lattice-Blade Mantis (ONE) 173 cond:NM id:f7427def-c4b2-475a-8dc9-7e89409d9abb
+1 Mineshaft Spider (LCI) 202 cond:NM id:b75a3639-a917-4700-a093-14a4cda78d9f
+1 Mowu, Loyal Companion (J25) 79 cond:NM id:790377ad-2b1b-48b7-8ca1-49d56a907162
+1 Plague Nurse (ONE) 179 cond:NM id:5e7eef9e-68ae-4743-ad89-64f6fafbe365
+1 Penumbra Spider (MMA) 157 cond:NM id:e6415bf5-ead8-45a6-8d9c-d160c44cb775
+1 Rust-Shield Rampager (BLB) 190 cond:NM id:c96b01f5-83de-4237-a68d-f946c53e31a6
+1 Super Mutant Scavenger (PIP) 85 cond:NM id:41f48a99-eaf7-42ec-bab3-9ebbc735a82a
+1 Spined Tyrranax (J25) 26 cond:NM id:bb589caa-bba4-4d23-bdfe-7fc37f19bfd6
+1 Threats Around Every Corner (DSK) 200 cond:NM id:7201ee12-9104-48d8-aeec-08a318c8ee10
+1 Temperamental Oozewagg (MH3) 172 cond:NM id:6625df2e-7046-411a-ae86-c46ac0953a0b
+1 Vanille, Cheerful l'Cie (FIN) 211 cond:NM id:91226c1a-63a0-494e-bcf0-77c2d6f49213
+1 Atmospheric Greenhouse (EOE) 171 cond:NM id:bf05e378-7a0c-49e3-8c6e-c0fd56796434
+1 Alacrian Jaguar (DFT) 152 cond:NM id:2bd40bca-aa54-4e52-8d48-b3709a11e633
+1 Baloth Woodcrasher (CMD) 143 cond:NM id:65e61cb3-485b-41d8-bbef-a7e9e1c30047
+1 Elfhame Wurm (DMU) 161 cond:NM id:ef2dc99b-083d-473e-b352-e8264353e85b
+1 Germinating Wurm (EOE) 187 cond:NM id:fcde173a-6314-4904-bddd-68b2ab1e4867
+1 Kraul Foragers (J22) 682 cond:NM id:dbae954a-faf5-47db-bdee-312652086df5
+1 Venomous Brutalizer (ONE) 193 cond:NM id:dd9df44a-a0ab-435f-914c-aa11cd88f4ec
+1 Voice of the Vermin (SNC) 163 cond:NM id:bfe4e0eb-23a5-46a5-b719-5a6f9a1fc4ce
+1 Venus, Torn Between Worlds (TMT) 136 cond:NM id:fcb59b16-3d76-478e-9306-969dd2cb1b5a
+1 Yedora, Grave Gardener (DSC) 209 cond:NM id:7b852b55-bee1-46fc-87e4-5c01b90bbd43
+1 Linebreaker Baloth (DMU) 168 cond:NM id:15cc59c7-6478-4f84-898a-7e0fed10f004
+1 Oil-Gorger Troll (ONE) 177 cond:NM id:78493579-1fad-4664-96d7-195bf59ceef2
+1 Rydia's Return (FIN) 198 cond:NM id:40a06165-2835-4610-86a1-7f684992fcf2
+1 Slimefoot's Survey (DMU) 178 cond:NM id:622f96fc-179a-4ff6-95a5-de721492f7eb
+1 Tyrranax Atrocity (ONE) 188 cond:NM id:157cf43c-f7f2-4362-bfc8-11682e94b747
+1 Tales of Master Seshiro // Seshiro's Living Legacy (NEO) 210 cond:NM id:512bc867-3a86-4da2-93f0-dd76d6a6f30d
+1 Trollbred Guardian (RNA) 148 cond:NM id:8e3e51f6-7091-4cf3-86a3-b8c5946f3796
+1 Beorn, Reluctant Host // Till and Tend (HOB) 118 cond:NM id:804589b7-3ef9-473d-97cc-c61a2d41f70d
+1 Doc Samson, Super Psychiatrist (MSH) 164 cond:NM id:19dc5fcc-d05d-41a0-84c5-2dec996f3e4f
+1 Affectionate Indrik (FDN) 211 cond:NM id:2da8347d-06a4-46e0-a55e-cc2da4660263
+1 Colossal Dreadmask (MH3) 148 cond:NM id:98164430-64c1-465f-b786-45753c965f44
+1 Diamond Weapon (FIN) 183 cond:NM id:6ce7f494-2a19-4b11-94d4-fc5e5a7068bd
+1 Dusyut Earthcarver (TDM) 141 cond:NM id:b98ecc96-f557-479a-8685-2b5487d5b407
+1 Flopsie, Bumi's Buddy (TLA) 179 cond:NM id:082f4abc-c09f-42cf-977f-060875dfd411
+1 Groffskithur (MRD) 121 cond:NM id:75e84098-c15c-40f4-9d8a-3fa5da26a268
+1 Hooting Mandrills (UMA) 170 cond:NM id:6dfbd094-1d59-4539-80e1-595227d3e64d
+1 Lashwhip Predator (EOE) 195 cond:NM id:24553e98-29a9-47e3-91c7-9add708d9ad1
+1 Quakestrider Ceratops (FDN) 110 cond:NM id:067f72c2-ead6-4879-bc9d-696c9f87c0b2
+1 Quickbeam, Upstart Ent (LTR) 183 cond:NM id:b889037f-b95f-4756-80aa-04097d2818c3
+1 Roar of the Wurm (EMA) 182 cond:NM id:7b55e5ab-f437-477d-8c21-eb96f03f089e
+1 Symbiotic Beast (DMR) 180 cond:NM id:cf013aa4-76d6-4378-8916-d10f591f225a
+1 Siege Wurm (RVR) 155 cond:NM id:19c55fc1-11e5-4e67-ba49-604f5b574c2d
+1 Skyscythe Engulfer (ONE) 183 cond:NM id:d7898399-3c52-402c-9cd7-baad2cb7f00e
+1 Topiary Panther (MKM) 179 cond:NM id:03d0365e-6dee-4236-a997-6761e3cde90d
+1 Woolly Loxodon (A25) 195 cond:NM id:18ea1434-16c4-4b1a-8728-806360131587
+1 Wurmweaver Coil (GPT) 99 cond:NM id:661580bc-b5e5-48ce-b855-c177f1c61742
+1 Rocksteady, Crash Courser (TMT) 131 cond:NM id:ebbb5756-80fa-406f-8daa-be1f5a6c3c80
+3 Walltop Sentries (TLA) 202 cond:NM id:e55f1c63-58f6-4e2b-aaeb-f2d5faca47a2
+2 Clifftop Lookout (FDC) 195 cond:NM id:af8090e5-039e-4c74-b0fb-a6428d6340c1
+3 Druid of the Spade (BLB) 170 cond:NM id:6b485cf7-bad0-4824-9ba7-cb112ce4769f
+3 Spike Feeder (TSB) 84 cond:NM id:759522b6-264c-4a02-ad0a-e767e20f0ab1
+2 The Fabulous Frog-Man (MSC) 559 cond:NM id:9307100e-2d7e-42a9-9951-24af01ab9ded
+2 Little Bear (HOB) 128 cond:NM id:8a50858a-33b5-4c45-9c31-5956ae5a33a6
+2 Inspired Tethermage (FRA) 109 cond:NM id:073f4998-a204-447b-93d5-746ae87fd6a1
+2 Efflorescence (SOS) 144 cond:NM id:79b9ace7-eceb-4f97-9ee7-d5ee3e0b3515
+2 Greenhouse Propagator (FRA) 104 cond:NM id:a56e0f91-b128-4693-a949-53cb403f4fbf
+3 Arlinn's Wolf (WAR) 151 cond:NM id:747223a5-c669-4d0e-a062-265eb47710cd
+4 Ambush Wolf (FDN) 98 cond:NM id:2903832c-318e-42ab-bf58-c682ec2f7afd
+5 Bestow Greatness (DFT) 155 cond:NM id:b6a5adee-3482-4c5b-9260-58efa8fec5ba
+4 Broken Wings (FDN) 214 cond:NM id:61f9cbeb-cc9c-4562-be65-8a77053faefe
+2 Beast-Kin Ranger (FDN) 100 cond:NM id:0102e0be-5783-4825-9489-713b1b1df0b2
+2 Bard's Bow (FIN) 174 cond:NM id:2ac03e90-1e16-453f-88e4-a0448db73403
+2 Band Together (J22) 631 cond:NM id:7e35b793-1b2c-4194-8186-c907197ff89c
+2 Champion of Dusan (TDM) 137 cond:NM id:c51dcdab-38ee-4804-8859-09adc353c182
+2 Diplomatic Relations (EOE) 177 cond:NM id:e0a104c5-61fb-4733-97ab-a31a15a49443
+2 Defiant Survivor (DSK) 175 cond:NM id:327772f3-5a87-47af-9308-c1119ad2711d
+4 Excavation Mole (IKO) 150 cond:NM id:3a1712dc-8f4c-407f-83ea-3a1c59c437d1
+2 Eldrazi Repurposer (MH3) 150 cond:NM id:37f79ba7-7b65-4387-b498-f770816ce8dd
+2 Eager Trufflesnout (FDN) 102 cond:NM id:a6e8433d-eb2a-43d1-b59b-7d70ff97c8e7
+2 Frantic Strength (DSK) 179 cond:NM id:bbd9d35d-7fd0-4193-9f7e-b8a59fae4ac5
+2 Grasping Longneck (DSK) 180 cond:NM id:7fddcd48-3efe-4b56-9d69-9659b3dc6021
+3 Greenhouse // Rickety Gazebo (DSK) 181 cond:NM id:a22e8038-0706-47ec-bfda-f421a4912774
+2 Hyrax Tower Scout (THB) 173 cond:NM id:bb7f2638-d757-4df6-90b0-b616534dd3a0
+2 Hazardroot Herbalist (BLB) 174 cond:NM id:e2882982-b3a3-4762-a550-6b82db1038e8
+2 Heaped Harvest (BLB) 175 cond:NM id:3b5349db-0e0a-4b15-886e-0db403ef49cb
+2 Honored Dreyleader (BLB) 178 cond:NM id:bc5ee537-52e1-474a-9326-dfacc2a758ab
+2 Inspiring Call (FDN) 226 cond:NM id:3e241642-5172-4437-b694-f6aa159d5cd9
+3 Kraul Stinger (WAR) 165 cond:NM id:46b88fe9-2450-47ee-ac1e-bbbccbf5684f
+2 Loporrit Scout (FIN) 192 cond:NM id:a182bc66-bfda-4bf5-bd12-3de5dba60945
+2 Mutant Chain Reaction (TMT) 125 cond:NM id:8763e0ee-a48e-424f-8bce-132582d5944b
+6 Moldering Gym // Weight Room (DSK) 190 cond:NM id:245d5a61-c40c-4039-aea8-3ad61415b8f0
+4 Mosscoat Goriak (IKO) 167 cond:NM id:c23139d4-0db5-4683-8d49-f4600fbe29e2
+3 Ostrich-Horse (TLA) 188 cond:NM id:5ca3fd45-9301-44ef-afc0-4d7999d66d36
+2 Pothole Mole (DFT) 176 cond:NM id:21c7b59f-fdae-4a11-9784-497a8165d75a
+2 Spineseeker Centipede (DSK) 199 cond:NM id:b50d697c-8358-429b-8f79-7ad9d01a5edd
+2 Signature Slam (MH3) 168 cond:NM id:634e05c9-96da-467a-870d-3af68da53071
+2 Skystinger (EOE) 207 cond:NM id:dfea9941-3675-4c0f-bc4d-981c28deed36
+2 Under the Skin (DSK) 203 cond:NM id:0aaf1ad3-00ad-48ec-a71f-812649d55e14
+2 Villagers of Estwald // Howlpack of Estwald (INR) 224 cond:NM id:319b65f6-a6e6-45ea-9837-bc5831f54205
+2 Veloheart Bike (DFT) 184 cond:NM id:85edde1a-f05c-4ce8-bedd-88359647aa0d
+4 Treeguard Duo (BLB) 200 cond:NM id:89c8456e-c971-42b7-abf3-ff5ae1320abe
+5 Ordinary Bear (HOB) 133 cond:NM id:0feb9817-56e1-465a-851c-b2fe202aa8ae
+3 Troll Negotiations (HOB) 138 cond:NM id:ca0f7bf4-b8a2-4ec4-ad7e-b639de9fa76a
+2 Elvish Regrower (FDN) 104 cond:NM id:2694e3cd-26ed-4a10-ae55-fb84d7800253
+4 Anthropede (DSK) 167 cond:NM id:51216ab0-9806-4faa-afbd-143e95dc255b
+4 Bristling Boar (IKO) 146 cond:NM id:c3c3243c-e9af-4b7d-8296-f7714436e571
+3 Bashful Beastie (DSK) 169 cond:NM id:c20fa7ee-a4c2-4eb0-9467-195f3b894fa0
+4 Cackling Prowler (FDN) 101 cond:NM id:1bd8e971-c075-4203-8d83-c28f22d4f9b9
+2 Centaur Nurturer (WAR) 156 cond:NM id:bf020acb-e0c6-43b4-8324-0f2ec68b73d6
+2 Drix Fatemaker (EOE) 178 cond:NM id:1beb7566-305e-4091-bdc4-cf4c789ac05a
+2 Earthbending Lesson (TLA) 176 cond:NM id:eccd63b3-3a3a-4661-9d6e-fb8152429bdb
+3 Fang Guardian (DFT) 162 cond:NM id:6db483a7-c9f0-449d-be97-77dbd6d3a27a
+2 Foggy Swamp Vinebender (TLA) 180 cond:NM id:78a75317-94f7-47a4-b4da-5a027fa73248
+2 Gigantoad (FIN) 187 cond:NM id:bc10d648-4053-460f-bc52-9c20477bf6de
+2 Geothermal Kami (NEO) 186 cond:NM id:559d7162-39fc-4d99-8c5f-b40a765b883a
+4 Migratory Greathorn (IKO) 165 cond:NM id:6a2a287b-b83f-444f-84f7-e388beb616c2
+4 Polliwallop (BLB) 189 cond:NM id:6bc4963c-d90b-4588-bdb7-85956e42a623
+4 Sagu Pummeler (TDM) 156 cond:NM id:def9cb5b-4062-481e-b682-3a30443c2e56
+2 Trade Route Envoy (TDM) 163 cond:NM id:f0c89d95-d697-4cfa-9dfa-52d7adb96176
+3 Treetop Snarespinner (FDN) 114 cond:NM id:88e68fa3-159d-49a6-8ac6-afc9bd6f1718
+2 Tapestry Warden (EOE) 209 cond:NM id:7cbbab6c-43ae-4e50-97ce-532a3316591a
+2 Treetop Sentries (BLB) 201 cond:NM id:e16d4d6e-1fe5-4ff6-9877-8c849a24f5e0
+2 Voracious Typhon (THB) 203 cond:NM id:efa2bccb-0e01-4629-b9a8-5c0ea26239b3
+4 Badgermole (TLA) 166 cond:NM id:aabbd420-b7fc-496f-9168-bad823d51d9e
+2 Declare Dominance (M19) 175 cond:NM id:78271f34-f62e-4771-b430-b121097b8fb6
+2 Elfsworn Giant (FDN) 103 cond:NM id:5128a5be-ffa6-4998-8488-872d80b24cb2
+4 Flycatcher Giraffid (IKO) 153 cond:NM id:1988e220-d746-46e4-a534-164203e63c14
+2 Full Steam Ahead (OTJ) 164 cond:NM id:084748d8-7169-4e86-a69c-631c6d7d3a1e
+2 Wumpus Aberration (MH3) 176 cond:NM id:23c19f67-834c-4709-9038-7916ac0921eb
+2 Wickerfolk Thresher (DSK) 207 cond:NM id:b3a74892-20cd-47f7-b514-a4c7f14cca8b
+2 Territory Culler (MH3) 173 cond:NM id:9c249aa6-c65c-4572-8e2e-c3899638ecce
+2 Needletooth Pack (FDN) 108 cond:NM id:993c1679-e02b-44f2-b34e-12fd6b5142e9
+2 Rootwise Survivor (DSK) 196 cond:NM id:d843c242-088f-4131-9e52-7ee2d0db5e20
+2 Ragamuffin Raptor (TMT) 130 cond:NM id:2edc1d40-3154-4ec0-88c7-faf35fd5e560
+2 Silverback Shaman (M20) 195 cond:NM id:4e97e62e-4a77-4512-b5fa-400e01517e23
+2 Summon: Fat Chocobo (FIN) 202 cond:NM id:32eb192b-de6b-4814-8077-628d343d014e
+2 Thundering Ceratok (WAR) 179 cond:NM id:9888d9a4-ad72-43f6-8031-1031877171a9
+2 Super Strength (MSH) 189 cond:NM id:1d24d200-63d4-44cf-8d3a-6c6ece5e16ff
+2 Wakandan Royal Guard (MSH) 195 cond:NM id:9bf0b1e9-32b5-4591-8dd2-6b5f9768c72d
+2 Wilderland Scrounger (HOB) 141 cond:NM id:63078f42-f404-4c61-86be-45d934393b0a
+2 Edgar, Moonlit Sovereign (FRA) 257 cond:NM id:dad6afc9-8505-4cdd-bf79-e9ba4670f2bb
+5 Boughside Wanderers (HOB) 121 cond:NM id:71bec005-2925-4944-be16-2cc5eb30f5d6
+3 Old Fat Spider (HOB) 132 cond:NM id:e0c0f842-40fe-4776-a988-a35216bcfd47
+2 Ghalta the Unstoppable (FRA) 260 cond:NM id:1d535b5f-c916-4f16-89a7-9477578826d2
+3 Apothecary Stomper (FDN) 99 cond:NM id:680b7b0c-0e1b-46ce-9917-9fc6e05aa148
+3 Balamb T-Rexaur (FIN) 173 cond:NM id:e5857b1b-73bc-458e-b26b-7ed8bef785f3
+3 Fungal Colossus (EOE) 184 cond:NM id:9dc9559f-cece-4c85-807c-158291666007
+4 Greater Sandwurm (IKO) 157 cond:NM id:d90c5650-7eb2-480a-856e-a04406096830
+4 Honey Mammoth (IKO) 158 cond:NM id:84b9bee2-b973-4de7-b72d-7f36f8e8153c
+3 Migrating Ketradon (DFT) 170 cond:NM id:a9ba2219-8184-4141-8708-845cb0957299
+4 Primordial Wurm (WAR) 174 cond:NM id:fc0e8298-adac-4922-8824-a1fafa089f72
+2 Rust Goliath (BRO) 204 cond:NM id:8348f73d-4226-4296-9d51-a2c497ee8270
+2 Slavering Branchsnapper (DSK) 198 cond:NM id:5ed7ca4d-5895-4074-8315-656363d14862
+2 Saber-Tooth Moose-Lion (TLA) 194 cond:NM id:b15f302d-c451-4e79-a5af-75ee3ba4cadf
+2 Warped Tusker (MH3) 16 cond:NM id:2b5f3a1a-8514-4598-be3d-c3be719f6951

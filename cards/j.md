@@ -27,3 +27,15 @@
 1 owned
 
 - 1x MSH 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L165)
+
+## Jibbirik Omnivore
+
+3 owned
+
+- 3x DFT 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L654)
+
+## Jukai Trainee
+
+1 owned
+
+- 1x NEO 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L577)

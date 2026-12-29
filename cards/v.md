@@ -16,11 +16,24 @@
 
 - 1x MOC 289 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L167)
 
+## Vanille, Cheerful l'Cie
+
+1 owned
+
+- 1x FIN 211 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L764)
+
 ## Vaultguard Trooper
 
 1 owned
 
 - 1x EOE 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L447)
+
+## Veloheart Bike
+
+3 owned
+
+- 2x DFT 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L844)
+- 1x DFT 318 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L729)
 
 ## Vengeful Possession
 
@@ -28,11 +41,35 @@
 
 - 2x DSK 162 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L364)
 
+## Venomous Brutalizer
+
+1 owned
+
+- 1x ONE 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L771)
+
+## Venomsac Lagac
+
+3 owned
+
+- 3x DFT 185 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L649)
+
+## Venus, Torn Between Worlds
+
+1 owned
+
+- 1x TMT 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L773)
+
 ## Vessel of Volatility
 
 1 owned
 
 - 1x SOI 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L144)
+
+## Veteran Explorer
+
+1 owned
+
+- 1x WTH 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L539)
 
 ## Viashino Branchrider
 
@@ -46,11 +83,35 @@
 
 - 1x MH1 153 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L225)
 
+## Villagers of Estwald // Howlpack of Estwald
+
+2 owned
+
+- 2x INR 224 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L843)
+
+## Virulent Sliver
+
+1 owned
+
+- 1x FUT 155 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L540)
+
 ## Vision of Love
 
 1 owned
 
 - 1x MSH 158 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L71)
+
+## Vitaspore Thallid
+
+1 owned
+
+- 1x PLC 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L559)
+
+## Voice of the Vermin
+
+1 owned
+
+- 1x SNC 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L772)
 
 ## Voidpouncer
 
@@ -88,6 +149,12 @@
 3 owned
 
 - 3x ONE 155 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L365)
+
+## Voracious Typhon
+
+2 owned
+
+- 2x THB 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L867)
 
 ## Vulshok Berserker
 
