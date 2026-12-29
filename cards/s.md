@@ -4,12 +4,275 @@
 
 [Back to the index](../README.md)
 
-## Steam Vents
+## Sarpadian Simulacrum
 
-5 owned, 1 proxy
+2 owned
 
-- 1x GRN 257 foil en NM → [trade-binder](../containers/trade-binder.grimoire#L4)
-- 1x GRN 257 nonfoil en **PROXY** → [rakdos-midrange](../containers/rakdos-midrange.grimoire#L5)
-- 2x GRN 257 nonfoil en → [izzet-phoenix](../containers/izzet-phoenix.grimoire#L4)
-- 1x GRN 257 nonfoil en → [temur-rhinos](../containers/temur-rhinos.grimoire#L4)
-- 1x RTR 247 foil en → [izzet-phoenix](../containers/izzet-phoenix.grimoire#L5)
+- 2x MH3 135 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L232)
+
+## Sawblade Scamp
+
+2 owned
+
+- 2x ONE 292 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L243)
+
+## Sazacap's Brew
+
+1 owned
+
+- 1x BLB 151 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L136)
+
+## Scalestorm Summoner
+
+2 owned
+
+- 2x OTJ 144 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L353)
+
+## Scorched Rusalka
+
+1 owned
+
+- 1x MM3 110 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L34)
+
+## Scorching Dragonfire
+
+2 owned
+
+- 2x DSK 156 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L300)
+
+## Sear
+
+1 owned
+
+- 1x ECL 154 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L138)
+
+## Seize Opportunity
+
+3 owned
+
+- 3x TDM 119 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L354)
+
+## Shatter
+
+2 owned
+
+- 2x RIX 114 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L293)
+
+## Shinka Gatekeeper
+
+1 owned
+
+- 1x BOK 117 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L151)
+
+## Shiny Impetus
+
+1 owned
+
+- 1x LTC 227 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L222)
+
+## Shock
+
+5 owned
+
+- 1x 7ED 219 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L11)
+- 1x 9ED 220 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L10)
+- 3x MKM 144 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L230)
+
+## Shrapnel Slinger
+
+1 owned
+
+- 1x ONE 148 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L137)
+
+## Shredded Sails
+
+4 owned
+
+- 4x IKO 136 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L294)
+
+## Siege of Towers
+
+2 owned
+
+- 2x RVR 123 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L295)
+
+## Siege Smash
+
+2 owned
+
+- 2x MH3 136 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L298)
+
+## Sif's Spearmaster
+
+1 owned
+
+- 1x MSC 765 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L155)
+
+## Skewer the Critics
+
+1 owned
+
+- 1x RVR 124 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L158)
+
+## Skirk Drill Sergeant
+
+1 owned
+
+- 1x LGN 112 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L133)
+
+## Skittering Precursor
+
+2 owned
+
+- 2x MH3 137 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L350)
+
+## Skycrash
+
+1 owned
+
+- 1x DFT 146 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L139)
+
+## Slumbering Cerberus
+
+2 owned
+
+- 2x FDN 94 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L296)
+
+## Smashing Spree
+
+1 owned
+
+- 1x MSC 555 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L73)
+
+## Smaug's Fury
+
+6 owned
+
+- 6x HOB 111 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L256)
+
+## Smelt
+
+1 owned
+
+- 1x M19 158 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L14)
+
+## Smelt-Ward Ignus
+
+1 owned
+
+- 1x RNA 116 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L75)
+
+## Smite the Deathless
+
+2 owned
+
+- 2x LTR 148 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L280)
+
+## Snowslope Hunter
+
+2 owned
+
+- 2x HOB 112 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L319)
+
+## Sokenzan Smelter
+
+1 owned
+
+- 1x NEO 164 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L132)
+
+## Solstice Revelations
+
+2 owned
+
+- 2x TLA 153 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L310)
+
+## Soulbright Flamekin
+
+1 owned
+
+- 1x A25 151 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L135)
+
+## Sparkspitter
+
+1 owned
+
+- 1x FUT 109 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L163)
+
+## Spelleater Wolverine
+
+4 owned
+
+- 4x IKO 137 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L352)
+
+## Spicy Oatmeal Pizza
+
+2 owned
+
+- 2x TMT 109 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L355)
+
+## Spitting Earth
+
+1 owned
+
+- 1x 7ED 220 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L58)
+
+## Sprouting Goblin
+
+2 owned
+
+- 2x EOC 90 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L292)
+
+## Stampede Rider
+
+3 owned
+
+- 3x THB 155 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L351)
+
+## Starke of Rath
+
+1 owned
+
+- 1x TMP 205 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L179)
+
+## Steampath Charger
+
+2 owned
+
+- 2x BLB 153 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L297)
+
+## Stensia Masquerade
+
+1 owned
+
+- 1x INR 172 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L161)
+
+## Stingscourger
+
+1 owned
+
+- 1x EMA 149 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L59)
+
+## Summon: G.F. Ifrit
+
+1 owned
+
+- 1x FIN 369 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L221)
+
+## Sunset Strikemaster
+
+2 owned
+
+- 2x TDM 126 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L299)
+
+## Super Speed
+
+2 owned
+
+- 2x MSH 154 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L7)
+
+## Sure Strike
+
+6 owned
+
+- 5x FDN 209 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L301)
+- 1x M21 163 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L134)

@@ -1,108 +1,3648 @@
 {
   "format": "grimoire/1",
-  "name": "shocks example",
-  "revision": 1,
-  "digest": "sha256:2463409be6e297d77abc0047997c0b68cdac73b483cc7026e80110f0c45f6553",
-  "updated_at": "2026-12-29T15:00:23+00:00",
+  "name": "my-mtg-grimorie",
+  "revision": 3,
+  "digest": "sha256:a3a248166581c5fe3bc6493f2bb34ae67de9693e8b02789abb287de92bd5baf0",
+  "updated_at": "2026-12-29T15:46:07+00:00",
+  "history": [
+    "sha256:2463409be6e297d77abc0047997c0b68cdac73b483cc7026e80110f0c45f6553",
+    "sha256:eae2b5ac7ece24f1aaef56eaf7c1833577b6f59f012ba9605eb93692c958d4af"
+  ],
   "containers": [
     {
-      "id": "izzet-phoenix",
-      "kind": "deck",
-      "name": "Izzet Phoenix",
-      "cards": [
-        {
-          "qty": 2,
-          "name": "Steam Vents",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "grn",
-          "number": "257",
-          "scryfall_id": "b8ebe3cf-7143-453a-b0ef-2f5bdaac3185"
-        },
-        {
-          "qty": 1,
-          "name": "Steam Vents",
-          "finish": "foil",
-          "lang": "en",
-          "set": "rtr",
-          "number": "247",
-          "scryfall_id": "de911c88-f5c8-4955-9fa5-1f28a9b17236"
-        }
-      ]
-    },
-    {
-      "id": "rakdos-midrange",
-      "kind": "deck",
-      "name": "Rakdos Midrange",
-      "cards": [
-        {
-          "qty": 2,
-          "name": "Blood Crypt",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "rtr",
-          "number": "238",
-          "scryfall_id": "8bd5828b-8dcd-4ce6-b834-ebe9cbaa12d1"
-        },
-        {
-          "qty": 1,
-          "name": "Steam Vents",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "grn",
-          "number": "257",
-          "proxy": true
-        }
-      ]
-    },
-    {
-      "id": "temur-rhinos",
-      "kind": "deck",
-      "name": "Temur Rhinos",
+      "id": "red-mv1-3",
+      "kind": "unsorted",
+      "name": "Red, mana value 1-3",
       "cards": [
         {
           "qty": 1,
-          "name": "Steam Vents",
+          "name": "Goblin Motivator",
           "finish": "nonfoil",
           "lang": "en",
-          "set": "grn",
-          "number": "257",
-          "scryfall_id": "b8ebe3cf-7143-453a-b0ef-2f5bdaac3185"
-        },
-        {
-          "qty": 2,
-          "name": "Breeding Pool",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "rna",
-          "number": "246",
-          "scryfall_id": "bb54233c-0844-4965-9cde-e8a4ef3e11b8"
-        }
-      ]
-    },
-    {
-      "id": "trade-binder",
-      "kind": "binder",
-      "name": "Trade binder",
-      "cards": [
-        {
-          "qty": 1,
-          "name": "Steam Vents",
-          "finish": "foil",
-          "lang": "en",
-          "set": "grn",
-          "number": "257",
+          "set": "m19",
+          "number": "143",
           "condition": "NM",
-          "scryfall_id": "b8ebe3cf-7143-453a-b0ef-2f5bdaac3185"
+          "scryfall_id": "94b3a4fb-9024-45ef-a54b-cf3a9fa5b9c2"
         },
         {
           "qty": 1,
-          "name": "Breeding Pool",
+          "name": "Maximize Velocity",
           "finish": "nonfoil",
-          "lang": "ja",
+          "lang": "en",
+          "set": "grn",
+          "number": "111",
+          "condition": "NM",
+          "scryfall_id": "ebb7a2aa-f002-4f05-b9ec-8adee4c65e46"
+        },
+        {
+          "qty": 1,
+          "name": "Hawkeye's Bow",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "132",
+          "condition": "NM",
+          "scryfall_id": "485be72b-d784-4886-bb3a-48cff8f781c6"
+        },
+        {
+          "qty": 2,
+          "name": "Super Speed",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "154",
+          "condition": "NM",
+          "scryfall_id": "2aa2e596-e5e0-4c60-8eea-14adda1cdaae"
+        },
+        {
+          "qty": 1,
+          "name": "Ancestral Anger",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "sos",
+          "number": "106",
+          "condition": "NM",
+          "scryfall_id": "6c5a93d6-d4ab-4062-bb3c-1b5330bf15ad"
+        },
+        {
+          "qty": 1,
+          "name": "Voldaren Epicure",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "inr",
+          "number": "405",
+          "condition": "NM",
+          "scryfall_id": "1cd8c532-132d-4291-b111-8f1ff6064bf6"
+        },
+        {
+          "qty": 1,
+          "name": "Shock",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "9ed",
+          "number": "220",
+          "condition": "NM",
+          "scryfall_id": "ec8b241a-a58e-440a-8591-91dce118bd95"
+        },
+        {
+          "qty": 1,
+          "name": "Shock",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "7ed",
+          "number": "219",
+          "condition": "NM",
+          "scryfall_id": "ea653772-a5fe-4416-bef3-fd41133371db"
+        },
+        {
+          "qty": 1,
+          "name": "Warlord's Fury",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dom",
+          "number": "151",
+          "condition": "NM",
+          "scryfall_id": "0ebd63cf-7e8c-4c8d-844d-98535d5f3039"
+        },
+        {
+          "qty": 1,
+          "name": "Voldaren Epicure",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "inr",
+          "number": "182",
+          "condition": "NM",
+          "scryfall_id": "e8fe855c-fe94-4de7-a033-9892a9d6ee0e"
+        },
+        {
+          "qty": 1,
+          "name": "Smelt",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "m19",
+          "number": "158",
+          "condition": "NM",
+          "scryfall_id": "9a13293d-89a7-400c-8309-9f62eeb4769c"
+        },
+        {
+          "qty": 1,
+          "name": "Goblin Banneret",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "grn",
+          "number": "102",
+          "condition": "NM",
+          "scryfall_id": "90b3b56c-5236-4319-b17e-5f71143a7906"
+        },
+        {
+          "qty": 1,
+          "name": "Frostling",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "bok",
+          "number": "103",
+          "condition": "NM",
+          "scryfall_id": "53bb08f9-355d-443e-8f08-a20ef7322e78"
+        },
+        {
+          "qty": 1,
+          "name": "Happy Hogan, Dauntless Driver",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msc",
+          "number": "545",
+          "condition": "NM",
+          "scryfall_id": "4174e5fa-8e28-41c5-ba5c-4ec27b7cd4a3"
+        },
+        {
+          "qty": 1,
+          "name": "Lightning Bolt",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fca",
+          "number": "40",
+          "condition": "NM",
+          "scryfall_id": "e89794ab-6070-4916-936f-2b42fe41d31b"
+        },
+        {
+          "qty": 1,
+          "name": "Ancestral Anger",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "inr",
+          "number": "141",
+          "condition": "NM",
+          "scryfall_id": "eeaca66d-23bd-4e8f-8d4a-c5864dd447be"
+        },
+        {
+          "qty": 1,
+          "name": "Akki War Paint",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "neo",
+          "number": "132",
+          "condition": "NM",
+          "scryfall_id": "f110698e-a343-4eff-ba23-ed7ac5a3f87b"
+        },
+        {
+          "qty": 1,
+          "name": "Borrowed Hostility",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "emn",
+          "number": "121",
+          "condition": "NM",
+          "scryfall_id": "dd91a194-6043-4c2d-afc8-427c38996ef4"
+        },
+        {
+          "qty": 1,
+          "name": "Burst Lightning",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "192",
+          "condition": "NM",
+          "scryfall_id": "aec5d380-d354-4750-931a-6c91853e2edc"
+        },
+        {
+          "qty": 1,
+          "name": "Frantic Scapegoat",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mkm",
+          "number": "347",
+          "condition": "NM",
+          "scryfall_id": "3ae07b33-dcee-41aa-9886-38336d2aff7a"
+        },
+        {
+          "qty": 1,
+          "name": "Frantic Scapegoat",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mkm",
+          "number": "126",
+          "condition": "NM",
+          "scryfall_id": "eb81e343-7242-44b1-9ce6-1dddd104f764"
+        },
+        {
+          "qty": 1,
+          "name": "Electrostatic Bolt",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mrd",
+          "number": "89",
+          "condition": "NM",
+          "scryfall_id": "c455c8d4-6f20-4dcb-8e82-c2bb70d6bc3e"
+        },
+        {
+          "qty": 1,
+          "name": "Frenzied Goblin",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "clu",
+          "number": "135",
+          "condition": "NM",
+          "scryfall_id": "b4353a85-9017-438d-b15b-a1527667bb08"
+        },
+        {
+          "qty": 1,
+          "name": "Flame Discharge",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "neo",
+          "number": "142",
+          "condition": "NM",
+          "scryfall_id": "0b44534f-d10c-4754-8585-5fe9db5fd4ea"
+        },
+        {
+          "qty": 1,
+          "name": "Frenzied Goblin",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "a25",
+          "number": "131",
+          "condition": "NM",
+          "scryfall_id": "50b95c20-552a-41b9-8e65-bee9019d987f"
+        },
+        {
+          "qty": 1,
+          "name": "Firefright Mage",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "plc",
+          "number": "99",
+          "condition": "NM",
+          "scryfall_id": "a6e1f374-d5fc-4f39-ad2a-2c9dad74efd3"
+        },
+        {
+          "qty": 1,
+          "name": "Full Bore",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "eoe",
+          "number": "135",
+          "condition": "NM",
+          "scryfall_id": "cfee64ef-d22d-4024-bc65-59cbd1731d1c"
+        },
+        {
+          "qty": 1,
+          "name": "Firebending Lesson",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "138",
+          "condition": "NM",
+          "scryfall_id": "fa940e68-010e-4b68-be8a-555d7068f7b4"
+        },
+        {
+          "qty": 1,
+          "name": "Fire Nation Cadets",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "134",
+          "condition": "NM",
+          "scryfall_id": "1a3a862c-9c9a-41cd-94d1-2d0cff22a6cd"
+        },
+        {
+          "qty": 1,
+          "name": "Frost Bite",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "khm",
+          "number": "138",
+          "condition": "NM",
+          "scryfall_id": "9423318a-c5a8-48d2-92f5-280d15a050a6"
+        },
+        {
+          "qty": 1,
+          "name": "Scorched Rusalka",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mm3",
+          "number": "110",
+          "condition": "NM",
+          "scryfall_id": "c6b9dd6d-e286-41e8-bd9d-0b42daa5c062"
+        },
+        {
+          "qty": 1,
+          "name": "Torch Courier",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "grn",
+          "number": "119",
+          "condition": "NM",
+          "scryfall_id": "d4c9fc8c-e68f-4636-84b8-877f6ec04b09"
+        },
+        {
+          "qty": 1,
+          "name": "Thunder Magic",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fin",
+          "number": "165",
+          "condition": "NM",
+          "scryfall_id": "9f2b202c-91da-40ec-8324-6b6be7cb3bc8"
+        },
+        {
+          "qty": 1,
+          "name": "Unholy Heat",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mh2",
+          "number": "145",
+          "condition": "NM",
+          "scryfall_id": "2b73d294-6ab1-4051-9b0f-d8e335d37674"
+        },
+        {
+          "qty": 1,
+          "name": "Viashino Branchrider",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dmu",
+          "number": "150",
+          "condition": "NM",
+          "scryfall_id": "1f08749e-05e0-4fb4-a4ae-35e7187584ab"
+        },
+        {
+          "qty": 1,
+          "name": "Goblin Taskmaster",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ons",
+          "number": "210",
+          "condition": "NM",
+          "scryfall_id": "feff65ca-aedf-4434-b701-590d600d1a0b"
+        },
+        {
+          "qty": 1,
+          "name": "Goblin Patrol",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "usg",
+          "number": "193",
+          "condition": "NM",
+          "scryfall_id": "d0fcd8d3-f159-49a1-8dd9-582ae4a0adc3"
+        },
+        {
+          "qty": 1,
+          "name": "Goblin Digging Team",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "6ed",
+          "number": "182",
+          "condition": "NM",
+          "scryfall_id": "83f9cf20-ad89-4942-83f5-17515c538faa"
+        },
+        {
+          "qty": 1,
+          "name": "Hammerhand",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dmu",
+          "number": "129",
+          "condition": "NM",
+          "scryfall_id": "8d858e9e-452b-4281-9379-641ef6ebef39"
+        },
+        {
+          "qty": 1,
+          "name": "Hidden Footblade",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "acr",
+          "number": "34",
+          "condition": "NM",
+          "scryfall_id": "e188fe5a-92ac-4c1c-a9a4-2dd5912cc14e"
+        },
+        {
+          "qty": 1,
+          "name": "Jackal Pup",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "a25",
+          "number": "139",
+          "condition": "NM",
+          "scryfall_id": "9d8743b2-30e3-4d15-89fc-72974747aec5"
+        },
+        {
+          "qty": 1,
+          "name": "Kumano Faces Kakkazan // Etching of Kumano",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "neo",
+          "number": "152",
+          "condition": "NM",
+          "scryfall_id": "28d92cad-45b0-479d-97fc-c175f3a3f259"
+        },
+        {
+          "qty": 1,
+          "name": "Outnumber",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "bfz",
+          "number": "150",
+          "condition": "NM",
+          "scryfall_id": "b3373281-7319-4320-8afb-4546fb55ab4c"
+        },
+        {
+          "qty": 1,
+          "name": "Pedal to the Metal",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "141",
+          "condition": "NM",
+          "scryfall_id": "75d07295-78b7-4f90-82c7-e7a639db9993"
+        },
+        {
+          "qty": 1,
+          "name": "Plasma Bolt",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "eoe",
+          "number": "152",
+          "condition": "NM",
+          "scryfall_id": "a1a1834b-76c2-4496-b8c5-18b69ab34c4c"
+        },
+        {
+          "qty": 1,
+          "name": "Raging Goblin",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "m10",
+          "number": "153",
+          "condition": "NM",
+          "scryfall_id": "aa318c3a-70ae-499a-8022-b380f03fd53f"
+        },
+        {
+          "qty": 1,
+          "name": "Go for Blood",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "j22",
+          "number": "540",
+          "condition": "NM",
+          "scryfall_id": "40185b55-7693-429f-8d0a-2853d6beda90"
+        },
+        {
+          "qty": 1,
+          "name": "Expressive Firedancer",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "sos",
+          "number": "114",
+          "condition": "NM",
+          "scryfall_id": "259b8c45-6241-4206-a34e-34c7f401f47b"
+        },
+        {
+          "qty": 1,
+          "name": "Living History",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "sos",
+          "number": "121",
+          "condition": "NM",
+          "scryfall_id": "2028792c-fd60-40d4-bff7-3b82dbe1ffb5"
+        },
+        {
+          "qty": 1,
+          "name": "HULK SMASH!",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "135",
+          "condition": "NM",
+          "scryfall_id": "374ffb3e-0753-4682-936a-ae6921ace475"
+        },
+        {
+          "qty": 1,
+          "name": "K'un-Lun Warrior",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "140",
+          "condition": "NM",
+          "scryfall_id": "e6e8359d-12be-49be-8cbe-6a3b8506a9e6"
+        },
+        {
+          "qty": 1,
+          "name": "Goblin Cratermaker",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ltc",
+          "number": "218",
+          "condition": "NM",
+          "scryfall_id": "88670dcc-715e-4570-8b0c-f4772a2c99e2"
+        },
+        {
+          "qty": 1,
+          "name": "Devoted Duelist",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tdm",
+          "number": "104",
+          "condition": "NM",
+          "scryfall_id": "bbf9c673-37b4-48ed-a9ea-13f8e3e6c47b"
+        },
+        {
+          "qty": 1,
+          "name": "Lightning Strike",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "136",
+          "condition": "NM",
+          "scryfall_id": "30077b49-b825-4dbb-a0c7-f3992f647df0"
+        },
+        {
+          "qty": 1,
+          "name": "Spitting Earth",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "7ed",
+          "number": "220",
+          "condition": "NM",
+          "scryfall_id": "0db01746-2734-4686-b443-52de8e379bbe"
+        },
+        {
+          "qty": 1,
+          "name": "Stingscourger",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ema",
+          "number": "149",
+          "condition": "NM",
+          "scryfall_id": "617477d7-eb82-4324-b99b-d7c9ecbdcfda"
+        },
+        {
+          "qty": 1,
+          "name": "Rabid Gnaw",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "blb",
+          "number": "147",
+          "condition": "NM",
+          "scryfall_id": "2f815bae-820a-49f6-8eed-46f658e7b6ff"
+        },
+        {
+          "qty": 1,
+          "name": "Fireball",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ima",
+          "number": "128",
+          "condition": "NM",
+          "scryfall_id": "7220aaa0-c457-4067-b1ff-360b161c34e5"
+        },
+        {
+          "qty": 1,
+          "name": "Essence Burn",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fra",
+          "number": "369",
+          "condition": "NM",
+          "scryfall_id": "3802a45a-0a6f-4a1b-85b5-276bbfd67d75"
+        },
+        {
+          "qty": 1,
+          "name": "Manhole Missile",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tmt",
+          "number": "94",
+          "condition": "NM",
+          "scryfall_id": "243e392b-48b0-4e90-ae22-9a696f45e878"
+        },
+        {
+          "qty": 1,
+          "name": "Mouser Foundry",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tmt",
+          "number": "96",
+          "condition": "NM",
+          "scryfall_id": "8aae3bd6-a935-44a5-aa4d-a525b00cbf50"
+        },
+        {
+          "qty": 1,
+          "name": "Lava Coil",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "2x2",
+          "number": "116",
+          "condition": "NM",
+          "scryfall_id": "802c39df-4b92-4acc-92f9-bebd3d405471"
+        },
+        {
+          "qty": 1,
+          "name": "Electrostatic Field",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "otc",
+          "number": "164",
+          "condition": "NM",
+          "scryfall_id": "21923a95-e65e-4f4a-81f8-fc0895beb107"
+        },
+        {
+          "qty": 1,
+          "name": "Fire Urchin",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "clu",
+          "number": "133",
+          "condition": "NM",
+          "scryfall_id": "02530654-03f7-4a42-91f6-f7e0cda71286"
+        },
+        {
+          "qty": 1,
+          "name": "Disintegrate",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "5ed",
+          "number": "219",
+          "condition": "NM",
+          "scryfall_id": "2e1dce58-c0e5-472e-a575-b8d4b5958b3a"
+        },
+        {
+          "qty": 1,
+          "name": "Magma Jet",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ddl",
+          "number": "22",
+          "condition": "NM",
+          "scryfall_id": "b4f4726e-036c-40c1-ba03-d1bb0275c4c6"
+        },
+        {
+          "qty": 1,
+          "name": "Pinecone Strike",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "hob",
+          "number": "107",
+          "condition": "NM",
+          "scryfall_id": "ea174cea-40e5-424e-9734-e39aae6c6b17"
+        },
+        {
+          "qty": 1,
+          "name": "Vision of Love",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "158",
+          "condition": "NM",
+          "scryfall_id": "5604cee1-a2ea-48ed-88f4-6878bd053fc8"
+        },
+        {
+          "qty": 1,
+          "name": "Lightning Strike",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "142",
+          "condition": "NM",
+          "scryfall_id": "88b13bc0-da54-4c3b-917c-7c8345a329f5"
+        },
+        {
+          "qty": 1,
+          "name": "Smashing Spree",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msc",
+          "number": "555",
+          "condition": "NM",
+          "scryfall_id": "1d607221-943f-469b-914b-24b1753a6d2e"
+        },
+        {
+          "qty": 1,
+          "name": "Misty Knight, Hero for Hire",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "145",
+          "condition": "NM",
+          "scryfall_id": "6b963642-a103-44a0-9eb7-9c3fdde181b7"
+        },
+        {
+          "qty": 1,
+          "name": "Smelt-Ward Ignus",
+          "finish": "nonfoil",
+          "lang": "en",
           "set": "rna",
-          "number": "246",
-          "condition": "LP"
+          "number": "116",
+          "condition": "NM",
+          "scryfall_id": "4f24b2b6-b994-455f-b8e6-aa73e1be81b4"
+        },
+        {
+          "qty": 1,
+          "name": "Goblin Locksmith",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "grn",
+          "number": "104",
+          "condition": "NM",
+          "scryfall_id": "cf2bed0a-990a-499a-af0a-52b77557d7cb"
+        },
+        {
+          "qty": 1,
+          "name": "Galvanize",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mkm",
+          "number": "128",
+          "condition": "NM",
+          "scryfall_id": "64ed3bfa-3294-45dd-825e-3afc2580f0d4"
+        },
+        {
+          "qty": 1,
+          "name": "Gilded Ghoda",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "130",
+          "condition": "NM",
+          "scryfall_id": "55685602-a18c-43a4-ac60-13b039672fa4"
+        },
+        {
+          "qty": 1,
+          "name": "Gristle Glutton",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ecl",
+          "number": "144",
+          "condition": "NM",
+          "scryfall_id": "a4164af6-356e-4de2-8377-dbe70434a996"
+        },
+        {
+          "qty": 1,
+          "name": "Akki Blizzard-Herder",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "bok",
+          "number": "91",
+          "condition": "NM",
+          "scryfall_id": "7ce1ee90-67d1-4e83-ae1e-3bd71069aae4"
+        },
+        {
+          "qty": 1,
+          "name": "Acquired Mutation",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "pip",
+          "number": "53",
+          "condition": "NM",
+          "scryfall_id": "19586946-a6a6-4154-a544-15a052483f96"
+        },
+        {
+          "qty": 1,
+          "name": "Arc Trail",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "pca",
+          "number": "39",
+          "condition": "NM",
+          "scryfall_id": "56306d90-7f58-4559-954c-f8ca43d04be8"
+        },
+        {
+          "qty": 1,
+          "name": "Axiom Engraver",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "one",
+          "number": "120",
+          "condition": "NM",
+          "scryfall_id": "c9b3b785-396e-4240-bfa3-58ab53497686"
+        },
+        {
+          "qty": 1,
+          "name": "Axgard Cavalry",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "189",
+          "condition": "NM",
+          "scryfall_id": "fe3cc41a-adae-4c9b-b4d3-03f3ca862fed"
+        },
+        {
+          "qty": 1,
+          "name": "Ancestors' Aid",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "lci",
+          "number": "132",
+          "condition": "NM",
+          "scryfall_id": "e90d5b7d-e27d-42d6-ba7a-d4a6b0dd8549"
+        },
+        {
+          "qty": 1,
+          "name": "Blooming Blast",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "blb",
+          "number": "126",
+          "condition": "NM",
+          "scryfall_id": "0cd92a83-cec3-4085-a929-3f204e3e0140"
+        },
+        {
+          "qty": 1,
+          "name": "Bogardan Lancer",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fut",
+          "number": "95",
+          "condition": "NM",
+          "scryfall_id": "44814464-e5b6-46c6-ac2e-d7234add43f4"
+        },
+        {
+          "qty": 1,
+          "name": "Burning Prophet",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "rvr",
+          "number": "104",
+          "condition": "NM",
+          "scryfall_id": "fdc5436b-9655-4fd4-bb1e-9d6a30dfeb81"
+        },
+        {
+          "qty": 1,
+          "name": "Breaking of the Fellowship",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ltr",
+          "number": "117",
+          "condition": "NM",
+          "scryfall_id": "130f60d0-4fac-4e4e-a938-58f3b96e5335"
+        },
+        {
+          "qty": 1,
+          "name": "Burner Rocket",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "311",
+          "condition": "NM",
+          "scryfall_id": "267c93bd-1313-4c7b-bd6f-91e329932dea"
+        },
+        {
+          "qty": 1,
+          "name": "Barbed Batterfist",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "one",
+          "number": "121",
+          "condition": "NM",
+          "scryfall_id": "de1d02d1-91dc-47d6-bdbe-87602428abfb"
+        },
+        {
+          "qty": 1,
+          "name": "Burner Rocket",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "114",
+          "condition": "NM",
+          "scryfall_id": "ecee6509-1103-4ae5-a2e7-0441f5d4a872"
+        },
+        {
+          "qty": 1,
+          "name": "Blazing Crescendo",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "one",
+          "number": "123",
+          "condition": "NM",
+          "scryfall_id": "d6bfc16a-2871-40a4-b279-636b80491a06"
+        },
+        {
+          "qty": 1,
+          "name": "Bomber Corps",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "rvr",
+          "number": "102",
+          "condition": "NM",
+          "scryfall_id": "65078778-8291-43d0-adf0-05e0e7b671d2"
+        },
+        {
+          "qty": 1,
+          "name": "Boulder Dash",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ecl",
+          "number": "127",
+          "condition": "NM",
+          "scryfall_id": "657a2a24-22d1-4bc2-9f22-ed361ae487e3"
+        },
+        {
+          "qty": 1,
+          "name": "Crushing Pain",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "psal",
+          "number": "C15",
+          "condition": "NM",
+          "scryfall_id": "ca6175ba-e96a-48cb-903f-118028ba30ba"
+        },
+        {
+          "qty": 1,
+          "name": "Choco-Comet",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fin",
+          "number": "132",
+          "condition": "NM",
+          "scryfall_id": "8d8d3903-a7f4-4cd8-8d29-b4a173e4fbb2"
+        },
+        {
+          "qty": 1,
+          "name": "Cast into the Fire",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ltr",
+          "number": "118",
+          "condition": "NM",
+          "scryfall_id": "2ef878cb-27b6-47d8-ad11-bd20529b0e7e"
+        },
+        {
+          "qty": 1,
+          "name": "Dead // Gone",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tsr",
+          "number": "161",
+          "condition": "NM",
+          "scryfall_id": "45b090c7-f1ba-4656-8b51-915fc1876922"
+        },
+        {
+          "qty": 1,
+          "name": "Drill Too Deep",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "eoe",
+          "number": "133",
+          "condition": "NM",
+          "scryfall_id": "b9d3b6e8-47c8-49e3-b204-8b659e127bde"
+        },
+        {
+          "qty": 1,
+          "name": "Dark-Dweller Oracle",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "2x2",
+          "number": "106",
+          "condition": "NM",
+          "scryfall_id": "bd35664f-b99d-46b6-988e-8f2814b0a854"
+        },
+        {
+          "qty": 1,
+          "name": "Deadeye Duelist",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "otj",
+          "number": "119",
+          "condition": "NM",
+          "scryfall_id": "e9a50b7a-8741-4520-8d45-8e6b128c2628"
+        },
+        {
+          "qty": 1,
+          "name": "Electrostatic Infantry",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dmu",
+          "number": "122",
+          "condition": "NM",
+          "scryfall_id": "5ed2d72f-f1cf-45a7-adf7-969f531721ce"
+        },
+        {
+          "qty": 1,
+          "name": "Endrider Catalyzer",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "124",
+          "condition": "NM",
+          "scryfall_id": "55a5a67b-d969-4ba4-9dcc-32d0c2e5c04a"
+        },
+        {
+          "qty": 1,
+          "name": "Fires of Victory",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dmu",
+          "number": "123",
+          "condition": "NM",
+          "scryfall_id": "c58096e5-3cd4-4edd-b71a-3bdb47ab2536"
+        },
+        {
+          "qty": 1,
+          "name": "Fling",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "otp",
+          "number": "24",
+          "condition": "NM",
+          "scryfall_id": "1cddae19-eb96-475c-9800-17ac57df4c0a"
+        },
+        {
+          "qty": 1,
+          "name": "Furious Bellow",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dmu",
+          "number": "126",
+          "condition": "NM",
+          "scryfall_id": "63d05659-bfff-4b73-80f7-a9f31a7ef957"
+        },
+        {
+          "qty": 1,
+          "name": "Flametongue Yearling",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mh2",
+          "number": "350",
+          "condition": "NM",
+          "scryfall_id": "e4d35091-c272-4679-aa20-7889e9cdcd41"
+        },
+        {
+          "qty": 1,
+          "name": "Flame-Chain Mauler",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ecl",
+          "number": "138",
+          "condition": "NM",
+          "scryfall_id": "752d7e8e-0dd0-4ace-9c89-a8f9ce73775e"
+        },
+        {
+          "qty": 1,
+          "name": "Fire Sages",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "136",
+          "condition": "NM",
+          "scryfall_id": "71a9fa44-306f-417a-a9d9-991aff95025c"
+        },
+        {
+          "qty": 1,
+          "name": "Battle-Scarred Goblin",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ltr",
+          "number": "115",
+          "condition": "NM",
+          "scryfall_id": "b91859de-1983-4c9c-a9e6-289c7dba1eb4"
+        },
+        {
+          "qty": 1,
+          "name": "Haste Magic",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fin",
+          "number": "140",
+          "condition": "NM",
+          "scryfall_id": "3af9d100-70ee-4c6c-a762-11a0c4f3ef6f"
+        },
+        {
+          "qty": 1,
+          "name": "Highway Robbery",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "otj",
+          "number": "129",
+          "condition": "NM",
+          "scryfall_id": "31a88429-9204-4a23-a7a8-babbd6bab79f"
+        },
+        {
+          "qty": 1,
+          "name": "Incinerate",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mir",
+          "number": "184",
+          "condition": "NM",
+          "scryfall_id": "409b2be8-5bb6-45e0-ab87-ca73b4e3a396"
+        },
+        {
+          "qty": 1,
+          "name": "Incinerate",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ice",
+          "number": "194",
+          "condition": "NM",
+          "scryfall_id": "9c3f00af-010d-4485-b8b7-47400d99c496"
+        },
+        {
+          "qty": 1,
+          "name": "Ian the Reckless",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "pip",
+          "number": "59",
+          "condition": "NM",
+          "scryfall_id": "4cd46b6a-eb20-4ffa-94e0-47d1d2d46087"
+        },
+        {
+          "qty": 1,
+          "name": "Inordinate Rage",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "znr",
+          "number": "144",
+          "condition": "NM",
+          "scryfall_id": "d0f62bdc-50a0-41a0-ac37-9b0eeb21b6aa"
+        },
+        {
+          "qty": 1,
+          "name": "Item Shopkeep",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fin",
+          "number": "142",
+          "condition": "NM",
+          "scryfall_id": "bd2db3f5-fd0d-4817-af90-6bea1f07e16b"
+        },
+        {
+          "qty": 1,
+          "name": "Iroh's Demonstration",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "141",
+          "condition": "NM",
+          "scryfall_id": "18d15fed-1f8f-4407-a221-a47ce75001a8"
+        },
+        {
+          "qty": 1,
+          "name": "Improvised Club",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "hoc",
+          "number": "197",
+          "condition": "NM",
+          "scryfall_id": "7937d8c7-76c6-4343-9f5e-994cb9e6f42a"
+        },
+        {
+          "qty": 1,
+          "name": "Kindle",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tmp",
+          "number": "184",
+          "condition": "NM",
+          "scryfall_id": "930745eb-b038-4b55-97f3-bf8d99b54d32"
+        },
+        {
+          "qty": 1,
+          "name": "Kickoff Celebrations",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "135",
+          "condition": "NM",
+          "scryfall_id": "4e5590e1-0ac0-4bdd-815b-136bf24ced03"
+        },
+        {
+          "qty": 1,
+          "name": "Keldon Marauders",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ema",
+          "number": "136",
+          "condition": "NM",
+          "scryfall_id": "bf42524c-97e5-40b2-8a6d-d2a1f0a9eb65"
+        },
+        {
+          "qty": 1,
+          "name": "Mouser Attack!",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tmt",
+          "number": "95",
+          "condition": "NM",
+          "scryfall_id": "058490f4-0ada-45e6-b4f0-e433537f52d6"
+        },
+        {
+          "qty": 1,
+          "name": "Nahiri's Sacrifice",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "one",
+          "number": "142",
+          "condition": "NM",
+          "scryfall_id": "98395039-1353-4fa8-b51d-c4e1cadf9263"
+        },
+        {
+          "qty": 1,
+          "name": "Playful Shove",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "blb",
+          "number": "145",
+          "condition": "NM",
+          "scryfall_id": "07956edf-34c1-4218-9784-ddbca13e380c"
+        },
+        {
+          "qty": 1,
+          "name": "Reverberating Summons",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tdm",
+          "number": "117",
+          "condition": "NM",
+          "scryfall_id": "1af19ce8-bc0c-420c-9e3b-9059b4df32cb"
+        },
+        {
+          "qty": 1,
+          "name": "Reiterating Bolt",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mh3",
+          "number": "134",
+          "condition": "NM",
+          "scryfall_id": "51f57902-85d1-4c40-b79c-6cffafb4557a"
+        },
+        {
+          "qty": 1,
+          "name": "Rig for War",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "eoe",
+          "number": "156",
+          "condition": "NM",
+          "scryfall_id": "3edd0515-dcc4-4cb5-8b54-9c00173d8a6d"
+        },
+        {
+          "qty": 1,
+          "name": "Rally at the Hornburg",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ltr",
+          "number": "142",
+          "condition": "NM",
+          "scryfall_id": "ee7292f7-1c7e-449c-9c52-7584d6a14c2c"
+        },
+        {
+          "qty": 1,
+          "name": "Runebound Wolf",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "inr",
+          "number": "168",
+          "condition": "NM",
+          "scryfall_id": "8e220cc1-e13f-48da-b59b-91a556829ea5"
+        },
+        {
+          "qty": 1,
+          "name": "Sokenzan Smelter",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "neo",
+          "number": "164",
+          "condition": "NM",
+          "scryfall_id": "758724f9-93c9-4178-ae40-3fefc75a010e"
+        },
+        {
+          "qty": 1,
+          "name": "Skirk Drill Sergeant",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "lgn",
+          "number": "112",
+          "condition": "NM",
+          "scryfall_id": "359b2d1a-4027-46d9-b780-bcac8d60ecdb"
+        },
+        {
+          "qty": 1,
+          "name": "Sure Strike",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "m21",
+          "number": "163",
+          "condition": "NM",
+          "scryfall_id": "064a6f1c-a058-4cc8-b467-5dbecb5eeb99"
+        },
+        {
+          "qty": 1,
+          "name": "Soulbright Flamekin",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "a25",
+          "number": "151",
+          "condition": "NM",
+          "scryfall_id": "945c52c8-a2c3-4f48-a5c3-2db92011e0cc"
+        },
+        {
+          "qty": 1,
+          "name": "Sazacap's Brew",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "blb",
+          "number": "151",
+          "condition": "NM",
+          "scryfall_id": "6d963080-b3ec-467d-82f7-39db6ecd6bbc"
+        },
+        {
+          "qty": 1,
+          "name": "Shrapnel Slinger",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "one",
+          "number": "148",
+          "condition": "NM",
+          "scryfall_id": "a6147bdc-4e02-48be-9ab9-c212f70d9194"
+        },
+        {
+          "qty": 1,
+          "name": "Sear",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ecl",
+          "number": "154",
+          "condition": "NM",
+          "scryfall_id": "aeb4612c-758b-4492-ba03-eb6741b4176e"
+        },
+        {
+          "qty": 1,
+          "name": "Skycrash",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "146",
+          "condition": "NM",
+          "scryfall_id": "87e82be6-d2b4-4c95-8466-477e8c6832e9"
+        },
+        {
+          "qty": 1,
+          "name": "Thrill of Possibility",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dmu",
+          "number": "148",
+          "condition": "NM",
+          "scryfall_id": "25e5dc88-9573-4eaa-bd37-eb0dee4add03"
+        },
+        {
+          "qty": 1,
+          "name": "Thunder Salvo",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "otj",
+          "number": "150",
+          "condition": "NM",
+          "scryfall_id": "a0bf0ea9-0929-4d33-815a-6df29c399e7e"
+        },
+        {
+          "qty": 1,
+          "name": "Tempered in Solitude",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "neo",
+          "number": "165",
+          "condition": "NM",
+          "scryfall_id": "2cfd0693-6dba-4c0d-8c42-859d7bf38c40"
+        },
+        {
+          "qty": 1,
+          "name": "Unstable Amulet",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mh3",
+          "number": "142",
+          "condition": "NM",
+          "scryfall_id": "9d9949f5-8d6c-4ea9-b203-99e8a57a6c60"
+        },
+        {
+          "qty": 1,
+          "name": "Vessel of Volatility",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "soi",
+          "number": "189",
+          "condition": "NM",
+          "scryfall_id": "81647b86-2c84-4a14-8d5a-919f7a5b8bc7"
+        },
+        {
+          "qty": 1,
+          "name": "Volcanic Geyser",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "m21",
+          "number": "171",
+          "condition": "NM",
+          "scryfall_id": "7e22c791-6ef9-4f13-a14d-4f795f48bb1c"
+        },
+        {
+          "qty": 1,
+          "name": "Whiskerquill Scribe",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "blb",
+          "number": "161",
+          "condition": "NM",
+          "scryfall_id": "da653996-9bd4-40bd-afb4-48c7e070a269"
+        },
+        {
+          "qty": 1,
+          "name": "Warren Torchmaster",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ecl",
+          "number": "163",
+          "condition": "NM",
+          "scryfall_id": "8f067a14-6667-4acf-b33d-e1149188a84d"
+        },
+        {
+          "qty": 1,
+          "name": "Human Torch, Johnny Storm",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "136",
+          "condition": "NM",
+          "scryfall_id": "8f8659f6-a793-4edc-8401-d9126840c1c2"
+        },
+        {
+          "qty": 1,
+          "name": "Clamor Shaman",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "rna",
+          "number": "96",
+          "condition": "NM",
+          "scryfall_id": "b3f073d7-f60a-44c1-aec9-cf42bbdb3153"
+        },
+        {
+          "qty": 1,
+          "name": "Guttersnipe",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ltc",
+          "number": "220",
+          "condition": "NM",
+          "scryfall_id": "d1ade999-a59c-4594-a787-b68fbf90bbb2"
+        },
+        {
+          "qty": 1,
+          "name": "Shinka Gatekeeper",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "bok",
+          "number": "117",
+          "condition": "NM",
+          "scryfall_id": "8fdaf49b-9524-4824-807e-c40fcb381742"
+        },
+        {
+          "qty": 1,
+          "name": "Onakke Ogre",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "m21",
+          "number": "155",
+          "condition": "NM",
+          "scryfall_id": "76e42d07-57d9-4de4-8d41-eb42dd1573ed"
+        },
+        {
+          "qty": 1,
+          "name": "Ghitu Journeymage",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dom",
+          "number": "126",
+          "condition": "NM",
+          "scryfall_id": "e4360bc9-76f0-4e82-8968-4c6c62a35ed1"
+        },
+        {
+          "qty": 1,
+          "name": "Fight with Fire",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dom",
+          "number": "119",
+          "condition": "NM",
+          "scryfall_id": "72c94d7a-cad7-438f-bc96-e6a7158ab0e6"
+        },
+        {
+          "qty": 1,
+          "name": "Sif's Spearmaster",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msc",
+          "number": "765",
+          "condition": "NM",
+          "scryfall_id": "7fed8476-176b-47a4-a646-368ca4b52f41"
+        },
+        {
+          "qty": 1,
+          "name": "Furious Strength",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msc",
+          "number": "544",
+          "condition": "NM",
+          "scryfall_id": "8abeabbd-215b-4f25-908d-5650862835be"
+        },
+        {
+          "qty": 1,
+          "name": "Quicksilver, Pietro Maximoff",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msc",
+          "number": "551",
+          "condition": "NM",
+          "scryfall_id": "95ced506-c1a4-4742-9f13-3a261f5a08da"
+        },
+        {
+          "qty": 1,
+          "name": "Skewer the Critics",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "rvr",
+          "number": "124",
+          "condition": "NM",
+          "scryfall_id": "43ca8f80-e9ed-483f-a8a7-ad6149811df9"
+        },
+        {
+          "qty": 1,
+          "name": "Burn Bright",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "m21",
+          "number": "134",
+          "condition": "NM",
+          "scryfall_id": "f19b4a80-41e1-4c5f-869a-682f08543f12"
+        },
+        {
+          "qty": 1,
+          "name": "Incite Hysteria",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "rav",
+          "number": "132",
+          "condition": "NM",
+          "scryfall_id": "a31f5060-df9e-4665-bf60-a8e33da55c84"
+        },
+        {
+          "qty": 1,
+          "name": "Stensia Masquerade",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "inr",
+          "number": "172",
+          "condition": "NM",
+          "scryfall_id": "faaf031f-2c77-4248-8a29-f47e64773cfd"
+        },
+        {
+          "qty": 1,
+          "name": "Jennika's Technique",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tmt",
+          "number": "93",
+          "condition": "NM",
+          "scryfall_id": "df559199-c8b9-455b-aa07-0a042348de96"
+        },
+        {
+          "qty": 1,
+          "name": "Sparkspitter",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fut",
+          "number": "109",
+          "condition": "NM",
+          "scryfall_id": "91431126-05b3-4c2e-aff7-41c2866265f6"
+        },
+        {
+          "qty": 1,
+          "name": "Hire a Crew",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "134",
+          "condition": "NM",
+          "scryfall_id": "50a6aa80-79a3-46f3-9cc1-5bf663b64976"
+        },
+        {
+          "qty": 1,
+          "name": "Jessica Jones, Private Eye",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "139",
+          "condition": "NM",
+          "scryfall_id": "b48278fd-1d95-4ad6-9a51-f1c5a2ab9f4b"
+        },
+        {
+          "qty": 1,
+          "name": "Unsubtle Mockery",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "sos",
+          "number": "136",
+          "condition": "NM",
+          "scryfall_id": "2b7cb1a3-761e-470e-a164-6e29dd9448cd"
+        },
+        {
+          "qty": 1,
+          "name": "Vampires' Vengeance",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "moc",
+          "number": "289",
+          "condition": "NM",
+          "scryfall_id": "bdcfd9ee-9553-4080-a25c-d3552ddc7e82"
+        },
+        {
+          "qty": 1,
+          "name": "Fiery Temper",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "c19",
+          "number": "142",
+          "condition": "NM",
+          "scryfall_id": "fc8282aa-5347-44c7-8397-609aed82bc8c"
+        },
+        {
+          "qty": 1,
+          "name": "Voldaren Ambusher",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mid",
+          "number": "166",
+          "condition": "NM",
+          "scryfall_id": "cceb4303-5d02-45f2-86f8-7e8deb774d58"
+        },
+        {
+          "qty": 1,
+          "name": "Neonate's Rush",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mid",
+          "number": "151",
+          "condition": "NM",
+          "scryfall_id": "dee17e12-e08f-4449-9f49-05f20e0d1670"
+        },
+        {
+          "qty": 1,
+          "name": "Incite War",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mrd",
+          "number": "96",
+          "condition": "NM",
+          "scryfall_id": "ee30527c-0eb1-4b66-9028-1607a960019a"
+        },
+        {
+          "qty": 1,
+          "name": "Go-Shintai of Ancient Wars",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "neo",
+          "number": "144",
+          "condition": "NM",
+          "scryfall_id": "5b915e8d-b972-4ae1-a1c3-74d6623963c8"
+        },
+        {
+          "qty": 1,
+          "name": "Gempalm Incinerator",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "lgn",
+          "number": "94",
+          "condition": "NM",
+          "scryfall_id": "2687c311-fd0c-4fe0-bce8-e3f412216796"
+        },
+        {
+          "qty": 1,
+          "name": "Tablet of Discovery",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "sos",
+          "number": "132",
+          "condition": "NM",
+          "scryfall_id": "13059664-a940-4a66-8100-0c90b884bab4"
+        },
+        {
+          "qty": 1,
+          "name": "Wrath of the Bloodmane",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fra",
+          "number": "96",
+          "condition": "NM",
+          "scryfall_id": "b5b55617-684a-4036-be9b-a3b24fc9cd5a"
+        },
+        {
+          "qty": 1,
+          "name": "Unexpected Request",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fin",
+          "number": "167",
+          "condition": "NM",
+          "scryfall_id": "0265fd20-a85d-49ce-b338-4c40843a5b18"
+        },
+        {
+          "qty": 1,
+          "name": "Act of Treason",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "m19",
+          "number": "127",
+          "condition": "NM",
+          "scryfall_id": "9160dde8-cd77-4967-a5f3-a676376c58f7"
+        },
+        {
+          "qty": 1,
+          "name": "Act of Treason",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "jmp",
+          "number": "289",
+          "condition": "NM",
+          "scryfall_id": "78fec7e6-5ed9-46dc-93b4-7a054d763403"
+        },
+        {
+          "qty": 1,
+          "name": "Starke of Rath",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tmp",
+          "number": "205",
+          "condition": "NM",
+          "scryfall_id": "de398b32-10a3-45aa-9886-76806e1602c6"
+        },
+        {
+          "qty": 1,
+          "name": "Arms Dealer",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mmq",
+          "number": "172",
+          "condition": "NM",
+          "scryfall_id": "dafea45d-be00-428d-a127-70e6a14efe3f"
+        },
+        {
+          "qty": 1,
+          "name": "Brazen Scourge",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "191",
+          "condition": "NM",
+          "scryfall_id": "eb84b86c-3276-4fc1-a09d-47de388cb729"
+        },
+        {
+          "qty": 1,
+          "name": "Breath Weapon",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "clb",
+          "number": "165",
+          "condition": "NM",
+          "scryfall_id": "0174e40a-0ef5-4439-91e6-3fc39f482520"
+        },
+        {
+          "qty": 1,
+          "name": "Bronzeplate Boar",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "neo",
+          "number": "135",
+          "condition": "NM",
+          "scryfall_id": "7c8f5da8-13a8-4b39-8ddc-7661892924af"
+        },
+        {
+          "qty": 1,
+          "name": "Bladegraft Aspirant",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "one",
+          "number": "122",
+          "condition": "NM",
+          "scryfall_id": "2d6cf933-73fe-4e79-8d0b-29dc0f18b25d"
+        },
+        {
+          "qty": 1,
+          "name": "Burning-Tree Vandal",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "rna",
+          "number": "94",
+          "condition": "NM",
+          "scryfall_id": "c5674753-17e4-4e35-a12c-13e1e077ec70"
+        },
+        {
+          "qty": 1,
+          "name": "Bloodmad Vampire",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "soi",
+          "number": "146",
+          "condition": "NM",
+          "scryfall_id": "b64e974a-3cf7-49f1-9d5a-c74f920f0169"
+        },
+        {
+          "qty": 1,
+          "name": "Brambleback Brute",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ecl",
+          "number": "128",
+          "condition": "NM",
+          "scryfall_id": "5ebb8365-c6e1-46e8-a242-6aa27b21e68a"
+        },
+        {
+          "qty": 1,
+          "name": "Book of Mazarbul",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ltr",
+          "number": "116",
+          "condition": "NM",
+          "scryfall_id": "04dcef75-6f98-4233-ae32-6fe41724c8e0"
+        },
+        {
+          "qty": 1,
+          "name": "Conduit of Storms // Conduit of Emrakul",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "inr",
+          "number": "150",
+          "condition": "NM",
+          "scryfall_id": "a60c3aa0-9c6b-4fb2-8ece-b9a02c64c1cf"
+        },
+        {
+          "qty": 1,
+          "name": "Enraged Flamecaster",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ecl",
+          "number": "135",
+          "condition": "NM",
+          "scryfall_id": "104baa2c-75c5-44fc-a3b9-b19efcf3d7c2"
+        },
+        {
+          "qty": 1,
+          "name": "Fear of Being Hunted",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "134",
+          "condition": "NM",
+          "scryfall_id": "a0a5e716-68c1-4fa0-aa08-5b08114e08d8"
+        },
+        {
+          "qty": 1,
+          "name": "Flowstone Kavu",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dmu",
+          "number": "125",
+          "condition": "NM",
+          "scryfall_id": "73e40916-3502-448a-a509-f6a6ff3cd73d"
+        },
+        {
+          "qty": 1,
+          "name": "Fuel the Flames",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "126",
+          "condition": "NM",
+          "scryfall_id": "624335fb-8a0b-4fa9-aefb-60ac641a7934"
+        },
+        {
+          "qty": 1,
+          "name": "Furnace Punisher",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "one",
+          "number": "132",
+          "condition": "NM",
+          "scryfall_id": "65e5fc08-7a04-4bba-81ba-990889cae96a"
+        },
+        {
+          "qty": 1,
+          "name": "Firespitter Whelp",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "197",
+          "condition": "NM",
+          "scryfall_id": "4b3a4c7d-3126-4bde-9dca-cb6a1e2f37c9"
+        },
+        {
+          "qty": 1,
+          "name": "Fiery Inscription",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ltr",
+          "number": "126",
+          "condition": "NM",
+          "scryfall_id": "8c321159-43e5-40fc-9f0c-4ecc4f6cfd20"
+        },
+        {
+          "qty": 1,
+          "name": "Goblin Surveyor",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "131",
+          "condition": "NM",
+          "scryfall_id": "e1efffe9-00f8-4177-a9e6-4ad62887d32f"
+        },
+        {
+          "qty": 1,
+          "name": "Goblin Rimerunner",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "csp",
+          "number": "83",
+          "condition": "NM",
+          "scryfall_id": "0254a437-5240-40ca-bf7b-d30b95942bf5"
+        },
+        {
+          "qty": 1,
+          "name": "Gearbane Orangutan",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mkm",
+          "number": "129",
+          "condition": "NM",
+          "scryfall_id": "6900a344-a155-4ee1-a3ac-d6c28e024270"
+        },
+        {
+          "qty": 1,
+          "name": "Ghostfire",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fut",
+          "number": "115",
+          "condition": "NM",
+          "scryfall_id": "a60475e5-0d37-4af0-b717-da4c8dea45ac"
+        },
+        {
+          "qty": 1,
+          "name": "Grishnákh, Brash Instigator",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ltr",
+          "number": "134",
+          "condition": "NM",
+          "scryfall_id": "6385e769-f805-499d-9f47-494533362152"
+        },
+        {
+          "qty": 1,
+          "name": "Goatnap",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ecl",
+          "number": "142",
+          "condition": "NM",
+          "scryfall_id": "7d8dbec5-ae71-4f82-898a-b930ec677403"
+        },
+        {
+          "qty": 1,
+          "name": "Hanweir Watchkeep // Bane of Hanweir",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "inr",
+          "number": "158",
+          "condition": "NM",
+          "scryfall_id": "d067706b-e2cc-4ad5-b992-28222a8af4ad"
+        },
+        {
+          "qty": 1,
+          "name": "Hurloon Battle Hymn",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dmu",
+          "number": "131",
+          "condition": "NM",
+          "scryfall_id": "ff252e80-c155-467b-8df3-9bddc5cc45c3"
+        },
+        {
+          "qty": 1,
+          "name": "Hissing Iguanar",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "2x2",
+          "number": "113",
+          "condition": "NM",
+          "scryfall_id": "2268cf4b-de6d-4447-86e8-f8298728a3bd"
+        },
+        {
+          "qty": 1,
+          "name": "Kuldotha Cackler",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "one",
+          "number": "139",
+          "condition": "NM",
+          "scryfall_id": "f7155c42-a824-4bbe-9f7a-fa01e7625fd6"
+        },
+        {
+          "qty": 1,
+          "name": "Keldon Overseer",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dom",
+          "number": "134",
+          "condition": "NM",
+          "scryfall_id": "ec66b814-9c47-4d17-8c02-1d9be565c76c"
+        },
+        {
+          "qty": 1,
+          "name": "Kindlespark Duo",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "blb",
+          "number": "142",
+          "condition": "NM",
+          "scryfall_id": "a839fba3-1b66-4dd1-bf43-9b015b44fc81"
+        },
+        {
+          "qty": 1,
+          "name": "Keldon Strike Team",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dmu",
+          "number": "136",
+          "condition": "NM",
+          "scryfall_id": "4af4031e-b14e-4568-b047-b3d470d9b18e"
+        },
+        {
+          "qty": 1,
+          "name": "Laughing Mad",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fin",
+          "number": "143",
+          "condition": "NM",
+          "scryfall_id": "cd5b9daf-6325-4eb4-a069-4a8cc7807884"
+        },
+        {
+          "qty": 1,
+          "name": "Light Up the Stage",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsc",
+          "number": "166",
+          "condition": "NM",
+          "scryfall_id": "912b94c9-7200-452d-940f-df0a7cceb377"
+        },
+        {
+          "qty": 1,
+          "name": "Lithobraking",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "eoe",
+          "number": "142",
+          "condition": "NM",
+          "scryfall_id": "5a22024c-2c0f-4487-98d1-ee89cf3dba89"
+        },
+        {
+          "qty": 1,
+          "name": "Mark of Mutiny",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "m13",
+          "number": "141",
+          "condition": "NM",
+          "scryfall_id": "0b7c6e09-3a14-4cc4-ba6b-f1f45e7d9f2a"
+        },
+        {
+          "qty": 1,
+          "name": "Molten Rain",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mrd",
+          "number": "101",
+          "condition": "NM",
+          "scryfall_id": "f888b4d4-31f9-4322-8225-4d7e7a9f4dd5"
+        },
+        {
+          "qty": 1,
+          "name": "Massive Raid",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "gtc",
+          "number": "100",
+          "condition": "NM",
+          "scryfall_id": "8b16fbd8-fb62-4f75-92b3-a6295d95b327"
+        },
+        {
+          "qty": 1,
+          "name": "Null Group Biological Assets",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tmt",
+          "number": "98",
+          "condition": "NM",
+          "scryfall_id": "eb44c134-fcd8-4ad8-841c-f1723ba93216"
+        },
+        {
+          "qty": 1,
+          "name": "Outpace Oblivion",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "139",
+          "condition": "NM",
+          "scryfall_id": "c22e415f-636f-4394-9b21-600ab720ac98"
+        },
+        {
+          "qty": 1,
+          "name": "Peerless Samurai",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "neo",
+          "number": "322",
+          "condition": "NM",
+          "scryfall_id": "247c362c-bf21-4bca-89d4-54eb60806f10"
+        },
+        {
+          "qty": 1,
+          "name": "Rummaging Goblin",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "cmr",
+          "number": "198",
+          "condition": "NM",
+          "scryfall_id": "254391a3-c12a-4944-9da5-ae166094480f"
+        },
+        {
+          "qty": 1,
+          "name": "Rummaging Goblin",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "xln",
+          "number": "160",
+          "condition": "NM",
+          "scryfall_id": "8342ad27-f2cd-47c3-bc30-6fae8523f250"
+        },
+        {
+          "qty": 1,
+          "name": "Summon: G.F. Ifrit",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fin",
+          "number": "369",
+          "condition": "NM",
+          "scryfall_id": "25c3ce9a-39e5-4273-ba67-224a837b75e7"
+        },
+        {
+          "qty": 1,
+          "name": "Shiny Impetus",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ltc",
+          "number": "227",
+          "condition": "NM",
+          "scryfall_id": "a02cac8f-6d0f-439d-bd0e-e76514c1a685"
+        },
+        {
+          "qty": 1,
+          "name": "The Chase Is On",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mkm",
+          "number": "116",
+          "condition": "NM",
+          "scryfall_id": "1d54d596-f7aa-4b05-ab13-19b246698c04"
+        },
+        {
+          "qty": 1,
+          "name": "Take for a Ride",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "otj",
+          "number": "148",
+          "condition": "NM",
+          "scryfall_id": "c8e2ff9c-0e98-46f9-a33c-739388c5f3d0"
+        },
+        {
+          "qty": 1,
+          "name": "Viashino Sandsprinter",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mh1",
+          "number": "153",
+          "condition": "NM",
+          "scryfall_id": "f7d1def0-1450-44ec-b7c4-0fa50fe12c15"
+        },
+        {
+          "qty": 1,
+          "name": "Wildfire Howl",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "blb",
+          "number": "162",
+          "condition": "NM",
+          "scryfall_id": "7392d397-9836-4df2-944d-c930c9566811"
+        },
+        {
+          "qty": 1,
+          "name": "Zurgo's Vanguard",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tdm",
+          "number": "133",
+          "condition": "NM",
+          "scryfall_id": "a1aa3501-5738-4063-a7f4-51d2600b0041"
+        },
+        {
+          "qty": 2,
+          "name": "Tidings of War",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "hob",
+          "number": "115",
+          "condition": "NM",
+          "scryfall_id": "38c16a0a-375e-48cb-9720-dbbc08c603ae"
+        },
+        {
+          "qty": 2,
+          "name": "Dwarven Mauler",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "hob",
+          "number": "95",
+          "condition": "NM",
+          "scryfall_id": "bd0f0415-43af-4f5d-8999-853c5d42780d"
+        },
+        {
+          "qty": 3,
+          "name": "Shock",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mkm",
+          "number": "144",
+          "condition": "NM",
+          "scryfall_id": "298747bb-eb40-4b58-bb22-4ac2bc1d795c"
+        },
+        {
+          "qty": 3,
+          "name": "Brute Force",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "plc",
+          "number": "116",
+          "condition": "NM",
+          "scryfall_id": "82d43220-1e4e-4b61-9844-51c8bb5dde35"
+        },
+        {
+          "qty": 2,
+          "name": "Sarpadian Simulacrum",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mh3",
+          "number": "135",
+          "condition": "NM",
+          "scryfall_id": "099c65d5-9dd3-41d3-9102-3f6cb30c7b8e"
+        },
+        {
+          "qty": 2,
+          "name": "Galvanic Discharge",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mh3",
+          "number": "122",
+          "condition": "NM",
+          "scryfall_id": "32aa6e33-221f-414c-9b51-850d97a7e051"
+        },
+        {
+          "qty": 2,
+          "name": "Blazing Bomb",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fin",
+          "number": "130",
+          "condition": "NM",
+          "scryfall_id": "70f47277-ca47-428a-808f-0fb32e820a71"
+        },
+        {
+          "qty": 3,
+          "name": "Channeled Dragonfire",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tdm",
+          "number": "102",
+          "condition": "NM",
+          "scryfall_id": "24204881-690c-4043-8771-20cb93385072"
+        },
+        {
+          "qty": 2,
+          "name": "Clockwork Percussionist",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "130",
+          "condition": "NM",
+          "scryfall_id": "10986e5a-9fc6-41e2-8352-289328245171"
+        },
+        {
+          "qty": 4,
+          "name": "Cinder Wall",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "8ed",
+          "number": "182",
+          "condition": "NM",
+          "scryfall_id": "e9654472-b9b7-48aa-98d3-611807cf6d88"
+        },
+        {
+          "qty": 2,
+          "name": "Cinder Strike",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ecl",
+          "number": "131",
+          "condition": "NM",
+          "scryfall_id": "6fb6faa4-236c-4cae-9140-0981c44d2392"
+        },
+        {
+          "qty": 2,
+          "name": "Experimental Synthesizer",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "neo",
+          "number": "138",
+          "condition": "NM",
+          "scryfall_id": "c47931c9-685d-4b83-8299-bc347224b4e8"
+        },
+        {
+          "qty": 2,
+          "name": "Explosive Derailment",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "otj",
+          "number": "122",
+          "condition": "NM",
+          "scryfall_id": "f0e3df9c-0a86-4e6f-a3c7-84a883328a3d"
+        },
+        {
+          "qty": 2,
+          "name": "Free from Flesh",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "one",
+          "number": "131",
+          "condition": "NM",
+          "scryfall_id": "2c83600d-ea4d-4219-8dbb-34c4215a2005"
+        },
+        {
+          "qty": 3,
+          "name": "Fanatical Firebrand",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "195",
+          "condition": "NM",
+          "scryfall_id": "d1296316-7781-4e98-95e6-7020648be6a5"
+        },
+        {
+          "qty": 2,
+          "name": "Sawblade Scamp",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "one",
+          "number": "292",
+          "condition": "NM",
+          "scryfall_id": "6c3df8b6-3f31-4d1c-a165-40cb3f2e2233"
+        },
+        {
+          "qty": 4,
+          "name": "Tremor",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "8ed",
+          "number": "228",
+          "condition": "NM",
+          "scryfall_id": "7d47f27d-5a25-4d2a-b2a2-027b579b881b"
+        },
+        {
+          "qty": 2,
+          "name": "Trial of Agony",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "159",
+          "condition": "NM",
+          "scryfall_id": "fa62f67a-d20f-4d99-b0a2-327634299c9f"
+        },
+        {
+          "qty": 2,
+          "name": "Timecrafting",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "plc",
+          "number": "109",
+          "condition": "NM",
+          "scryfall_id": "fd6da5ef-7e5b-4536-ad28-6fe66f3e0438"
+        },
+        {
+          "qty": 2,
+          "name": "Goblin Balloon Brigade",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "cn2",
+          "number": "159",
+          "condition": "NM",
+          "scryfall_id": "485e9d38-1536-4af6-9b58-00c08c07e222"
+        },
+        {
+          "qty": 2,
+          "name": "Hexgold Slash",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "one",
+          "number": "137",
+          "condition": "NM",
+          "scryfall_id": "0ec44465-68d4-4dca-a313-7f2ab0ce2e63"
+        },
+        {
+          "qty": 2,
+          "name": "Might of the Meek",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "blb",
+          "number": "144",
+          "condition": "NM",
+          "scryfall_id": "509bf254-8a2b-4dfa-9ae5-386321b35e8b"
+        },
+        {
+          "qty": 2,
+          "name": "Norin, Swift Survivalist",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "145",
+          "condition": "NM",
+          "scryfall_id": "49f0fdf4-3881-4327-924f-2c1b67ccda93"
+        },
+        {
+          "qty": 2,
+          "name": "Orcish Spy",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "8ed",
+          "number": "208",
+          "condition": "NM",
+          "scryfall_id": "7f3948e0-8597-4927-90ce-affa949e3013"
+        },
+        {
+          "qty": 2,
+          "name": "Road Rage",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "145",
+          "condition": "NM",
+          "scryfall_id": "fca022de-0c7b-48ea-b3b5-af28987a5070"
+        },
+        {
+          "qty": 4,
+          "name": "Drannith Stinger",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "iko",
+          "number": "113",
+          "condition": "NM",
+          "scryfall_id": "612ee4be-e7a2-423c-a37c-7c6ca97f630e"
+        },
+        {
+          "qty": 3,
+          "name": "Coruscation Mage",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "blb",
+          "number": "131",
+          "condition": "NM",
+          "scryfall_id": "dc2c1de0-6233-469a-be72-a050b97d2c8f"
+        },
+        {
+          "qty": 2,
+          "name": "HYDRA Assault Robot",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "137",
+          "condition": "NM",
+          "scryfall_id": "e3b23fff-7d3b-4341-b556-82136f8c113b"
+        },
+        {
+          "qty": 6,
+          "name": "Smaug's Fury",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "hob",
+          "number": "111",
+          "condition": "NM",
+          "scryfall_id": "a16f203a-785e-4c78-9410-fb9f8a0ffa01"
+        },
+        {
+          "qty": 7,
+          "name": "Óin the Brave",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "hob",
+          "number": "106",
+          "condition": "NM",
+          "scryfall_id": "9984b9ef-e81c-48f4-aa33-0504171a2d3c"
+        },
+        {
+          "qty": 3,
+          "name": "Ragged Short Spear",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "hob",
+          "number": "108",
+          "condition": "NM",
+          "scryfall_id": "7bf81a8b-52ad-49f5-a3d4-22613cad3a3d"
+        },
+        {
+          "qty": 4,
+          "name": "Blood Petal Celebrant",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "inr",
+          "number": "144",
+          "condition": "NM",
+          "scryfall_id": "96db3d95-c0b8-42ff-956c-837f5f9cd40d"
+        },
+        {
+          "qty": 3,
+          "name": "Lightning Strike",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "146",
+          "condition": "NM",
+          "scryfall_id": "5787b0e0-9469-4a6d-8b81-c992628e28c0"
+        },
+        {
+          "qty": 4,
+          "name": "Grab the Prize",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "138",
+          "condition": "NM",
+          "scryfall_id": "50895202-f1a1-4840-a11a-55b78b8b5929"
+        },
+        {
+          "qty": 5,
+          "name": "Bothersome Noisemaker",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "hob",
+          "number": "89",
+          "condition": "NM",
+          "scryfall_id": "cb25b11a-6bf5-4a9a-b60f-d4dcac3816d6"
+        },
+        {
+          "qty": 3,
+          "name": "Goblin-town Flunkies",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "hob",
+          "number": "100",
+          "condition": "NM",
+          "scryfall_id": "ccff7382-8609-494c-aeee-cd1436456dd0"
+        },
+        {
+          "qty": 2,
+          "name": "Way of the Pyromancer",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fra",
+          "number": "254",
+          "condition": "NM",
+          "scryfall_id": "c1a00020-7c14-4503-a057-5763704bb83e"
+        },
+        {
+          "qty": 2,
+          "name": "Eardrum Rattler",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fra",
+          "number": "81",
+          "condition": "NM",
+          "scryfall_id": "5f8771f9-8128-4818-a11d-41ea368cf697"
+        },
+        {
+          "qty": 2,
+          "name": "Extremis Elite",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msc",
+          "number": "763",
+          "condition": "NM",
+          "scryfall_id": "102840eb-2fc2-4e93-ac60-035160b4a182"
+        },
+        {
+          "qty": 2,
+          "name": "Go for Blood",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "iko",
+          "number": "122",
+          "condition": "NM",
+          "scryfall_id": "67315df9-99a1-45ba-8ade-ddc476368a86"
+        },
+        {
+          "qty": 2,
+          "name": "Hand That Feeds",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "139",
+          "condition": "NM",
+          "scryfall_id": "297c2860-5a68-4a18-a23a-ca5cfdfbcac8"
+        },
+        {
+          "qty": 2,
+          "name": "Akki Ember-Keeper",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "neo",
+          "number": "130",
+          "condition": "NM",
+          "scryfall_id": "4d83e837-fcd1-4833-9117-e6f1bb53caad"
+        },
+        {
+          "qty": 4,
+          "name": "Cunning Maneuver",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "130",
+          "condition": "NM",
+          "scryfall_id": "0ff7c993-ba29-43b0-9639-7c4bc0292fa2"
+        },
+        {
+          "qty": 2,
+          "name": "Courageous Goblin",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "82",
+          "condition": "NM",
+          "scryfall_id": "8db6819c-666a-409d-85a5-b9ac34d8dd2f"
+        },
+        {
+          "qty": 2,
+          "name": "Dragon Fodder",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mm3",
+          "number": "93",
+          "condition": "NM",
+          "scryfall_id": "a90e1524-d94a-4aba-ab2a-ba2b006cadbe"
+        },
+        {
+          "qty": 4,
+          "name": "Deserter's Disciple",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "131",
+          "condition": "NM",
+          "scryfall_id": "14f2ed5a-042b-4cce-82ad-cfb4bd511d98"
+        },
+        {
+          "qty": 2,
+          "name": "Enraging Licid",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tmp",
+          "number": "171",
+          "condition": "NM",
+          "scryfall_id": "fb7bff44-36e1-4855-aa2d-5c7bd6bf6f10"
+        },
+        {
+          "qty": 2,
+          "name": "Firebrand Archer",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "196",
+          "condition": "NM",
+          "scryfall_id": "fe0312f1-4c98-4b7f-8a34-0059ea80edef"
+        },
+        {
+          "qty": 2,
+          "name": "Fire-Rim Form",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tdm",
+          "number": "107",
+          "condition": "NM",
+          "scryfall_id": "32dc1bf4-a135-449f-848f-361a5360fae1"
+        },
+        {
+          "qty": 3,
+          "name": "Fanged Flames",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mh3",
+          "number": "118",
+          "condition": "NM",
+          "scryfall_id": "fcfac301-55db-49a7-9a0d-918c907703da"
+        },
+        {
+          "qty": 2,
+          "name": "Festival Crasher",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mid",
+          "number": "140",
+          "condition": "NM",
+          "scryfall_id": "626b0477-6165-443a-8a75-dfeac26ac9f9"
+        },
+        {
+          "qty": 3,
+          "name": "Goblin Assailant",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "m20",
+          "number": "330",
+          "condition": "NM",
+          "scryfall_id": "8cfefb65-b6e4-44a1-baa9-d3c00ee8ba96"
+        },
+        {
+          "qty": 2,
+          "name": "Smite the Deathless",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ltr",
+          "number": "148",
+          "condition": "NM",
+          "scryfall_id": "8b716fcc-c4cc-4987-be82-2897a9888d23"
+        },
+        {
+          "qty": 2,
+          "name": "Heartfire Immolator",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "201",
+          "condition": "NM",
+          "scryfall_id": "3ca38f4d-01f5-4a02-9000-01261a440dbf"
+        },
+        {
+          "qty": 2,
+          "name": "Jeskai Devotee",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tdm",
+          "number": "110",
+          "condition": "NM",
+          "scryfall_id": "27f31f9c-7149-4608-9b18-b3530a2efd4a"
+        },
+        {
+          "qty": 2,
+          "name": "Kindle",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "a25",
+          "number": "140",
+          "condition": "NM",
+          "scryfall_id": "f687518f-73ff-4813-a56f-5b5cc4f36e7a"
+        },
+        {
+          "qty": 2,
+          "name": "Molten Exhale",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tdm",
+          "number": "113",
+          "condition": "NM",
+          "scryfall_id": "0ab95aab-a4bf-4131-83a0-2c138b6f20c3"
+        },
+        {
+          "qty": 2,
+          "name": "Mogg War Marshal",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dd1",
+          "number": "45",
+          "condition": "NM",
+          "scryfall_id": "e6da34e4-3ad6-40a2-be7f-0b2cb6fa2be7"
+        },
+        {
+          "qty": 3,
+          "name": "Price of Freedom",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "149",
+          "condition": "NM",
+          "scryfall_id": "9fbe94e9-a71d-4a31-9210-c599abe08e3f"
+        },
+        {
+          "qty": 2,
+          "name": "Prowcatcher Specialist",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "142",
+          "condition": "NM",
+          "scryfall_id": "affbc8db-4ff7-4a86-954a-910493e5a2ef"
+        },
+        {
+          "qty": 2,
+          "name": "Piggy Bank",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "148",
+          "condition": "NM",
+          "scryfall_id": "55d35442-5ca0-4fd7-8ff1-b7347b3e6690"
+        },
+        {
+          "qty": 2,
+          "name": "Red Mage's Rapier",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fin",
+          "number": "152",
+          "condition": "NM",
+          "scryfall_id": "e0579955-75f9-47a9-8b03-e287d120826a"
+        },
+        {
+          "qty": 2,
+          "name": "Ragged Playmate",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "150",
+          "condition": "NM",
+          "scryfall_id": "000499a4-3f39-4d25-a2a2-b2f014e30754"
+        },
+        {
+          "qty": 4,
+          "name": "Raking Claws",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "iko",
+          "number": "131",
+          "condition": "NM",
+          "scryfall_id": "6eb0d9a2-f9bb-4d8e-a1ca-896c42f8ad56"
+        },
+        {
+          "qty": 2,
+          "name": "Sprouting Goblin",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "eoc",
+          "number": "90",
+          "condition": "NM",
+          "scryfall_id": "f5555845-0424-4cb6-b373-57a722444a4a"
+        },
+        {
+          "qty": 2,
+          "name": "Shatter",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "rix",
+          "number": "114",
+          "condition": "NM",
+          "scryfall_id": "929a41f7-f52d-4190-a80c-5ceb3e368a31"
+        },
+        {
+          "qty": 4,
+          "name": "Shredded Sails",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "iko",
+          "number": "136",
+          "condition": "NM",
+          "scryfall_id": "8b10219a-aa72-4431-9a6a-984109a605c8"
+        },
+        {
+          "qty": 2,
+          "name": "Siege of Towers",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "rvr",
+          "number": "123",
+          "condition": "NM",
+          "scryfall_id": "13bf0a97-2dcf-4d18-bb3f-92d0406c7b4b"
+        },
+        {
+          "qty": 2,
+          "name": "Slumbering Cerberus",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "94",
+          "condition": "NM",
+          "scryfall_id": "9d06faa8-201d-45db-b398-ad56f7b01848"
+        },
+        {
+          "qty": 2,
+          "name": "Steampath Charger",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "blb",
+          "number": "153",
+          "condition": "NM",
+          "scryfall_id": "03bf1296-e347-4070-8c6f-5c362c2f9364"
+        },
+        {
+          "qty": 2,
+          "name": "Siege Smash",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mh3",
+          "number": "136",
+          "condition": "NM",
+          "scryfall_id": "f33e3b25-76f5-4263-a309-9ea97f2d8248"
+        },
+        {
+          "qty": 2,
+          "name": "Sunset Strikemaster",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tdm",
+          "number": "126",
+          "condition": "NM",
+          "scryfall_id": "f8f1a2f2-526d-4b2c-985b-0acfdc21a2ee"
+        },
+        {
+          "qty": 2,
+          "name": "Scorching Dragonfire",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "156",
+          "condition": "NM",
+          "scryfall_id": "a55f4f37-796a-4b18-a5ee-1d4f711f19b8"
+        },
+        {
+          "qty": 5,
+          "name": "Sure Strike",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "209",
+          "condition": "NM",
+          "scryfall_id": "5de6a1e4-5c66-43e6-9f2a-2635bdab03f6"
+        },
+        {
+          "qty": 2,
+          "name": "Temur Battle Rage",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "cmm",
+          "number": "264",
+          "condition": "NM",
+          "scryfall_id": "375bc646-942e-4bf5-9c71-2c5471828e35"
+        },
+        {
+          "qty": 2,
+          "name": "Twin Bolt",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tdm",
+          "number": "128",
+          "condition": "NM",
+          "scryfall_id": "688d8e93-d071-4089-9ef9-565ac4ae9ae0"
+        },
+        {
+          "qty": 2,
+          "name": "Thrill of Possibility",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "210",
+          "condition": "NM",
+          "scryfall_id": "882b348c-076b-41d8-b505-063480636669"
+        },
+        {
+          "qty": 2,
+          "name": "Towashi Songshaper",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "neo",
+          "number": "167",
+          "condition": "NM",
+          "scryfall_id": "f7ff9be1-765f-4001-a0ac-39c8099924eb"
+        },
+        {
+          "qty": 2,
+          "name": "Take Out the Trash",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "blb",
+          "number": "156",
+          "condition": "NM",
+          "scryfall_id": "7a1c6f00-af4c-4d35-b682-6c0e759df9a5"
+        },
+        {
+          "qty": 2,
+          "name": "Voidpouncer",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mh3",
+          "number": "143",
+          "condition": "NM",
+          "scryfall_id": "1f9b8532-4f1a-4653-9cbb-befba8169e5a"
+        },
+        {
+          "qty": 3,
+          "name": "Yuyan Archers",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "161",
+          "condition": "NM",
+          "scryfall_id": "99244462-a996-4a5b-91fb-947045647d6d"
+        },
+        {
+          "qty": 3,
+          "name": "Zookeeper Mechan",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "eoe",
+          "number": "170",
+          "condition": "NM",
+          "scryfall_id": "8d5cd0be-4337-4aba-a4f6-5adab7735a73"
+        },
+        {
+          "qty": 2,
+          "name": "Solstice Revelations",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "153",
+          "condition": "NM",
+          "scryfall_id": "f22ac19f-66fb-4d54-9f09-495a20a29577"
+        },
+        {
+          "qty": 2,
+          "name": "Rampaging Classmate",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "spe",
+          "number": "16",
+          "condition": "NM",
+          "scryfall_id": "58bd0a52-3e71-4059-b1c5-b3b3e3e99cfd"
+        },
+        {
+          "qty": 5,
+          "name": "Goblin Gathering",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "rna",
+          "number": "104",
+          "condition": "NM",
+          "scryfall_id": "147bef05-4497-44d5-9dd6-fb5dc08e78f7"
+        },
+        {
+          "qty": 2,
+          "name": "Fiery Temper",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "inr",
+          "number": "154",
+          "condition": "NM",
+          "scryfall_id": "1d3a3a1d-c393-4a57-8a0e-5907d1722331"
+        },
+        {
+          "qty": 2,
+          "name": "Lavacore Elemental",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "plc",
+          "number": "103",
+          "condition": "NM",
+          "scryfall_id": "d6b2f4de-fc41-4e68-8655-577616b10c7e"
+        },
+        {
+          "qty": 7,
+          "name": "Dori, Bearer of Friends",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "hob",
+          "number": "94",
+          "condition": "NM",
+          "scryfall_id": "d2f60ad0-c887-4585-85f8-afcf72fb80d0"
+        },
+        {
+          "qty": 2,
+          "name": "Volcanic Villain",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "159",
+          "condition": "NM",
+          "scryfall_id": "4f48ba40-9934-40fd-a251-e15a68e772d2"
+        },
+        {
+          "qty": 2,
+          "name": "Iron Fist, Living Weapon",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "msh",
+          "number": "138",
+          "condition": "NM",
+          "scryfall_id": "5cc2d948-ac8b-4466-b604-3fabc0ab6bb9"
+        },
+        {
+          "qty": 2,
+          "name": "Valley Rally",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "blb",
+          "number": "159",
+          "condition": "NM",
+          "scryfall_id": "b6178258-1ad6-4122-a56f-6eb7d0611e84"
+        },
+        {
+          "qty": 2,
+          "name": "Snowslope Hunter",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "hob",
+          "number": "112",
+          "condition": "NM",
+          "scryfall_id": "47666099-ffb2-4d07-a801-70524dba0837"
+        },
+        {
+          "qty": 2,
+          "name": "Bombur, Gentle Dreamer",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "hob",
+          "number": "88",
+          "condition": "NM",
+          "scryfall_id": "63c317e7-432c-4817-8db4-3670a1d84be3"
+        },
+        {
+          "qty": 3,
+          "name": "Ahn-Crop Invader",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "war",
+          "number": "113",
+          "condition": "NM",
+          "scryfall_id": "2dea2466-5c7f-40ce-b749-100ae89d2c90"
+        },
+        {
+          "qty": 2,
+          "name": "Act of Treason",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "m20",
+          "number": "124",
+          "condition": "NM",
+          "scryfall_id": "20234668-53ce-4cc8-892f-30ee3ecfc34c"
+        },
+        {
+          "qty": 2,
+          "name": "Akki Drillmaster",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "sok",
+          "number": "92",
+          "condition": "NM",
+          "scryfall_id": "7fb63254-5786-43fb-8ccd-132095a55e64"
+        },
+        {
+          "qty": 3,
+          "name": "Blindblast",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "war",
+          "number": "114",
+          "condition": "NM",
+          "scryfall_id": "1d49637b-2255-4f16-8f24-140145966bfa"
+        },
+        {
+          "qty": 2,
+          "name": "Brazen Scourge",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "kld",
+          "number": "107†",
+          "condition": "NM",
+          "scryfall_id": "60d002f9-ae69-4e07-943f-95036f083dea"
+        },
+        {
+          "qty": 2,
+          "name": "Bombard",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "eoe",
+          "number": "129",
+          "condition": "NM",
+          "scryfall_id": "29492df8-3077-4ded-a6e2-51d3bd4669b4"
+        },
+        {
+          "qty": 4,
+          "name": "Boar-q-pine",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "124",
+          "condition": "NM",
+          "scryfall_id": "087a445c-5f63-45d6-83e8-20d22650db20"
+        },
+        {
+          "qty": 3,
+          "name": "Cut Propulsion",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "eoe",
+          "number": "130",
+          "condition": "NM",
+          "scryfall_id": "d96f1c41-3d11-48a8-b962-db46a2d054de"
+        },
+        {
+          "qty": 4,
+          "name": "Crackling Cyclops",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "83",
+          "condition": "NM",
+          "scryfall_id": "6e5b899a-52f7-471b-ad50-4fa6566758fd"
+        },
+        {
+          "qty": 4,
+          "name": "Frenzied Raptor",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "iko",
+          "number": "120",
+          "condition": "NM",
+          "scryfall_id": "5fb22ac0-3863-4165-8c93-f2ec1775474f"
+        },
+        {
+          "qty": 2,
+          "name": "Final Flare",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "thb",
+          "number": "134",
+          "condition": "NM",
+          "scryfall_id": "f0c95dee-a480-4878-a967-9e46be9ee372"
+        },
+        {
+          "qty": 2,
+          "name": "Frontline War-Rager",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "eoe",
+          "number": "134",
+          "condition": "NM",
+          "scryfall_id": "fa232943-818b-4944-be60-2d80c806bf62"
+        },
+        {
+          "qty": 2,
+          "name": "Forgehammer Centurion",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "one",
+          "number": "130",
+          "condition": "NM",
+          "scryfall_id": "c4c2c914-e9a7-450b-88d9-8885fe0f6643"
+        },
+        {
+          "qty": 2,
+          "name": "Glassworks // Shattered Yard",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "137",
+          "condition": "NM",
+          "scryfall_id": "fe32f667-8d9f-4414-913e-256cbc2fbc45"
+        },
+        {
+          "qty": 2,
+          "name": "Glimpse the Impossible",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mh3",
+          "number": "124",
+          "condition": "NM",
+          "scryfall_id": "133ad0dd-5b61-4c38-9264-0b0e75b95d95"
+        },
+        {
+          "qty": 5,
+          "name": "Goblin Surprise",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "200",
+          "condition": "NM",
+          "scryfall_id": "527dd5d4-5f72-40bb-8a9d-1f5ac3f81e2e"
+        },
+        {
+          "qty": 2,
+          "name": "Goblin Boarders",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "87",
+          "condition": "NM",
+          "scryfall_id": "4409a063-bf2a-4a49-803e-3ce6bd474353"
+        },
+        {
+          "qty": 2,
+          "name": "Hero of the Games",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "2x2",
+          "number": "112",
+          "condition": "NM",
+          "scryfall_id": "9abd74bb-01b8-4382-90d4-0ffc43e5295d"
+        },
+        {
+          "qty": 6,
+          "name": "How to Start a Riot",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "140",
+          "condition": "NM",
+          "scryfall_id": "23b3bf1e-ea85-47f5-8473-4d16615f68d7"
+        },
+        {
+          "qty": 2,
+          "name": "Kavaron Turbodrone",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "eoe",
+          "number": "141",
+          "condition": "NM",
+          "scryfall_id": "f5e92cdd-75df-499e-94f7-22287f1000b3"
+        },
+        {
+          "qty": 2,
+          "name": "Outlaws' Fury",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "otj",
+          "number": "136",
+          "condition": "NM",
+          "scryfall_id": "f7502b9c-b759-499a-8e94-22f87f5eb142"
+        },
+        {
+          "qty": 4,
+          "name": "Prickly Marmoset",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "iko",
+          "number": "129",
+          "condition": "NM",
+          "scryfall_id": "bad8512f-31b9-48ba-bb10-1497303dcfba"
+        },
+        {
+          "qty": 2,
+          "name": "Pacesetter Paragon",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dft",
+          "number": "140",
+          "condition": "NM",
+          "scryfall_id": "7364b4dc-8cce-498d-a62e-eabc612b062a"
+        },
+        {
+          "qty": 2,
+          "name": "Painter's Studio // Defaced Gallery",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "147",
+          "condition": "NM",
+          "scryfall_id": "e96901eb-5b57-43f4-a7b1-ae3b809bc36e"
+        },
+        {
+          "qty": 3,
+          "name": "Panic Attack",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "9ed",
+          "number": "207",
+          "condition": "NM",
+          "scryfall_id": "92688a63-ae5d-48ee-87ce-a8f163ee8650"
+        },
+        {
+          "qty": 2,
+          "name": "Raging Redcap",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "543",
+          "condition": "NM",
+          "scryfall_id": "9627b0a7-bda9-44df-81c9-aa70cc976331"
+        },
+        {
+          "qty": 3,
+          "name": "Roughshod Duo",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "blb",
+          "number": "150",
+          "condition": "NM",
+          "scryfall_id": "78cdcfb9-a247-4c2d-a098-5b57570f8cd5"
+        },
+        {
+          "qty": 2,
+          "name": "Rampaging Soulrager",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "151",
+          "condition": "NM",
+          "scryfall_id": "569c914b-95af-428f-a142-6f20e418bc59"
+        },
+        {
+          "qty": 2,
+          "name": "Rescue Leopard",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tdm",
+          "number": "116",
+          "condition": "NM",
+          "scryfall_id": "056136a8-84be-477c-b654-63238fb8236e"
+        },
+        {
+          "qty": 2,
+          "name": "Skittering Precursor",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mh3",
+          "number": "137",
+          "condition": "NM",
+          "scryfall_id": "a3a3b943-7b38-4316-87d9-15e0c08abea5"
+        },
+        {
+          "qty": 3,
+          "name": "Stampede Rider",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "thb",
+          "number": "155",
+          "condition": "NM",
+          "scryfall_id": "c32c6192-2f8d-4656-af8b-c488e27a75e1"
+        },
+        {
+          "qty": 4,
+          "name": "Spelleater Wolverine",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "iko",
+          "number": "137",
+          "condition": "NM",
+          "scryfall_id": "a5f03ffd-dcdb-441c-8dfc-4fe06a289b22"
+        },
+        {
+          "qty": 2,
+          "name": "Scalestorm Summoner",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "otj",
+          "number": "144",
+          "condition": "NM",
+          "scryfall_id": "d603c00f-048a-4a05-9df9-52844819d523"
+        },
+        {
+          "qty": 3,
+          "name": "Seize Opportunity",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tdm",
+          "number": "119",
+          "condition": "NM",
+          "scryfall_id": "f7818d28-b9a5-4341-9adc-666070b8878d"
+        },
+        {
+          "qty": 2,
+          "name": "Spicy Oatmeal Pizza",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tmt",
+          "number": "109",
+          "condition": "NM",
+          "scryfall_id": "c4aeb45b-13ed-43ad-a366-7be10dec6222"
+        },
+        {
+          "qty": 2,
+          "name": "Ticket Booth // Tunnel of Hate",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "158",
+          "condition": "NM",
+          "scryfall_id": "058ffe36-ed2d-4b67-83cd-162db8383a32"
+        },
+        {
+          "qty": 3,
+          "name": "Trumpet Blast",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "m13",
+          "number": "152",
+          "condition": "NM",
+          "scryfall_id": "4ac9f745-236a-4302-acf2-21c14c6e6eab"
+        },
+        {
+          "qty": 2,
+          "name": "Touch of the Void",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "bfz",
+          "number": "134",
+          "condition": "NM",
+          "scryfall_id": "006ead4a-dc57-4856-8e13-235ba55483e6"
+        },
+        {
+          "qty": 5,
+          "name": "Treetop Freedom Fighters",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "156",
+          "condition": "NM",
+          "scryfall_id": "a9394200-7ffc-440f-8b5f-c08b7930133c"
+        },
+        {
+          "qty": 2,
+          "name": "Twin Blades",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "157",
+          "condition": "NM",
+          "scryfall_id": "dc399ae0-36b5-4c92-9fe2-138caf8d7a86"
+        },
+        {
+          "qty": 2,
+          "name": "Ulrich's Kindred",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "soi",
+          "number": "187",
+          "condition": "NM",
+          "scryfall_id": "86d0ee03-a8c6-4f37-9885-60a26a2e2728"
+        },
+        {
+          "qty": 2,
+          "name": "Underfoot Underdogs",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tdm",
+          "number": "129",
+          "condition": "NM",
+          "scryfall_id": "049acc79-1d68-410f-a081-88a7d40e823a"
+        },
+        {
+          "qty": 3,
+          "name": "Unsparing Boltcaster",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tdm",
+          "number": "130",
+          "condition": "NM",
+          "scryfall_id": "204f5e5e-d87f-4aee-84e3-28afe8e21591"
+        },
+        {
+          "qty": 2,
+          "name": "Vengeful Possession",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "dsk",
+          "number": "162",
+          "condition": "NM",
+          "scryfall_id": "d6918d50-a4c3-40d8-9480-343f14773a69"
+        },
+        {
+          "qty": 3,
+          "name": "Volt Charge",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "one",
+          "number": "155",
+          "condition": "NM",
+          "scryfall_id": "73d74045-cc9b-4b01-bc5f-0f2eb4b01580"
+        },
+        {
+          "qty": 3,
+          "name": "War Balloon",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "tla",
+          "number": "159",
+          "condition": "NM",
+          "scryfall_id": "6829b20d-c2fa-41a6-89ca-f21c522d8866"
         }
       ]
     }

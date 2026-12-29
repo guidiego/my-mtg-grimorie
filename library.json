@@ -1,13 +1,14 @@
 {
   "format": "grimoire/1",
-  "name": "shocks example",
-  "revision": 1,
-  "digest": "sha256:2463409be6e297d77abc0047997c0b68cdac73b483cc7026e80110f0c45f6553",
-  "updated_at": "2026-12-29T15:00:23+00:00",
+  "name": "my-mtg-grimorie",
+  "revision": 3,
+  "digest": "sha256:a3a248166581c5fe3bc6493f2bb34ae67de9693e8b02789abb287de92bd5baf0",
+  "updated_at": "2026-12-29T15:46:07+00:00",
+  "history": [
+    "sha256:2463409be6e297d77abc0047997c0b68cdac73b483cc7026e80110f0c45f6553",
+    "sha256:eae2b5ac7ece24f1aaef56eaf7c1833577b6f59f012ba9605eb93692c958d4af"
+  ],
   "files": [
-    "containers/izzet-phoenix.grimoire",
-    "containers/rakdos-midrange.grimoire",
-    "containers/temur-rhinos.grimoire",
-    "containers/trade-binder.grimoire"
+    "containers/red-mv1-3.grimoire"
   ]
 }

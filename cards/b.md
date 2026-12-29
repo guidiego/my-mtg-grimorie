@@ -4,15 +4,178 @@
 
 [Back to the index](../README.md)
 
-## Blood Crypt
+## Barbed Batterfist
+
+1 owned
+
+- 1x ONE 121 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L91)
+
+## Battle-Scarred Goblin
+
+1 owned
+
+- 1x LTR 115 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L111)
+
+## Bladegraft Aspirant
+
+1 owned
+
+- 1x ONE 122 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L184)
+
+## Blazing Bomb
 
 2 owned
 
-- 2x RTR 238 nonfoil en → [rakdos-midrange](../containers/rakdos-midrange.grimoire#L4)
+- 2x FIN 130 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L234)
 
-## Breeding Pool
+## Blazing Crescendo
+
+1 owned
+
+- 1x ONE 123 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L93)
+
+## Blindblast
 
 3 owned
 
-- 2x RNA 246 nonfoil en → [temur-rhinos](../containers/temur-rhinos.grimoire#L5)
-- 1x RNA 246 nonfoil ja LP → [trade-binder](../containers/trade-binder.grimoire#L5)
+- 3x WAR 114 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L324)
+
+## Blood Petal Celebrant
+
+4 owned
+
+- 4x INR 144 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L259)
+
+## Bloodmad Vampire
+
+1 owned
+
+- 1x SOI 146 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L186)
+
+## Blooming Blast
+
+1 owned
+
+- 1x BLB 126 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L86)
+
+## Boar-q-pine
+
+4 owned
+
+- 4x TLA 124 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L327)
+
+## Bogardan Lancer
+
+1 owned
+
+- 1x FUT 95 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L87)
+
+## Bombard
+
+2 owned
+
+- 2x EOE 129 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L326)
+
+## Bomber Corps
+
+1 owned
+
+- 1x RVR 102 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L94)
+
+## Bombur, Gentle Dreamer
+
+2 owned
+
+- 2x HOB 88 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L320)
+
+## Book of Mazarbul
+
+1 owned
+
+- 1x LTR 116 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L188)
+
+## Borrowed Hostility
+
+1 owned
+
+- 1x EMN 121 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L21)
+
+## Bothersome Noisemaker
+
+5 owned
+
+- 5x HOB 89 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L262)
+
+## Boulder Dash
+
+1 owned
+
+- 1x ECL 127 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L95)
+
+## Brambleback Brute
+
+1 owned
+
+- 1x ECL 128 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L187)
+
+## Brazen Scourge
+
+3 owned
+
+- 1x FDN 191 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L181)
+- 2x KLD 107† nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L325)
+
+## Breaking of the Fellowship
+
+1 owned
+
+- 1x LTR 117 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L89)
+
+## Breath Weapon
+
+1 owned
+
+- 1x CLB 165 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L182)
+
+## Bronzeplate Boar
+
+1 owned
+
+- 1x NEO 135 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L183)
+
+## Brute Force
+
+3 owned
+
+- 3x PLC 116 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L231)
+
+## Burn Bright
+
+1 owned
+
+- 1x M21 134 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L159)
+
+## Burner Rocket
+
+2 owned
+
+- 1x DFT 114 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L92)
+- 1x DFT 311 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L90)
+
+## Burning Prophet
+
+1 owned
+
+- 1x RVR 104 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L88)
+
+## Burning-Tree Vandal
+
+1 owned
+
+- 1x RNA 94 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L185)
+
+## Burst Lightning
+
+1 owned
+
+- 1x FDN 192 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L22)
