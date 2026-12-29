@@ -8,7 +8,7 @@
 
 1 owned
 
-- 1x INR 201 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L545)
+- 1x INR 201 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L540)
 
 ## Hammerhand
 
@@ -20,7 +20,7 @@
 
 2 owned
 
-- 2x DSK 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L240)
+- 2x DSK 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L237)
 
 ## Hanweir Watchkeep // Bane of Hanweir
 
@@ -38,7 +38,7 @@
 
 1 owned
 
-- 1x NEO 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L712)
+- 1x NEO 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L704)
 
 ## Haste Magic
 
@@ -56,79 +56,79 @@
 
 1 owned
 
-- 1x DFT 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L710)
+- 1x DFT 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L702)
 
 ## Hazardous Blast
 
 1 owned
 
-- 1x ONE 135 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L360)
+- 1x ONE 135 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L355)
 
 ## Hazardroot Herbalist
 
 2 owned
 
-- 2x BLB 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L787)
+- 2x BLB 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L779)
 
 ## Healing Leaves
 
 1 owned
 
-- 1x PLC 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L505)
+- 1x PLC 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L500)
 
 ## Heaped Harvest
 
 2 owned
 
-- 2x BLB 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L788)
+- 2x BLB 175 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L780)
 
 ## Heartfire Immolator
 
 2 owned
 
-- 2x FDN 201 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L253)
+- 2x FDN 201 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L250)
 
 ## Heartstring Puller
 
 2 owned
 
-- 2x FRA 86 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L431)
+- 2x FRA 86 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L426)
 
 ## Heated Argument
 
 2 owned
 
-- 2x SOS 118 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L464)
+- 2x SOS 118 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L459)
 
 ## Heir of the Ancient Fang
 
 1 owned
 
-- 1x NEO 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L669)
+- 1x NEO 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L662)
 
 ## Hemosymbic Mite
 
 2 owned
 
-- 2x EOE 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L584)
+- 2x EOE 190 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L579)
 
 ## Hero of the Games
 
 2 owned
 
-- 2x 2X2 112 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L308)
+- 2x 2X2 112 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L303)
 
 ## Hexbane Tortoise
 
 1 owned
 
-- 1x DMU 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L667)
+- 1x DMU 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L660)
 
 ## Hexgold Slash
 
 2 owned
 
-- 2x ONE 137 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L222)
+- 2x ONE 137 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L221)
 
 ## Hidden Footblade
 
@@ -146,7 +146,7 @@
 
 1 owned
 
-- 1x FIN 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L422)
+- 1x FIN 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L417)
 
 ## Hire a Crew
 
@@ -164,49 +164,49 @@
 
 1 owned
 
-- 1x NEO 192 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L668)
+- 1x NEO 192 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L661)
 
 ## Hoarding Dragon
 
 1 owned
 
-- 1x IMA 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L399)
+- 1x IMA 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L394)
 
 ## Hoarding Recluse
 
 1 owned
 
-- 1x BRO 186 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L711)
+- 1x BRO 186 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L703)
 
 ## Honey Mammoth
 
 4 owned
 
-- 4x IKO 158 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L852)
+- 4x IKO 158 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L843)
 
 ## Honored Dreyleader
 
 2 owned
 
-- 2x BLB 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L789)
+- 2x BLB 178 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L781)
 
 ## Hooting Mandrills
 
 1 owned
 
-- 1x UMA 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L750)
+- 1x UMA 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L742)
 
 ## Horned Sliver
 
 1 owned
 
-- 1x TMP 234 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L670)
+- 1x TMP 234 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L663)
 
 ## Horrid Vigor
 
 2 owned
 
-- 2x DSK 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L623)
+- 2x DSK 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L617)
 
 ## Horrific Assault
 
@@ -218,13 +218,13 @@
 
 2 owned
 
-- 2x DSK 185 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L622)
+- 2x DSK 185 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L616)
 
 ## How to Start a Riot
 
 6 owned
 
-- 6x TLA 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L309)
+- 6x TLA 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L304)
 
 ## HULK SMASH!
 
@@ -242,25 +242,25 @@
 
 4 owned
 
-- 4x IKO 160 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L626)
+- 4x IKO 160 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L620)
 
 ## Hungry Graffalon
 
 1 owned
 
-- 1x SOS 151 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L696)
+- 1x SOS 151 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L688)
 
 ## Hunter's Talent
 
 1 owned
 
-- 1x BLB 179 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L570)
+- 1x BLB 179 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L565)
 
 ## Hurler Cyclops
 
 1 owned
 
-- 1x DMU 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L398)
+- 1x DMU 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L393)
 
 ## Hurloon Battle Hymn
 
@@ -272,16 +272,16 @@
 
 2 owned
 
-- 2x MSH 137 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L229)
+- 2x MSH 137 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L227)
 
 ## Hydra Trainer
 
 2 owned
 
-- 2x MH3 159 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L621)
+- 2x MH3 159 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L615)
 
 ## Hyrax Tower Scout
 
 2 owned
 
-- 2x THB 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L786)
+- 2x THB 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L778)

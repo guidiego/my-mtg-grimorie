@@ -20,7 +20,7 @@
 
 2 owned
 
-- 2x TDM 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L254)
+- 2x TDM 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L251)
 
 ## Jessica Jones, Private Eye
 
@@ -32,10 +32,10 @@
 
 3 owned
 
-- 3x DFT 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L617)
+- 3x DFT 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L611)
 
 ## Jukai Trainee
 
 1 owned
 
-- 1x NEO 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L542)
+- 1x NEO 196 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L537)

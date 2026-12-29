@@ -203,7 +203,6 @@
 1 Wildfire Howl (BLB) 162 cond:NM id:7392d397-9836-4df2-944d-c930c9566811
 1 Zurgo's Vanguard (TDM) 133 cond:NM id:a1aa3501-5738-4063-a7f4-51d2600b0041
 2 Tidings of War (HOB) 115 cond:NM id:38c16a0a-375e-48cb-9720-dbbc08c603ae
-3 Shock (MKM) 144 cond:NM id:298747bb-eb40-4b58-bb22-4ac2bc1d795c
 3 Brute Force (PLC) 116 cond:NM id:82d43220-1e4e-4b61-9844-51c8bb5dde35
 2 Sarpadian Simulacrum (MH3) 135 cond:NM id:099c65d5-9dd3-41d3-9102-3f6cb30c7b8e
 2 Galvanic Discharge (MH3) 122 cond:NM id:32aa6e33-221f-414c-9b51-850d97a7e051
@@ -225,13 +224,11 @@
 2 Orcish Spy (8ED) 208 cond:NM id:7f3948e0-8597-4927-90ce-affa949e3013
 2 Road Rage (DFT) 145 cond:NM id:fca022de-0c7b-48ea-b3b5-af28987a5070
 4 Drannith Stinger (IKO) 113 cond:NM id:612ee4be-e7a2-423c-a37c-7c6ca97f630e
-2 Coruscation Mage (BLB) 131 cond:NM id:dc2c1de0-6233-469a-be72-a050b97d2c8f
 2 HYDRA Assault Robot (MSH) 137 cond:NM id:e3b23fff-7d3b-4341-b556-82136f8c113b
 6 Smaug's Fury (HOB) 111 cond:NM id:a16f203a-785e-4c78-9410-fb9f8a0ffa01
 7 Óin the Brave (HOB) 106 cond:NM id:9984b9ef-e81c-48f4-aa33-0504171a2d3c
 4 Blood Petal Celebrant (INR) 144 cond:NM id:96db3d95-c0b8-42ff-956c-837f5f9cd40d
 3 Lightning Strike (TLA) 146 cond:NM id:5787b0e0-9469-4a6d-8b81-c992628e28c0
-3 Bothersome Noisemaker (HOB) 89 cond:NM id:cb25b11a-6bf5-4a9a-b60f-d4dcac3816d6
 3 Goblin-town Flunkies (HOB) 100 cond:NM id:ccff7382-8609-494c-aeee-cd1436456dd0
 2 Way of the Pyromancer (FRA) 254 cond:NM id:c1a00020-7c14-4503-a057-5763704bb83e
 2 Eardrum Rattler (FRA) 81 cond:NM id:5f8771f9-8128-4818-a11d-41ea368cf697
@@ -271,9 +268,7 @@
 2 Sunset Strikemaster (TDM) 126 cond:NM id:f8f1a2f2-526d-4b2c-985b-0acfdc21a2ee
 2 Scorching Dragonfire (DSK) 156 cond:NM id:a55f4f37-796a-4b18-a5ee-1d4f711f19b8
 5 Sure Strike (FDN) 209 cond:NM id:5de6a1e4-5c66-43e6-9f2a-2635bdab03f6
-1 Temur Battle Rage (CMM) 264 cond:NM id:375bc646-942e-4bf5-9c71-2c5471828e35
 2 Twin Bolt (TDM) 128 cond:NM id:688d8e93-d071-4089-9ef9-565ac4ae9ae0
-2 Thrill of Possibility (FDN) 210 cond:NM id:882b348c-076b-41d8-b505-063480636669
 2 Towashi Songshaper (NEO) 167 cond:NM id:f7ff9be1-765f-4001-a0ac-39c8099924eb
 2 Take Out the Trash (BLB) 156 cond:NM id:7a1c6f00-af4c-4d35-b682-6c0e759df9a5
 2 Voidpouncer (MH3) 143 cond:NM id:1f9b8532-4f1a-4653-9cbb-befba8169e5a
@@ -606,7 +601,6 @@
 3 Flesh Burrower (DSK) 178 cond:NM id:60499c90-a512-4abb-98eb-0735a7138421
 2 Fowl Strike (MH3) 155 cond:NM id:83b6c7ab-f42f-40d2-9cb6-89291d57e27f
 4 Wary Watchdog (DSK) 206 cond:NM id:25ed97f2-b47e-49b7-9b1a-694c4bbeca3b
-2 Origin of Metalbending (TLA) 187 cond:NM id:25749f9a-260d-4bdc-bd28-429c12faa4a5
 3 Wary Thespian (FDN) 235 cond:NM id:a3d62d04-0974-4cb5-9a35-5e996c6456e2
 2 Nightshade Dryad (MH3) 163 cond:NM id:71f9252d-241f-45ea-9d80-663150963b59
 3 Venomsac Lagac (DFT) 185 cond:NM id:9142b1c9-09d7-42e4-8138-6c15d31f2470
@@ -631,7 +625,6 @@
 3 Goobbue Gardener (FIN) 188 cond:NM id:b7c3544a-5dd5-423e-8a40-ac4803db8adc
 2 Something Worth Saving (FRA) 114 cond:NM id:02ee7817-40af-4fcf-a2df-eb218b669281
 4 Guardian of the Halls (HOB) 127 cond:NM id:4265caec-8c28-44cd-8e6b-90b5af926d3c
-4 Warg Tactics (HOB) 139 cond:NM id:b06d9cee-bb0f-4fe7-ab2a-b55d36461aec
 8 Attercop (HOB) 116 cond:NM id:81263d5d-e402-4813-9458-161112da27ab
 5 Quarrel (HOB) 135 cond:NM id:5900a0b4-aa89-4019-94c9-7e9ea3b4792e
 3 Wargling (HOB) 140 cond:NM id:1ccbf823-846f-4f09-9c67-1deebb5d1d92
@@ -676,7 +669,6 @@
 1 Mona Lisa, Science Geek (TMT) 123 cond:NM id:c2164204-120c-4dff-86ac-46ca9012ccd9
 1 Maze's Mantle (ONE) 174 cond:NM id:bc79106b-9aa2-4add-b9ca-e3c7aafd9821
 1 Novel Nunchaku (TMT) 127 cond:NM id:f37ef012-c566-4d16-acf8-6079244907be
-1 Peregrin Took (LTR) 181 cond:NM id:f5baee8d-88e7-4468-94a9-66ca8e2caf15
 1 Quina, Qu Gourmet (FIN) 194 cond:NM id:4f352b5e-9731-4a8e-b872-db5d3bf32211
 1 Shattered Wings (EOE) 206 cond:NM id:bbece737-bd4f-4dc8-bf5c-f77930246ab1
 1 Scout the Wilderness (DMU) 176 cond:NM id:5ccd67d4-1a22-4378-804d-6e2c93dc4938
@@ -787,7 +779,6 @@
 2 Hazardroot Herbalist (BLB) 174 cond:NM id:e2882982-b3a3-4762-a550-6b82db1038e8
 2 Heaped Harvest (BLB) 175 cond:NM id:3b5349db-0e0a-4b15-886e-0db403ef49cb
 2 Honored Dreyleader (BLB) 178 cond:NM id:bc5ee537-52e1-474a-9326-dfacc2a758ab
-1 Inspiring Call (FDN) 226 cond:NM id:3e241642-5172-4437-b694-f6aa159d5cd9
 3 Kraul Stinger (WAR) 165 cond:NM id:46b88fe9-2450-47ee-ac1e-bbbccbf5684f
 2 Loporrit Scout (FIN) 192 cond:NM id:a182bc66-bfda-4bf5-bd12-3de5dba60945
 2 Mutant Chain Reaction (TMT) 125 cond:NM id:8763e0ee-a48e-424f-8bce-132582d5944b

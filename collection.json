@@ -1,16 +1,17 @@
 {
   "format": "grimoire/1",
   "name": "my-mtg-grimorie",
-  "revision": 7,
-  "digest": "sha256:acc8cba92a2f6659e9e5f30a508cd2f7100013bf976a8a344993bf90a97597f4",
-  "updated_at": "2026-12-29T18:46:37+00:00",
+  "revision": 8,
+  "digest": "sha256:1df30dddc0154425dc51cb4c5076a819233fabef634964267ab24e86bc9bd179",
+  "updated_at": "2026-12-29T18:55:06+00:00",
   "history": [
     "sha256:2463409be6e297d77abc0047997c0b68cdac73b483cc7026e80110f0c45f6553",
     "sha256:eae2b5ac7ece24f1aaef56eaf7c1833577b6f59f012ba9605eb93692c958d4af",
     "sha256:a3a248166581c5fe3bc6493f2bb34ae67de9693e8b02789abb287de92bd5baf0",
     "sha256:920a976c737abdffcbaf37bc767648ed407ad9e7ce5decbe9d9d4778e754f383",
     "sha256:fef81780cd436ef83c4b184742ded2b71a565c0dc5295114de6aade95cc864e8",
-    "sha256:6e9b527722814570d42b123a405cb05c90a0e6ce517e4607722a358604489274"
+    "sha256:6e9b527722814570d42b123a405cb05c90a0e6ce517e4607722a358604489274",
+    "sha256:acc8cba92a2f6659e9e5f30a508cd2f7100013bf976a8a344993bf90a97597f4"
   ],
   "containers": [
     {
@@ -279,7 +280,7 @@
           "scryfall_id": "c47931c9-685d-4b83-8299-bc347224b4e8"
         },
         {
-          "qty": 1,
+          "qty": 3,
           "name": "Coruscation Mage",
           "finish": "nonfoil",
           "lang": "en",
@@ -309,7 +310,7 @@
           "scryfall_id": "50895202-f1a1-4840-a11a-55b78b8b5929"
         },
         {
-          "qty": 2,
+          "qty": 5,
           "name": "Bothersome Noisemaker",
           "finish": "nonfoil",
           "lang": "en",
@@ -319,7 +320,7 @@
           "scryfall_id": "cb25b11a-6bf5-4a9a-b60f-d4dcac3816d6"
         },
         {
-          "qty": 1,
+          "qty": 2,
           "name": "Temur Battle Rage",
           "finish": "nonfoil",
           "lang": "en",
@@ -419,7 +420,7 @@
           "scryfall_id": "cfa6ed13-7bba-40c0-8e0e-4ffd3cea6241"
         },
         {
-          "qty": 1,
+          "qty": 3,
           "name": "Origin of Metalbending",
           "finish": "nonfoil",
           "lang": "en",
@@ -429,7 +430,7 @@
           "scryfall_id": "25749f9a-260d-4bdc-bd28-429c12faa4a5"
         },
         {
-          "qty": 2,
+          "qty": 6,
           "name": "Warg Tactics",
           "finish": "nonfoil",
           "lang": "en",
@@ -479,7 +480,7 @@
           "scryfall_id": "37f79ba7-7b65-4387-b498-f770816ce8dd"
         },
         {
-          "qty": 1,
+          "qty": 2,
           "name": "Inspiring Call",
           "finish": "nonfoil",
           "lang": "en",
@@ -487,6 +488,36 @@
           "number": "226",
           "condition": "NM",
           "scryfall_id": "3e241642-5172-4437-b694-f6aa159d5cd9"
+        },
+        {
+          "qty": 3,
+          "name": "Shock",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "mkm",
+          "number": "144",
+          "condition": "NM",
+          "scryfall_id": "298747bb-eb40-4b58-bb22-4ac2bc1d795c"
+        },
+        {
+          "qty": 2,
+          "name": "Thrill of Possibility",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "fdn",
+          "number": "210",
+          "condition": "NM",
+          "scryfall_id": "882b348c-076b-41d8-b505-063480636669"
+        },
+        {
+          "qty": 1,
+          "name": "Peregrin Took",
+          "finish": "nonfoil",
+          "lang": "en",
+          "set": "ltr",
+          "number": "181",
+          "condition": "NM",
+          "scryfall_id": "f5baee8d-88e7-4468-94a9-66ca8e2caf15"
         }
       ]
     },
@@ -2517,16 +2548,6 @@
         },
         {
           "qty": 3,
-          "name": "Shock",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "mkm",
-          "number": "144",
-          "condition": "NM",
-          "scryfall_id": "298747bb-eb40-4b58-bb22-4ac2bc1d795c"
-        },
-        {
-          "qty": 3,
           "name": "Brute Force",
           "finish": "nonfoil",
           "lang": "en",
@@ -2737,16 +2758,6 @@
         },
         {
           "qty": 2,
-          "name": "Coruscation Mage",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "blb",
-          "number": "131",
-          "condition": "NM",
-          "scryfall_id": "dc2c1de0-6233-469a-be72-a050b97d2c8f"
-        },
-        {
-          "qty": 2,
           "name": "HYDRA Assault Robot",
           "finish": "nonfoil",
           "lang": "en",
@@ -2794,16 +2805,6 @@
           "number": "146",
           "condition": "NM",
           "scryfall_id": "5787b0e0-9469-4a6d-8b81-c992628e28c0"
-        },
-        {
-          "qty": 3,
-          "name": "Bothersome Noisemaker",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "hob",
-          "number": "89",
-          "condition": "NM",
-          "scryfall_id": "cb25b11a-6bf5-4a9a-b60f-d4dcac3816d6"
         },
         {
           "qty": 3,
@@ -3196,16 +3197,6 @@
           "scryfall_id": "5de6a1e4-5c66-43e6-9f2a-2635bdab03f6"
         },
         {
-          "qty": 1,
-          "name": "Temur Battle Rage",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "cmm",
-          "number": "264",
-          "condition": "NM",
-          "scryfall_id": "375bc646-942e-4bf5-9c71-2c5471828e35"
-        },
-        {
           "qty": 2,
           "name": "Twin Bolt",
           "finish": "nonfoil",
@@ -3214,16 +3205,6 @@
           "number": "128",
           "condition": "NM",
           "scryfall_id": "688d8e93-d071-4089-9ef9-565ac4ae9ae0"
-        },
-        {
-          "qty": 2,
-          "name": "Thrill of Possibility",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "fdn",
-          "number": "210",
-          "condition": "NM",
-          "scryfall_id": "882b348c-076b-41d8-b505-063480636669"
         },
         {
           "qty": 2,
@@ -6546,16 +6527,6 @@
           "scryfall_id": "25ed97f2-b47e-49b7-9b1a-694c4bbeca3b"
         },
         {
-          "qty": 2,
-          "name": "Origin of Metalbending",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "tla",
-          "number": "187",
-          "condition": "NM",
-          "scryfall_id": "25749f9a-260d-4bdc-bd28-429c12faa4a5"
-        },
-        {
           "qty": 3,
           "name": "Wary Thespian",
           "finish": "nonfoil",
@@ -6794,16 +6765,6 @@
           "number": "127",
           "condition": "NM",
           "scryfall_id": "4265caec-8c28-44cd-8e6b-90b5af926d3c"
-        },
-        {
-          "qty": 4,
-          "name": "Warg Tactics",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "hob",
-          "number": "139",
-          "condition": "NM",
-          "scryfall_id": "b06d9cee-bb0f-4fe7-ab2a-b55d36461aec"
         },
         {
           "qty": 8,
@@ -7244,16 +7205,6 @@
           "number": "127",
           "condition": "NM",
           "scryfall_id": "f37ef012-c566-4d16-acf8-6079244907be"
-        },
-        {
-          "qty": 1,
-          "name": "Peregrin Took",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "ltr",
-          "number": "181",
-          "condition": "NM",
-          "scryfall_id": "f5baee8d-88e7-4468-94a9-66ca8e2caf15"
         },
         {
           "qty": 1,
@@ -8354,16 +8305,6 @@
           "number": "178",
           "condition": "NM",
           "scryfall_id": "bc5ee537-52e1-474a-9326-dfacc2a758ab"
-        },
-        {
-          "qty": 1,
-          "name": "Inspiring Call",
-          "finish": "nonfoil",
-          "lang": "en",
-          "set": "fdn",
-          "number": "226",
-          "condition": "NM",
-          "scryfall_id": "3e241642-5172-4437-b694-f6aa159d5cd9"
         },
         {
           "qty": 3,

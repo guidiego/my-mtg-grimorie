@@ -8,37 +8,37 @@
 
 2 owned
 
-- 2x BLB 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L592)
+- 2x BLB 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L587)
 
 ## Cackling Prowler
 
 4 owned
 
-- 4x FDN 101 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L811)
+- 4x FDN 101 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L802)
 
 ## Call the Mountain Chocobo
 
 1 owned
 
-- 1x FIN 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L352)
+- 1x FIN 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L347)
 
 ## Canopy Baloth
 
 1 owned
 
-- 1x ZNR 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L704)
+- 1x ZNR 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L696)
 
 ## Careful Cultivation
 
 1 owned
 
-- 1x WOC 122 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L659)
+- 1x WOC 122 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L652)
 
 ## Carnivorous Canopy
 
 1 owned
 
-- 1x ONE 162 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L660)
+- 1x ONE 162 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L653)
 
 ## Cast into the Fire
 
@@ -50,68 +50,68 @@
 
 1 owned
 
-- 1x LRW 157 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L351)
+- 1x LRW 157 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L346)
 
 ## Cathartic Parting
 
 1 owned
 
-- 1x DSK 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L513)
+- 1x DSK 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L508)
 
 ## Cathedral Acolyte
 
 1 owned
 
-- 1x PIP 75 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L512)
+- 1x PIP 75 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L507)
 
 ## Cautious Survivor
 
 1 owned
 
-- 1x DSK 172 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L703)
+- 1x DSK 172 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L695)
 
 ## Centaur Nurturer
 
 2 owned
 
-- 2x WAR 156 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L812)
+- 2x WAR 156 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L803)
 
 ## Chainwhip Cyclops
 
 4 owned
 
-- 1x CLU 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L386)
-- 3x WAR 118 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L468)
+- 1x CLU 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L381)
+- 3x WAR 118 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L463)
 
 ## Champion of Dusan
 
 2 owned
 
-- 2x TDM 137 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L778)
+- 2x TDM 137 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L770)
 
 ## Channeled Dragonfire
 
 3 owned
 
-- 3x TDM 102 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L211)
+- 3x TDM 102 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L210)
 
 ## Chaotic Backlash
 
 1 owned
 
-- 1x EVE 49 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L388)
+- 1x EVE 49 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L383)
 
 ## Child of Thorns
 
 1 owned
 
-- 1x BOK 123 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L504)
+- 1x BOK 123 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L499)
 
 ## Chimney Rabble
 
 1 owned
 
-- 1x ONE 126 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L353)
+- 1x ONE 126 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L348)
 
 ## Choco-Comet
 
@@ -123,13 +123,13 @@
 
 2 owned
 
-- 2x ECL 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L213)
+- 2x ECL 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L212)
 
 ## Cinder Wall
 
 4 owned
 
-- 4x 8ED 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L212)
+- 4x 8ED 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L211)
 
 ## Clamor Shaman
 
@@ -141,7 +141,7 @@
 
 2 owned
 
-- 2x FDC 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L763)
+- 2x FDC 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L755)
 
 ## Clockwork Percussionist
 
@@ -153,26 +153,26 @@
 
 4 owned
 
-- 3x IKO 112 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L469)
-- 1x IKO 291 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L387)
+- 3x IKO 112 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L464)
+- 1x IKO 291 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L382)
 
 ## Coiling Stalker
 
 2 owned
 
-- 2x NEO 346 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L593)
+- 2x NEO 346 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L588)
 
 ## Colossal Dreadmask
 
 1 owned
 
-- 1x MH3 148 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L745)
+- 1x MH3 148 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L737)
 
 ## Combustion Man
 
 2 owned
 
-- 2x TLA 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L466)
+- 2x TLA 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L461)
 
 ## Conduit of Storms // Conduit of Emrakul
 
@@ -184,56 +184,55 @@
 
 1 owned
 
-- 1x ONE 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L662)
+- 1x ONE 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L655)
 
 ## Copper Longlegs
 
 1 owned
 
-- 1x ONE 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L514)
+- 1x ONE 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L509)
 
 ## Coruscation Mage
 
 3 owned
 
-- 1x BLB 131 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L30)
-- 2x BLB 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L228)
+- 3x BLB 131 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L30)
 
 ## Courageous Goblin
 
 2 owned
 
-- 2x FDN 82 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L243)
+- 2x FDN 82 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L240)
 
 ## Courier of Comestibles
 
 1 owned
 
-- 1x TMT 112 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L515)
+- 1x TMT 112 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L510)
 
 ## Crackling Cyclops
 
 4 owned
 
-- 4x FDN 83 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L300)
+- 4x FDN 83 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L295)
 
 ## Crash and Burn
 
 3 owned
 
-- 3x DFT 119 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L433)
+- 3x DFT 119 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L428)
 
 ## Crescent Island Temple
 
 1 owned
 
-- 1x TLA 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L337)
+- 1x TLA 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L332)
 
 ## Crossroads Watcher
 
 1 owned
 
-- 1x ECL 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L661)
+- 1x ECL 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L654)
 
 ## Crushing Pain
 
@@ -245,16 +244,16 @@
 
 1 owned
 
-- 1x DSK 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L658)
+- 1x DSK 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L651)
 
 ## Cunning Maneuver
 
 4 owned
 
-- 4x TLA 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L242)
+- 4x TLA 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L239)
 
 ## Cut Propulsion
 
 3 owned
 
-- 3x EOE 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L299)
+- 3x EOE 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L294)

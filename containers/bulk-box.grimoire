@@ -27,11 +27,11 @@
 2 Dwarven Mauler (HOB) 95 cond:NM id:bd0f0415-43af-4f5d-8999-853c5d42780d
 2 Clockwork Percussionist (DSK) 130 cond:NM id:10986e5a-9fc6-41e2-8352-289328245171
 2 Experimental Synthesizer (NEO) 138 cond:NM id:c47931c9-685d-4b83-8299-bc347224b4e8
-1 Coruscation Mage (BLB) 131 cond:NM id:dc2c1de0-6233-469a-be72-a050b97d2c8f
+3 Coruscation Mage (BLB) 131 cond:NM id:dc2c1de0-6233-469a-be72-a050b97d2c8f
 3 Ragged Short Spear (HOB) 108 cond:NM id:7bf81a8b-52ad-49f5-a3d4-22613cad3a3d
 4 Grab the Prize (DSK) 138 cond:NM id:50895202-f1a1-4840-a11a-55b78b8b5929
-2 Bothersome Noisemaker (HOB) 89 cond:NM id:cb25b11a-6bf5-4a9a-b60f-d4dcac3816d6
-1 Temur Battle Rage (CMM) 264 cond:NM id:375bc646-942e-4bf5-9c71-2c5471828e35
+5 Bothersome Noisemaker (HOB) 89 cond:NM id:cb25b11a-6bf5-4a9a-b60f-d4dcac3816d6
+2 Temur Battle Rage (CMM) 264 cond:NM id:375bc646-942e-4bf5-9c71-2c5471828e35
 2 Fiery Temper (INR) 154 cond:NM id:1d3a3a1d-c393-4a57-8a0e-5907d1722331
 2 Glimpse the Impossible (MH3) 124 cond:NM id:133ad0dd-5b61-4c38-9264-0b0e75b95d95
 1 Seize the Storm (MID) 158 cond:NM id:532e079f-55b7-4b92-b489-aed4d3becae7
@@ -41,10 +41,13 @@
 1 Malevolent Rumble (MH3) 161 cond:NM id:a178cfe8-f9fa-4255-88d0-54a0bed079f5
 1 Nyxborn Hydra (MH3) 164 cond:NM id:902a969e-9f22-4e92-93eb-9d4536ca82e5
 2 Horrific Assault (MH3) 157 cond:NM id:cfa6ed13-7bba-40c0-8e0e-4ffd3cea6241
-1 Origin of Metalbending (TLA) 187 cond:NM id:25749f9a-260d-4bdc-bd28-429c12faa4a5
-2 Warg Tactics (HOB) 139 cond:NM id:b06d9cee-bb0f-4fe7-ab2a-b55d36461aec
+3 Origin of Metalbending (TLA) 187 cond:NM id:25749f9a-260d-4bdc-bd28-429c12faa4a5
+6 Warg Tactics (HOB) 139 cond:NM id:b06d9cee-bb0f-4fe7-ab2a-b55d36461aec
 1 Beast Within (SOC) 263 cond:NM id:2a000bb0-1dc4-4fda-b26d-d89cc8daf930
 1 Evolution Witness (MH3) 151 cond:NM id:4d89283e-9783-4006-9294-4ae0473d2ce6
 1 Peregrin Took (LTR) 315 cond:NM id:fbbdd288-83ec-4be9-b55f-17771fd5ecc4
 2 Eldrazi Repurposer (MH3) 150 cond:NM id:37f79ba7-7b65-4387-b498-f770816ce8dd
-1 Inspiring Call (FDN) 226 cond:NM id:3e241642-5172-4437-b694-f6aa159d5cd9
+2 Inspiring Call (FDN) 226 cond:NM id:3e241642-5172-4437-b694-f6aa159d5cd9
+3 Shock (MKM) 144 cond:NM id:298747bb-eb40-4b58-bb22-4ac2bc1d795c
+2 Thrill of Possibility (FDN) 210 cond:NM id:882b348c-076b-41d8-b505-063480636669
+1 Peregrin Took (LTR) 181 cond:NM id:f5baee8d-88e7-4468-94a9-66ca8e2caf15

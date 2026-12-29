@@ -8,31 +8,31 @@
 
 1 owned
 
-- 1x W17 25 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L644)
+- 1x W17 25 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L637)
 
 ## Oil-Gorger Troll
 
 1 owned
 
-- 1x ONE 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L736)
+- 1x ONE 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L728)
 
 ## Old Fat Spider
 
 3 owned
 
-- 3x HOB 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L846)
+- 3x HOB 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L837)
 
 ## Old Hob, Alleycat Blues
 
 1 owned
 
-- 1x TMT 99 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L382)
+- 1x TMT 99 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L377)
 
 ## Oliphaunt
 
 1 owned
 
-- 1x LTR 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L424)
+- 1x LTR 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L419)
 
 ## Onakke Ogre
 
@@ -44,50 +44,49 @@
 
 2 owned
 
-- 2x RNA 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L590)
+- 2x RNA 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L585)
 
 ## Orbital Plunge
 
 2 owned
 
-- 2x EOE 149 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L448)
+- 2x EOE 149 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L443)
 
 ## Orcish Spy
 
 2 owned
 
-- 2x 8ED 208 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L225)
+- 2x 8ED 208 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L224)
 
 ## Ordinary Bear
 
 5 owned
 
-- 5x HOB 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L805)
+- 5x HOB 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L796)
 
 ## Origin of Metalbending
 
 3 owned
 
-- 1x TLA 187 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L44)
-- 2x TLA 187 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L609)
+- 3x TLA 187 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L44)
 
 ## Orochi Merge-Keeper
 
 1 owned
 
-- 1x NEO 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L537)
+- 1x NEO 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L532)
 
 ## Ostrich-Horse
 
 3 owned
 
-- 3x TLA 188 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L796)
+- 3x TLA 188 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L787)
 
 ## Outlaws' Fury
 
 2 owned
 
-- 2x OTJ 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L311)
+- 2x OTJ 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L306)
 
 ## Outnumber
 

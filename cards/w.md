@@ -8,44 +8,43 @@
 
 2 owned
 
-- 2x MSH 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L842)
+- 2x MSH 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L833)
 
 ## Wall of Vines
 
 2 owned
 
-- 2x M19 210 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L577)
+- 2x M19 210 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L572)
 
 ## Walltop Sentries
 
 3 owned
 
-- 3x TLA 202 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L762)
+- 3x TLA 202 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L754)
 
 ## War Balloon
 
 3 owned
 
-- 3x TLA 159 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L336)
+- 3x TLA 159 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L331)
 
 ## Warbriar Blessing
 
 1 owned
 
-- 1x WOC 137 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L499)
+- 1x WOC 137 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L494)
 
 ## Warg Tactics
 
 6 owned
 
-- 2x HOB 139 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L45)
-- 4x HOB 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L634)
+- 6x HOB 139 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L45)
 
 ## Wargling
 
 3 owned
 
-- 3x HOB 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L637)
+- 3x HOB 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L630)
 
 ## Warlord's Fury
 
@@ -57,13 +56,13 @@
 
 4 owned
 
-- 4x MMQ 226 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L451)
+- 4x MMQ 226 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L446)
 
 ## Warped Tusker
 
 2 owned
 
-- 2x MH3 16 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L858)
+- 2x MH3 16 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L849)
 
 ## Warren Torchmaster
 
@@ -75,32 +74,32 @@
 
 1 owned
 
-- 1x MSC 565 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L693)
+- 1x MSC 565 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L685)
 
 ## Wary Okapi
 
 1 owned
 
-- 1x GRN 149 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L647)
+- 1x GRN 149 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L640)
 
 ## Wary Thespian
 
 4 owned
 
-- 3x FDN 235 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L610)
-- 1x MOM 215 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L524)
+- 3x FDN 235 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L604)
+- 1x MOM 215 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L519)
 
 ## Wary Watchdog
 
 4 owned
 
-- 4x DSK 206 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L608)
+- 4x DSK 206 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L603)
 
 ## Way of the Pyromancer
 
 2 owned
 
-- 2x FRA 254 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L236)
+- 2x FRA 254 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L233)
 
 ## Whiskerquill Scribe
 
@@ -112,19 +111,19 @@
 
 2 owned
 
-- 2x DSK 207 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L833)
+- 2x DSK 207 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L824)
 
 ## Wild Hunger
 
 1 owned
 
-- 1x INR 225 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L690)
+- 1x INR 225 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L682)
 
 ## Wilderland Scrounger
 
 2 owned
 
-- 2x HOB 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L843)
+- 2x HOB 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L834)
 
 ## Wildfire Howl
 
@@ -136,31 +135,31 @@
 
 1 owned
 
-- 1x RAV 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L376)
+- 1x RAV 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L371)
 
 ## Wolfsbane, Highland Hero
 
 1 owned
 
-- 1x MSC 767 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L575)
+- 1x MSC 767 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L570)
 
 ## Wood Elves
 
 1 owned
 
-- 1x HOB 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L645)
+- 1x HOB 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L638)
 
 ## Woolly Loxodon
 
 1 owned
 
-- 1x A25 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L759)
+- 1x A25 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L751)
 
 ## Wrap in Flames
 
 2 owned
 
-- 2x THB 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L461)
+- 2x THB 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L456)
 
 ## Wrath of the Bloodmane
 
@@ -172,10 +171,10 @@
 
 2 owned
 
-- 2x MH3 176 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L832)
+- 2x MH3 176 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L823)
 
 ## Wurmweaver Coil
 
 1 owned
 
-- 1x GPT 99 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L760)
+- 1x GPT 99 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L752)

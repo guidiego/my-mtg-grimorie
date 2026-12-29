@@ -8,19 +8,19 @@
 
 1 owned
 
-- 1x EOE 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L674)
+- 1x EOE 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L667)
 
 ## Lashwhip Predator
 
 1 owned
 
-- 1x EOE 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L751)
+- 1x EOE 195 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L743)
 
 ## Lattice-Blade Mantis
 
 1 owned
 
-- 1x ONE 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L714)
+- 1x ONE 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L706)
 
 ## Laughing Mad
 
@@ -38,19 +38,19 @@
 
 4 owned
 
-- 4x IKO 124 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L480)
+- 4x IKO 124 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L475)
 
 ## Lavacore Elemental
 
 2 owned
 
-- 2x PLC 103 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L285)
+- 2x PLC 103 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L280)
 
 ## Light of Judgment
 
 1 owned
 
-- 1x FIN 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L402)
+- 1x FIN 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L397)
 
 ## Light Up the Stage
 
@@ -70,13 +70,13 @@
 
 - 1x DFT 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L47)
 - 1x MSH 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L61)
-- 3x TLA 146 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L233)
+- 3x TLA 146 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L231)
 
 ## Linebreaker Baloth
 
 1 owned
 
-- 1x DMU 168 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L735)
+- 1x DMU 168 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L727)
 
 ## Lithobraking
 
@@ -88,7 +88,7 @@
 
 2 owned
 
-- 2x HOB 128 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L767)
+- 2x HOB 128 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L759)
 
 ## Living History
 
@@ -100,40 +100,40 @@
 
 1 owned
 
-- 1x MSC 764 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L380)
+- 1x MSC 764 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L375)
 
 ## Llanowar Scout
 
 1 owned
 
-- 1x DOM 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L540)
+- 1x DOM 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L535)
 
 ## Loathsome Chimera
 
 1 owned
 
-- 1x THB 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L675)
+- 1x THB 177 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L668)
 
 ## Longstalk Brawl
 
 1 owned
 
-- 1x BLB 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L493)
+- 1x BLB 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L488)
 
 ## Loporrit Scout
 
 2 owned
 
-- 2x FIN 192 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L792)
+- 2x FIN 192 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L783)
 
 ## Loxodon Surveyor
 
 1 owned
 
-- 1x DFT 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L673)
+- 1x DFT 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L666)
 
 ## Luxurious Libation
 
 2 owned
 
-- 2x SNC 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L583)
+- 2x SNC 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L578)

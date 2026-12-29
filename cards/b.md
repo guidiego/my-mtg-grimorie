@@ -8,31 +8,31 @@
 
 4 owned
 
-- 4x TLA 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L827)
+- 4x TLA 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L818)
 
 ## Bakersbane Duo
 
 2 owned
 
-- 2x BLB 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L599)
+- 2x BLB 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L594)
 
 ## Balamb T-Rexaur
 
 3 owned
 
-- 3x FIN 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L849)
+- 3x FIN 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L840)
 
 ## Baloth Woodcrasher
 
 1 owned
 
-- 1x CMD 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L727)
+- 1x CMD 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L719)
 
 ## Band Together
 
 2 owned
 
-- 2x J22 631 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L777)
+- 2x J22 631 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L769)
 
 ## Barbed Batterfist
 
@@ -44,25 +44,25 @@
 
 2 owned
 
-- 2x FIN 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L776)
+- 2x FIN 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L768)
 
 ## Barret Wallace
 
 1 owned
 
-- 1x FIN 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L347)
+- 1x FIN 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L342)
 
 ## Bashful Beastie
 
 3 owned
 
-- 3x DSK 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L810)
+- 3x DSK 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L801)
 
 ## Basking Broodscale
 
 2 owned
 
-- 2x MH3 145 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L596)
+- 2x MH3 145 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L591)
 
 ## Battle-Scarred Goblin
 
@@ -74,13 +74,13 @@
 
 2 owned
 
-- 2x FDN 78 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L432)
+- 2x FDN 78 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L427)
 
 ## Bearer of Memory
 
 1 owned
 
-- 1x NEO 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L656)
+- 1x NEO 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L649)
 
 ## Beast Within
 
@@ -92,37 +92,37 @@
 
 2 owned
 
-- 2x FDN 100 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L775)
+- 2x FDN 100 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L767)
 
 ## Beastrider Vanguard
 
 2 owned
 
-- 2x DFT 154 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L598)
+- 2x DFT 154 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L593)
 
 ## Bedhead Beastie
 
 4 owned
 
-- 4x DSK 125 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L477)
+- 4x DSK 125 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L472)
 
 ## Beorn, Reluctant Host // Till and Tend
 
 1 owned
 
-- 1x HOB 118 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L742)
+- 1x HOB 118 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L734)
 
 ## Bestow Greatness
 
 5 owned
 
-- 5x DFT 155 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L773)
+- 5x DFT 155 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L765)
 
 ## Bite Down
 
 2 owned
 
-- 2x FDN 212 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L600)
+- 2x FDN 212 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L595)
 
 ## Bladegraft Aspirant
 
@@ -134,13 +134,13 @@
 
 1 owned
 
-- 1x FDN 213 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L654)
+- 1x FDN 213 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L647)
 
 ## Blazing Bomb
 
 2 owned
 
-- 2x FIN 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L210)
+- 2x FIN 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L209)
 
 ## Blazing Crescendo
 
@@ -152,13 +152,13 @@
 
 3 owned
 
-- 3x WAR 114 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L295)
+- 3x WAR 114 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L290)
 
 ## Blood Petal Celebrant
 
 4 owned
 
-- 4x INR 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L232)
+- 4x INR 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L230)
 
 ## Bloodmad Vampire
 
@@ -170,13 +170,13 @@
 
 1 owned
 
-- 1x FUT 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L348)
+- 1x FUT 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L343)
 
 ## Bloom Hulk
 
 1 owned
 
-- 1x WAR 154 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L702)
+- 1x WAR 154 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L694)
 
 ## Blooming Blast
 
@@ -188,7 +188,7 @@
 
 2 owned
 
-- 2x EOE 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L595)
+- 2x EOE 174 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L590)
 
 ## Blossoming Defense
 
@@ -200,7 +200,7 @@
 
 4 owned
 
-- 4x TLA 124 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L298)
+- 4x TLA 124 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L293)
 
 ## Bogardan Lancer
 
@@ -212,13 +212,13 @@
 
 3 owned
 
-- 3x DSK 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L467)
+- 3x DSK 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L462)
 
 ## Bombard
 
 2 owned
 
-- 2x EOE 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L297)
+- 2x EOE 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L292)
 
 ## Bomber Corps
 
@@ -230,13 +230,13 @@
 
 2 owned
 
-- 2x HOB 88 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L291)
+- 2x HOB 88 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L286)
 
 ## Bonds of Mortality
 
 1 owned
 
-- 1x OGW 128 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L510)
+- 1x OGW 128 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L505)
 
 ## Book of Mazarbul
 
@@ -254,26 +254,25 @@
 
 1 owned
 
-- 1x TMT 85 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L349)
+- 1x TMT 85 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L344)
 
 ## Bothersome Noisemaker
 
 5 owned
 
-- 2x HOB 89 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L33)
-- 3x HOB 89 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L234)
+- 5x HOB 89 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L33)
 
 ## Bottle-Cap Blast
 
 1 owned
 
-- 1x PIP 55 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L385)
+- 1x PIP 55 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L380)
 
 ## Boughside Wanderers
 
 5 owned
 
-- 5x HOB 121 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L845)
+- 5x HOB 121 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L836)
 
 ## Boulder Dash
 
@@ -291,44 +290,44 @@
 
 1 owned
 
-- 1x BLB 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L346)
+- 1x BLB 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L341)
 
 ## Brambleguard Veteran
 
 1 owned
 
-- 1x BLB 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L653)
+- 1x BLB 165 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L646)
 
 ## Branchblight Stalker
 
 1 owned
 
-- 1x ONE 160 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L509)
+- 1x ONE 160 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L504)
 
 ## Brandywine Farmer
 
 1 owned
 
-- 1x LTR 155 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L657)
+- 1x LTR 155 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L650)
 
 ## Brazen Scourge
 
 3 owned
 
 - 1x FDN 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L160)
-- 2x KLD 107† nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L296)
+- 2x KLD 107† nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L291)
 
 ## Break Asunder
 
 1 owned
 
-- 1x DMR 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L701)
+- 1x DMR 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L693)
 
 ## Break Down
 
 1 owned
 
-- 1x PIP 74 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L655)
+- 1x PIP 74 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L648)
 
 ## Breaking of the Fellowship
 
@@ -346,13 +345,13 @@
 
 4 owned
 
-- 4x IKO 146 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L809)
+- 4x IKO 146 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L800)
 
 ## Broken Wings
 
 4 owned
 
-- 4x FDN 214 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L774)
+- 4x FDN 214 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L766)
 
 ## Bronzeplate Boar
 
@@ -364,19 +363,19 @@
 
 1 owned
 
-- 1x MID 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L700)
+- 1x MID 173 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L692)
 
 ## Brute Force
 
 3 owned
 
-- 3x PLC 116 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L207)
+- 3x PLC 116 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L206)
 
 ## Bumi Bash
 
 1 owned
 
-- 1x TLA 125 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L350)
+- 1x TLA 125 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L345)
 
 ## Burn Bright
 

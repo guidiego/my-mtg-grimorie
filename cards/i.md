@@ -14,19 +14,19 @@
 
 1 owned
 
-- 1x EOE 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L713)
+- 1x EOE 191 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L705)
 
 ## Ichorspit Basilisk
 
 1 owned
 
-- 1x ONE 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L671)
+- 1x ONE 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L664)
 
 ## Impossible Inferno
 
 2 owned
 
-- 2x DSK 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L471)
+- 2x DSK 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L466)
 
 ## Improvised Club
 
@@ -38,7 +38,7 @@
 
 1 owned
 
-- 1x DMU 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L361)
+- 1x DMU 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L356)
 
 ## Incinerate
 
@@ -51,7 +51,7 @@
 
 2 owned
 
-- 2x FDN 90 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L470)
+- 2x FDN 90 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L465)
 
 ## Incite Hysteria
 
@@ -69,19 +69,19 @@
 
 2 owned
 
-- 2x DSK 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L443)
+- 2x DSK 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L438)
 
 ## Infirmary Healer // Stream of Life
 
 1 owned
 
-- 1x SOS 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L560)
+- 1x SOS 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L555)
 
 ## Inner Struggle
 
 1 owned
 
-- 1x SOI 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L363)
+- 1x SOI 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L358)
 
 ## Inordinate Rage
 
@@ -93,45 +93,44 @@
 
 2 owned
 
-- 2x FRA 109 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L768)
+- 2x FRA 109 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L760)
 
 ## Inspiring Call
 
 2 owned
 
-- 1x FDN 226 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L50)
-- 1x FDN 226 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L790)
+- 2x FDN 226 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L50)
 
 ## Intrepid Stablemaster
 
 1 owned
 
-- 1x OTJ 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L544)
+- 1x OTJ 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L539)
 
 ## Intrepid Tenderfoot
 
 2 owned
 
-- 2x EOE 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L619)
+- 2x EOE 193 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L613)
 
 ## Invading Manticore
 
 3 owned
 
-- 3x WAR 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L479)
+- 3x WAR 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L474)
 
 ## Involuntary Employment
 
 5 owned
 
-- 2x FDN 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L444)
-- 3x SNC 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L442)
+- 2x FDN 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L439)
+- 3x SNC 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L437)
 
 ## Iroas's Blessing
 
 1 owned
 
-- 1x THB 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L362)
+- 1x THB 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L357)
 
 ## Iroh's Demonstration
 
@@ -143,25 +142,25 @@
 
 2 owned
 
-- 2x MSH 138 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L288)
+- 2x MSH 138 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L283)
 
 ## Iron Hills Stalwart
 
 3 owned
 
-- 3x HOB 102 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L462)
+- 3x HOB 102 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L457)
 
 ## Ironhoof Boar
 
 2 owned
 
-- 2x NEO 148 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L478)
+- 2x NEO 148 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L473)
 
 ## Ironshell Beetle
 
 1 owned
 
-- 1x GRN 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L566)
+- 1x GRN 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L561)
 
 ## Item Shopkeep
 
