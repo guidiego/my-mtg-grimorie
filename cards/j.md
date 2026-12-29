@@ -8,22 +8,22 @@
 
 1 owned
 
-- 1x A25 139 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L44)
+- 1x A25 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L44)
 
 ## Jennika's Technique
 
 1 owned
 
-- 1x TMT 93 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L162)
+- 1x TMT 93 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L162)
 
 ## Jeskai Devotee
 
 2 owned
 
-- 2x TDM 110 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L282)
+- 2x TDM 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L282)
 
 ## Jessica Jones, Private Eye
 
 1 owned
 
-- 1x MSH 139 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L165)
+- 1x MSH 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L165)

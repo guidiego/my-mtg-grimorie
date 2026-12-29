@@ -4,8 +4,14 @@
 
 [Back to the index](../README.md)
 
+## Quaketusk Boar
+
+3 owned
+
+- 3x BLB 146 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L496)
+
 ## Quicksilver, Pietro Maximoff
 
 1 owned
 
-- 1x MSC 551 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L157)
+- 1x MSC 551 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L157)

@@ -8,48 +8,66 @@
 
 1 owned
 
-- 1x FIN 143 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L210)
+- 1x FIN 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L210)
 
 ## Lava Coil
 
 1 owned
 
-- 1x 2X2 116 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L65)
+- 1x 2X2 116 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L65)
+
+## Lava Serpent
+
+4 owned
+
+- 4x IKO 124 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L511)
 
 ## Lavacore Elemental
 
 2 owned
 
-- 2x PLC 103 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L314)
+- 2x PLC 103 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L314)
+
+## Light of Judgment
+
+1 owned
+
+- 1x FIN 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L432)
 
 ## Light Up the Stage
 
 1 owned
 
-- 1x DSC 166 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L211)
+- 1x DSC 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L211)
 
 ## Lightning Bolt
 
 1 owned
 
-- 1x FCA 40 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L18)
+- 1x FCA 40 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L18)
 
 ## Lightning Strike
 
 5 owned
 
-- 1x DFT 136 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L57)
-- 1x MSH 142 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L72)
-- 3x TLA 146 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L260)
+- 1x DFT 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L57)
+- 1x MSH 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L72)
+- 3x TLA 146 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L260)
 
 ## Lithobraking
 
 1 owned
 
-- 1x EOE 142 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L212)
+- 1x EOE 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L212)
 
 ## Living History
 
 1 owned
 
-- 1x SOS 121 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L52)
+- 1x SOS 121 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L52)
+
+## Living Lightning, Charged Up
+
+1 owned
+
+- 1x MSC 764 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L410)

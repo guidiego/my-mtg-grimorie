@@ -8,53 +8,114 @@
 
 1 owned
 
-- 1x PIP 59 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L116)
+- 1x PIP 59 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L116)
+
+## Impossible Inferno
+
+2 owned
+
+- 2x DSK 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L502)
 
 ## Improvised Club
 
 1 owned
 
-- 1x HOC 197 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L120)
+- 1x HOC 197 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L120)
+
+## In Thrall to the Pit
+
+1 owned
+
+- 1x DMU 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L391)
 
 ## Incinerate
 
 2 owned
 
-- 1x ICE 194 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L115)
-- 1x MIR 184 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L114)
+- 1x ICE 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L115)
+- 1x MIR 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L114)
+
+## Incinerating Blast
+
+2 owned
+
+- 2x FDN 90 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L501)
 
 ## Incite Hysteria
 
 1 owned
 
-- 1x RAV 132 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L160)
+- 1x RAV 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L160)
 
 ## Incite War
 
 1 owned
 
-- 1x MRD 96 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L171)
+- 1x MRD 96 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L171)
+
+## Infernal Phantom
+
+2 owned
+
+- 2x DSK 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L474)
+
+## Inner Struggle
+
+1 owned
+
+- 1x SOI 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L393)
 
 ## Inordinate Rage
 
 1 owned
 
-- 1x ZNR 144 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L117)
+- 1x ZNR 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L117)
+
+## Invading Manticore
+
+3 owned
+
+- 3x WAR 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L510)
+
+## Involuntary Employment
+
+5 owned
+
+- 2x FDN 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L475)
+- 3x SNC 110 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L473)
+
+## Iroas's Blessing
+
+1 owned
+
+- 1x THB 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L392)
 
 ## Iroh's Demonstration
 
 1 owned
 
-- 1x TLA 141 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L119)
+- 1x TLA 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L119)
 
 ## Iron Fist, Living Weapon
 
 2 owned
 
-- 2x MSH 138 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L317)
+- 2x MSH 138 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L317)
+
+## Iron Hills Stalwart
+
+3 owned
+
+- 3x HOB 102 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L493)
+
+## Ironhoof Boar
+
+2 owned
+
+- 2x NEO 148 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L509)
 
 ## Item Shopkeep
 
 1 owned
 
-- 1x FIN 142 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L118)
+- 1x FIN 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L118)

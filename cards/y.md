@@ -8,4 +8,4 @@
 
 3 owned
 
-- 3x TLA 161 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L308)
+- 3x TLA 161 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L308)

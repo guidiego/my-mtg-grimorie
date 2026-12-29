@@ -8,4 +8,4 @@
 
 7 owned
 
-- 7x HOB 106 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L257)
+- 7x HOB 106 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L257)

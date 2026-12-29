@@ -8,59 +8,89 @@
 
 1 owned
 
-- 1x MSH 140 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L54)
+- 1x MSH 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L54)
+
+## Kami of Industry
+
+1 owned
+
+- 1x NEO 149 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L431)
+
+## Kav Landseeker
+
+3 owned
+
+- 3x EOE 138 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L476)
+
+## Kavaron Skywarden
+
+1 owned
+
+- 1x EOE 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L430)
 
 ## Kavaron Turbodrone
 
 2 owned
 
-- 2x EOE 141 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L340)
+- 2x EOE 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L340)
 
 ## Keldon Marauders
 
 1 owned
 
-- 1x EMA 136 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L123)
+- 1x EMA 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L123)
 
 ## Keldon Overseer
 
 1 owned
 
-- 1x DOM 134 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L207)
+- 1x DOM 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L207)
 
 ## Keldon Strike Team
 
 1 owned
 
-- 1x DMU 136 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L209)
+- 1x DMU 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L209)
 
 ## Kickoff Celebrations
 
 1 owned
 
-- 1x DFT 135 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L122)
+- 1x DFT 135 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L122)
 
 ## Kindle
 
 3 owned
 
-- 2x A25 140 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L283)
-- 1x TMP 184 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L121)
+- 2x A25 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L283)
+- 1x TMP 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L121)
 
 ## Kindlespark Duo
 
 1 owned
 
-- 1x BLB 142 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L208)
+- 1x BLB 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L208)
+
+## Kiora of Fire and Ashes
+
+1 owned
+
+- 1x FRA 247 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L449)
+
+## Kree Sentinel
+
+3 owned
+
+- 3x MSH 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L494)
 
 ## Kuldotha Cackler
 
 1 owned
 
-- 1x ONE 139 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L206)
+- 1x ONE 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L206)
 
 ## Kumano Faces Kakkazan // Etching of Kumano
 
 1 owned
 
-- 1x NEO 152 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L45)
+- 1x NEO 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L45)

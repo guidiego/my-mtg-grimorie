@@ -8,70 +8,82 @@
 
 2 owned
 
-- 2x FRA 81 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L265)
+- 2x FRA 81 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L265)
 
 ## Electrostatic Bolt
 
 1 owned
 
-- 1x MRD 89 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L25)
+- 1x MRD 89 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L25)
 
 ## Electrostatic Field
 
 1 owned
 
-- 1x OTC 164 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L66)
+- 1x OTC 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L66)
 
 ## Electrostatic Infantry
 
 1 owned
 
-- 1x DMU 122 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L103)
+- 1x DMU 122 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L103)
 
 ## Endrider Catalyzer
 
 1 owned
 
-- 1x DFT 124 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L104)
+- 1x DFT 124 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L104)
+
+## Endrider Spikespitter
+
+2 owned
+
+- 2x DFT 125 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L468)
 
 ## Enraged Flamecaster
 
 1 owned
 
-- 1x ECL 135 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L190)
+- 1x ECL 135 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L190)
 
 ## Enraging Licid
 
 2 owned
 
-- 2x TMP 171 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L274)
+- 2x TMP 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L274)
+
+## Equilibrium Adept
+
+2 owned
+
+- 2x TDM 106 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L467)
 
 ## Essence Burn
 
 1 owned
 
-- 1x FRA 369 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L62)
+- 1x FRA 369 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L62)
 
 ## Experimental Synthesizer
 
 2 owned
 
-- 2x NEO 138 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L239)
+- 2x NEO 138 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L239)
 
 ## Explosive Derailment
 
 2 owned
 
-- 2x OTJ 122 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L240)
+- 2x OTJ 122 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L240)
 
 ## Expressive Firedancer
 
 1 owned
 
-- 1x SOS 114 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L51)
+- 1x SOS 114 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L51)
 
 ## Extremis Elite
 
 2 owned
 
-- 2x MSC 763 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L266)
+- 2x MSC 763 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L266)

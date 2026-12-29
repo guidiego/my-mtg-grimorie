@@ -4,14 +4,20 @@
 
 [Back to the index](../README.md)
 
+## Zog, Triceraton Castaway
+
+1 owned
+
+- 1x TMT 111 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L448)
+
 ## Zookeeper Mechan
 
 3 owned
 
-- 3x EOE 170 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L309)
+- 3x EOE 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L309)
 
 ## Zurgo's Vanguard
 
 1 owned
 
-- 1x TDM 133 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L227)
+- 1x TDM 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L227)

@@ -2,13 +2,13 @@
 
 # my-mtg-grimorie
 
-Revision 3 · format `grimoire/1` · [everything as one JSON file](collection.json)
+Revision 5 · format `grimoire/1` · [everything as one JSON file](collection.json)
 
 ## Where the cards are
 
 | Container | Kind | Cards | Proxies |
 |---|---|---:|---:|
-| [Red, mana value 1-3](containers/red-mv1-3.grimoire) | unsorted | 588 | 0 |
+| [To Sell Box](containers/to-sell-box.grimoire) | box | 837 | 0 |
 
 ## Find a card
 

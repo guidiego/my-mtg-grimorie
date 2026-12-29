@@ -8,79 +8,98 @@
 
 1 owned
 
-- 1x PIP 53 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L81)
+- 1x PIP 53 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L81)
 
 ## Act of Treason
 
 4 owned
 
-- 1x JMP 289 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L178)
-- 1x M19 127 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L177)
-- 2x M20 124 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L322)
+- 1x JMP 289 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L178)
+- 1x M19 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L177)
+- 2x M20 124 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L322)
 
 ## Ahn-Crop Invader
 
 3 owned
 
-- 3x WAR 113 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L321)
+- 3x WAR 113 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L321)
 
 ## Akki Blizzard-Herder
 
 1 owned
 
-- 1x BOK 91 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L80)
+- 1x BOK 91 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L80)
 
 ## Akki Drillmaster
 
 2 owned
 
-- 2x SOK 92 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L323)
+- 2x SOK 92 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L323)
 
 ## Akki Ember-Keeper
 
 2 owned
 
-- 2x NEO 130 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L269)
+- 2x NEO 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L269)
 
 ## Akki War Paint
 
 1 owned
 
-- 1x NEO 132 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L20)
+- 1x NEO 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L20)
+
+## Alania's Pathmaker
+
+5 owned
+
+- 5x BLB 123 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L460)
 
 ## Ancestors' Aid
 
 1 owned
 
-- 1x LCI 132 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L85)
+- 1x LCI 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L85)
 
 ## Ancestral Anger
 
 2 owned
 
-- 1x INR 141 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L19)
-- 1x SOS 106 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L8)
+- 1x INR 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L19)
+- 1x SOS 106 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L8)
 
 ## Arc Trail
 
 1 owned
 
-- 1x PCA 39 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L82)
+- 1x PCA 39 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L82)
+
+## Arena Trickster
+
+1 owned
+
+- 1x THB 126 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L375)
 
 ## Arms Dealer
 
 1 owned
 
-- 1x MMQ 172 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L180)
+- 1x MMQ 172 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L180)
+
+## Avalanche Riders
+
+2 owned
+
+- 1x TSB 55 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L374)
+- 1x WC00 jk74 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L373)
 
 ## Axgard Cavalry
 
 1 owned
 
-- 1x FDN 189 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L84)
+- 1x FDN 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L84)
 
 ## Axiom Engraver
 
 1 owned
 
-- 1x ONE 120 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L83)
+- 1x ONE 120 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L83)

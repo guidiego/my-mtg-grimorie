@@ -8,64 +8,94 @@
 
 1 owned
 
-- 1x 2X2 106 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L101)
+- 1x 2X2 106 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L101)
 
 ## Dead // Gone
 
 1 owned
 
-- 1x TSR 161 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L99)
+- 1x TSR 161 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L99)
 
 ## Deadeye Duelist
 
 1 owned
 
-- 1x OTJ 119 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L102)
+- 1x OTJ 119 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L102)
+
+## Debris Field Crusher
+
+1 owned
+
+- 1x EOE 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L419)
+
+## Demolish
+
+3 owned
+
+- 3x RVR 106 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L466)
 
 ## Deserter's Disciple
 
 4 owned
 
-- 4x TLA 131 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L273)
+- 4x TLA 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L273)
 
 ## Devoted Duelist
 
 1 owned
 
-- 1x TDM 104 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L56)
+- 1x TDM 104 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L56)
 
 ## Disintegrate
 
 1 owned
 
-- 1x 5ED 219 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L68)
+- 1x 5ED 219 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L68)
+
+## Diversion Specialist
+
+2 owned
+
+- 2x DSK 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L465)
 
 ## Dori, Bearer of Friends
 
 7 owned
 
-- 7x HOB 94 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L315)
+- 7x HOB 94 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L315)
+
+## Dracosaur Auxiliary
+
+1 owned
+
+- 1x DFT 122 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L450)
 
 ## Dragon Fodder
 
 2 owned
 
-- 2x MM3 93 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L272)
+- 2x MM3 93 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L272)
+
+## Dragon Trainer
+
+1 owned
+
+- 1x FDN 84 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L420)
 
 ## Drannith Stinger
 
 4 owned
 
-- 4x IKO 113 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L253)
+- 4x IKO 113 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L253)
 
 ## Drill Too Deep
 
 1 owned
 
-- 1x EOE 133 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L100)
+- 1x EOE 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L100)
 
 ## Dwarven Mauler
 
 2 owned
 
-- 2x HOB 95 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L229)
+- 2x HOB 95 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L229)

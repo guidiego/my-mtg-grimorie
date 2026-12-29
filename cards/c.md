@@ -4,86 +4,142 @@
 
 [Back to the index](../README.md)
 
+## Call the Mountain Chocobo
+
+1 owned
+
+- 1x FIN 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L382)
+
 ## Cast into the Fire
 
 1 owned
 
-- 1x LTR 118 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L98)
+- 1x LTR 118 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L98)
+
+## Caterwauling Boggart
+
+1 owned
+
+- 1x LRW 157 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L381)
+
+## Chainwhip Cyclops
+
+4 owned
+
+- 1x CLU 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L416)
+- 3x WAR 118 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L499)
 
 ## Channeled Dragonfire
 
 3 owned
 
-- 3x TDM 102 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L235)
+- 3x TDM 102 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L235)
+
+## Chaotic Backlash
+
+1 owned
+
+- 1x EVE 49 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L418)
+
+## Chimney Rabble
+
+1 owned
+
+- 1x ONE 126 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L383)
 
 ## Choco-Comet
 
 1 owned
 
-- 1x FIN 132 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L97)
+- 1x FIN 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L97)
 
 ## Cinder Strike
 
 2 owned
 
-- 2x ECL 131 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L238)
+- 2x ECL 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L238)
 
 ## Cinder Wall
 
 4 owned
 
-- 4x 8ED 182 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L237)
+- 4x 8ED 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L237)
 
 ## Clamor Shaman
 
 1 owned
 
-- 1x RNA 96 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L149)
+- 1x RNA 96 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L149)
 
 ## Clockwork Percussionist
 
 2 owned
 
-- 2x DSK 130 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L236)
+- 2x DSK 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L236)
+
+## Cloudpiercer
+
+4 owned
+
+- 3x IKO 112 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L500)
+- 1x IKO 291 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L417)
+
+## Combustion Man
+
+2 owned
+
+- 2x TLA 127 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L497)
 
 ## Conduit of Storms // Conduit of Emrakul
 
 1 owned
 
-- 1x INR 150 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L189)
+- 1x INR 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L189)
 
 ## Coruscation Mage
 
 3 owned
 
-- 3x BLB 131 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L254)
+- 3x BLB 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L254)
 
 ## Courageous Goblin
 
 2 owned
 
-- 2x FDN 82 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L271)
+- 2x FDN 82 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L271)
 
 ## Crackling Cyclops
 
 4 owned
 
-- 4x FDN 83 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L329)
+- 4x FDN 83 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L329)
+
+## Crash and Burn
+
+3 owned
+
+- 3x DFT 119 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L464)
+
+## Crescent Island Temple
+
+1 owned
+
+- 1x TLA 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L367)
 
 ## Crushing Pain
 
 1 owned
 
-- 1x PSAL C15 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L96)
+- 1x PSAL C15 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L96)
 
 ## Cunning Maneuver
 
 4 owned
 
-- 4x TLA 130 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L270)
+- 4x TLA 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L270)
 
 ## Cut Propulsion
 
 3 owned
 
-- 3x EOE 130 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L328)
+- 3x EOE 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L328)

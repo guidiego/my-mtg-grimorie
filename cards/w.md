@@ -8,40 +8,58 @@
 
 3 owned
 
-- 3x TLA 159 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L366)
+- 3x TLA 159 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L366)
 
 ## Warlord's Fury
 
 1 owned
 
-- 1x DOM 151 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L12)
+- 1x DOM 151 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L12)
+
+## Warpath
+
+4 owned
+
+- 4x MMQ 226 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L482)
 
 ## Warren Torchmaster
 
 1 owned
 
-- 1x ECL 163 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L147)
+- 1x ECL 163 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L147)
 
 ## Way of the Pyromancer
 
 2 owned
 
-- 2x FRA 254 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L264)
+- 2x FRA 254 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L264)
 
 ## Whiskerquill Scribe
 
 1 owned
 
-- 1x BLB 161 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L146)
+- 1x BLB 161 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L146)
 
 ## Wildfire Howl
 
 1 owned
 
-- 1x BLB 162 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L226)
+- 1x BLB 162 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L226)
+
+## Wojek Embermage
+
+1 owned
+
+- 1x RAV 152 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L406)
+
+## Wrap in Flames
+
+2 owned
+
+- 2x THB 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L492)
 
 ## Wrath of the Bloodmane
 
 1 owned
 
-- 1x FRA 96 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L175)
+- 1x FRA 96 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L175)

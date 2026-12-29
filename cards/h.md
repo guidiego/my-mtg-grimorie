@@ -8,106 +8,142 @@
 
 1 owned
 
-- 1x DMU 129 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L42)
+- 1x DMU 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L42)
 
 ## Hand That Feeds
 
 2 owned
 
-- 2x DSK 139 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L268)
+- 2x DSK 139 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L268)
 
 ## Hanweir Watchkeep // Bane of Hanweir
 
 1 owned
 
-- 1x INR 158 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L203)
+- 1x INR 158 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L203)
 
 ## Happy Hogan, Dauntless Driver
 
 1 owned
 
-- 1x MSC 545 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L17)
+- 1x MSC 545 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L17)
 
 ## Haste Magic
 
 1 owned
 
-- 1x FIN 140 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L112)
+- 1x FIN 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L112)
 
 ## Hawkeye's Bow
 
 1 owned
 
-- 1x MSH 132 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L6)
+- 1x MSH 132 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L6)
+
+## Hazardous Blast
+
+1 owned
+
+- 1x ONE 135 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L390)
 
 ## Heartfire Immolator
 
 2 owned
 
-- 2x FDN 201 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L281)
+- 2x FDN 201 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L281)
+
+## Heartstring Puller
+
+2 owned
+
+- 2x FRA 86 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L462)
+
+## Heated Argument
+
+2 owned
+
+- 2x SOS 118 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L495)
 
 ## Hero of the Games
 
 2 owned
 
-- 2x 2X2 112 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L338)
+- 2x 2X2 112 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L338)
 
 ## Hexgold Slash
 
 2 owned
 
-- 2x ONE 137 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L248)
+- 2x ONE 137 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L248)
 
 ## Hidden Footblade
 
 1 owned
 
-- 1x ACR 34 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L43)
+- 1x ACR 34 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L43)
 
 ## Highway Robbery
 
 1 owned
 
-- 1x OTJ 129 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L113)
+- 1x OTJ 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L113)
+
+## Hill Gigas
+
+1 owned
+
+- 1x FIN 141 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L453)
 
 ## Hire a Crew
 
 1 owned
 
-- 1x MSH 134 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L164)
+- 1x MSH 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L164)
 
 ## Hissing Iguanar
 
 1 owned
 
-- 1x 2X2 113 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L205)
+- 1x 2X2 113 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L205)
+
+## Hoarding Dragon
+
+1 owned
+
+- 1x IMA 134 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L429)
 
 ## How to Start a Riot
 
 6 owned
 
-- 6x TLA 140 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L339)
+- 6x TLA 140 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L339)
 
 ## HULK SMASH!
 
 1 owned
 
-- 1x MSH 135 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L53)
+- 1x MSH 135 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L53)
 
 ## Human Torch, Johnny Storm
 
 1 owned
 
-- 1x MSH 136 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L148)
+- 1x MSH 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L148)
+
+## Hurler Cyclops
+
+1 owned
+
+- 1x DMU 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L428)
 
 ## Hurloon Battle Hymn
 
 1 owned
 
-- 1x DMU 131 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L204)
+- 1x DMU 131 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L204)
 
 ## HYDRA Assault Robot
 
 2 owned
 
-- 2x MSH 137 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L255)
+- 2x MSH 137 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L255)

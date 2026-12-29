@@ -8,40 +8,40 @@
 
 2 owned
 
-- 2x SOI 187 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L361)
+- 2x SOI 187 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L361)
 
 ## Underfoot Underdogs
 
 2 owned
 
-- 2x TDM 129 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L362)
+- 2x TDM 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L362)
 
 ## Unexpected Request
 
 1 owned
 
-- 1x FIN 167 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L176)
+- 1x FIN 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L176)
 
 ## Unholy Heat
 
 1 owned
 
-- 1x MH2 145 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L37)
+- 1x MH2 145 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L37)
 
 ## Unsparing Boltcaster
 
 3 owned
 
-- 3x TDM 130 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L363)
+- 3x TDM 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L363)
 
 ## Unstable Amulet
 
 1 owned
 
-- 1x MH3 142 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L143)
+- 1x MH3 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L143)
 
 ## Unsubtle Mockery
 
 1 owned
 
-- 1x SOS 136 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L166)
+- 1x SOS 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L166)

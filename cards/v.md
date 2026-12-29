@@ -8,77 +8,95 @@
 
 2 owned
 
-- 2x BLB 159 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L318)
+- 2x BLB 159 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L318)
 
 ## Vampires' Vengeance
 
 1 owned
 
-- 1x MOC 289 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L167)
+- 1x MOC 289 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L167)
+
+## Vaultguard Trooper
+
+1 owned
+
+- 1x EOE 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L447)
 
 ## Vengeful Possession
 
 2 owned
 
-- 2x DSK 162 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L364)
+- 2x DSK 162 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L364)
 
 ## Vessel of Volatility
 
 1 owned
 
-- 1x SOI 189 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L144)
+- 1x SOI 189 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L144)
 
 ## Viashino Branchrider
 
 1 owned
 
-- 1x DMU 150 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L38)
+- 1x DMU 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L38)
 
 ## Viashino Sandsprinter
 
 1 owned
 
-- 1x MH1 153 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L225)
+- 1x MH1 153 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L225)
 
 ## Vision of Love
 
 1 owned
 
-- 1x MSH 158 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L71)
+- 1x MSH 158 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L71)
 
 ## Voidpouncer
 
 2 owned
 
-- 2x MH3 143 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L307)
+- 2x MH3 143 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L307)
 
 ## Volcanic Geyser
 
 1 owned
 
-- 1x M21 171 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L145)
+- 1x M21 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L145)
 
 ## Volcanic Villain
 
 2 owned
 
-- 2x MSH 159 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L316)
+- 2x MSH 159 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L316)
 
 ## Voldaren Ambusher
 
 1 owned
 
-- 1x MID 166 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L169)
+- 1x MID 166 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L169)
 
 ## Voldaren Epicure
 
 2 owned
 
-- 1x INR 182 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L13)
-- 1x INR 405 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L9)
+- 1x INR 182 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L13)
+- 1x INR 405 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L9)
 
 ## Volt Charge
 
 3 owned
 
-- 3x ONE 155 nonfoil en NM → [red-mv1-3](../containers/red-mv1-3.grimoire#L365)
+- 3x ONE 155 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L365)
+
+## Vulshok Berserker
+
+1 owned
+
+- 1x DDI 53 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L405)
+
+## Vulshok Splitter
+
+2 owned
+
+- 2x ONE 156 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L491)
