@@ -5,21 +5,13 @@
 1 Maximize Velocity (GRN) 111 cond:NM id:ebb7a2aa-f002-4f05-b9ec-8adee4c65e46
 1 Hawkeye's Bow (MSH) 132 cond:NM id:485be72b-d784-4886-bb3a-48cff8f781c6
 2 Super Speed (MSH) 154 cond:NM id:2aa2e596-e5e0-4c60-8eea-14adda1cdaae
-1 Ancestral Anger (SOS) 106 cond:NM id:6c5a93d6-d4ab-4062-bb3c-1b5330bf15ad
-1 Voldaren Epicure (INR) 405 cond:NM id:1cd8c532-132d-4291-b111-8f1ff6064bf6
-1 Shock (9ED) 220 cond:NM id:ec8b241a-a58e-440a-8591-91dce118bd95
-1 Shock (7ED) 219 cond:NM id:ea653772-a5fe-4416-bef3-fd41133371db
 1 Warlord's Fury (DOM) 151 cond:NM id:0ebd63cf-7e8c-4c8d-844d-98535d5f3039
-1 Voldaren Epicure (INR) 182 cond:NM id:e8fe855c-fe94-4de7-a033-9892a9d6ee0e
 1 Smelt (M19) 158 cond:NM id:9a13293d-89a7-400c-8309-9f62eeb4769c
 1 Goblin Banneret (GRN) 102 cond:NM id:90b3b56c-5236-4319-b17e-5f71143a7906
 1 Frostling (BOK) 103 cond:NM id:53bb08f9-355d-443e-8f08-a20ef7322e78
 1 Happy Hogan, Dauntless Driver (MSC) 545 cond:NM id:4174e5fa-8e28-41c5-ba5c-4ec27b7cd4a3
-1 Lightning Bolt (FCA) 40 cond:NM id:e89794ab-6070-4916-936f-2b42fe41d31b
-1 Ancestral Anger (INR) 141 cond:NM id:eeaca66d-23bd-4e8f-8d4a-c5864dd447be
 1 Akki War Paint (NEO) 132 cond:NM id:f110698e-a343-4eff-ba23-ed7ac5a3f87b
 1 Borrowed Hostility (EMN) 121 cond:NM id:dd91a194-6043-4c2d-afc8-427c38996ef4
-1 Burst Lightning (FDN) 192 cond:NM id:aec5d380-d354-4750-931a-6c91853e2edc
 1 Frantic Scapegoat (MKM) 347 cond:NM id:3ae07b33-dcee-41aa-9886-38336d2aff7a
 1 Frantic Scapegoat (MKM) 126 cond:NM id:eb81e343-7242-44b1-9ce6-1dddd104f764
 1 Electrostatic Bolt (MRD) 89 cond:NM id:c455c8d4-6f20-4dcb-8e82-c2bb70d6bc3e
@@ -27,8 +19,6 @@
 1 Flame Discharge (NEO) 142 cond:NM id:0b44534f-d10c-4754-8585-5fe9db5fd4ea
 1 Frenzied Goblin (A25) 131 cond:NM id:50b95c20-552a-41b9-8e65-bee9019d987f
 1 Firefright Mage (PLC) 99 cond:NM id:a6e1f374-d5fc-4f39-ad2a-2c9dad74efd3
-1 Full Bore (EOE) 135 cond:NM id:cfee64ef-d22d-4024-bc65-59cbd1731d1c
-1 Firebending Lesson (TLA) 138 cond:NM id:fa940e68-010e-4b68-be8a-555d7068f7b4
 1 Fire Nation Cadets (TLA) 134 cond:NM id:1a3a862c-9c9a-41cd-94d1-2d0cff22a6cd
 1 Frost Bite (KHM) 138 cond:NM id:9423318a-c5a8-48d2-92f5-280d15a050a6
 1 Scorched Rusalka (MM3) 110 cond:NM id:c6b9dd6d-e286-41e8-bd9d-0b42daa5c062
@@ -68,7 +58,6 @@
 1 Disintegrate (5ED) 219 cond:NM id:2e1dce58-c0e5-472e-a575-b8d4b5958b3a
 1 Magma Jet (DDL) 22 cond:NM id:b4f4726e-036c-40c1-ba03-d1bb0275c4c6
 1 Pinecone Strike (HOB) 107 cond:NM id:ea174cea-40e5-424e-9734-e39aae6c6b17
-1 Vision of Love (MSH) 158 cond:NM id:5604cee1-a2ea-48ed-88f4-6878bd053fc8
 1 Lightning Strike (MSH) 142 cond:NM id:88b13bc0-da54-4c3b-917c-7c8345a329f5
 1 Smashing Spree (MSC) 555 cond:NM id:1d607221-943f-469b-914b-24b1753a6d2e
 1 Misty Knight, Hero for Hire (MSH) 145 cond:NM id:6b963642-a103-44a0-9eb7-9c3fdde181b7
@@ -88,14 +77,12 @@
 1 Burning Prophet (RVR) 104 cond:NM id:fdc5436b-9655-4fd4-bb1e-9d6a30dfeb81
 1 Breaking of the Fellowship (LTR) 117 cond:NM id:130f60d0-4fac-4e4e-a938-58f3b96e5335
 1 Burner Rocket (DFT) 311 cond:NM id:267c93bd-1313-4c7b-bd6f-91e329932dea
-1 Barbed Batterfist (ONE) 121 cond:NM id:de1d02d1-91dc-47d6-bdbe-87602428abfb
 1 Burner Rocket (DFT) 114 cond:NM id:ecee6509-1103-4ae5-a2e7-0441f5d4a872
 1 Blazing Crescendo (ONE) 123 cond:NM id:d6bfc16a-2871-40a4-b279-636b80491a06
 1 Bomber Corps (RVR) 102 cond:NM id:65078778-8291-43d0-adf0-05e0e7b671d2
 1 Boulder Dash (ECL) 127 cond:NM id:657a2a24-22d1-4bc2-9f22-ed361ae487e3
 1 Crushing Pain (PSAL) C15 cond:NM id:ca6175ba-e96a-48cb-903f-118028ba30ba
 1 Choco-Comet (FIN) 132 cond:NM id:8d8d3903-a7f4-4cd8-8d29-b4a173e4fbb2
-1 Cast into the Fire (LTR) 118 cond:NM id:2ef878cb-27b6-47d8-ad11-bd20529b0e7e
 1 Dead // Gone (TSR) 161 cond:NM id:45b090c7-f1ba-4656-8b51-915fc1876922
 1 Drill Too Deep (EOE) 133 cond:NM id:b9d3b6e8-47c8-49e3-b204-8b659e127bde
 1 Dark-Dweller Oracle (2X2) 106 cond:NM id:bd35664f-b99d-46b6-988e-8f2814b0a854
@@ -110,7 +97,6 @@
 1 Fire Sages (TLA) 136 cond:NM id:71a9fa44-306f-417a-a9d9-991aff95025c
 1 Battle-Scarred Goblin (LTR) 115 cond:NM id:b91859de-1983-4c9c-a9e6-289c7dba1eb4
 1 Haste Magic (FIN) 140 cond:NM id:3af9d100-70ee-4c6c-a762-11a0c4f3ef6f
-1 Highway Robbery (OTJ) 129 cond:NM id:31a88429-9204-4a23-a7a8-babbd6bab79f
 1 Incinerate (MIR) 184 cond:NM id:409b2be8-5bb6-45e0-ab87-ca73b4e3a396
 1 Incinerate (ICE) 194 cond:NM id:9c3f00af-010d-4485-b8b7-47400d99c496
 1 Ian the Reckless (PIP) 59 cond:NM id:4cd46b6a-eb20-4ffa-94e0-47d1d2d46087
@@ -127,17 +113,13 @@
 1 Reverberating Summons (TDM) 117 cond:NM id:1af19ce8-bc0c-420c-9e3b-9059b4df32cb
 1 Reiterating Bolt (MH3) 134 cond:NM id:51f57902-85d1-4c40-b79c-6cffafb4557a
 1 Rig for War (EOE) 156 cond:NM id:3edd0515-dcc4-4cb5-8b54-9c00173d8a6d
-1 Rally at the Hornburg (LTR) 142 cond:NM id:ee7292f7-1c7e-449c-9c52-7584d6a14c2c
 1 Runebound Wolf (INR) 168 cond:NM id:8e220cc1-e13f-48da-b59b-91a556829ea5
 1 Sokenzan Smelter (NEO) 164 cond:NM id:758724f9-93c9-4178-ae40-3fefc75a010e
 1 Skirk Drill Sergeant (LGN) 112 cond:NM id:359b2d1a-4027-46d9-b780-bcac8d60ecdb
 1 Sure Strike (M21) 163 cond:NM id:064a6f1c-a058-4cc8-b467-5dbecb5eeb99
 1 Soulbright Flamekin (A25) 151 cond:NM id:945c52c8-a2c3-4f48-a5c3-2db92011e0cc
-1 Sazacap's Brew (BLB) 151 cond:NM id:6d963080-b3ec-467d-82f7-39db6ecd6bbc
 1 Shrapnel Slinger (ONE) 148 cond:NM id:a6147bdc-4e02-48be-9ab9-c212f70d9194
-1 Sear (ECL) 154 cond:NM id:aeb4612c-758b-4492-ba03-eb6741b4176e
 1 Skycrash (DFT) 146 cond:NM id:87e82be6-d2b4-4c95-8466-477e8c6832e9
-1 Thrill of Possibility (DMU) 148 cond:NM id:25e5dc88-9573-4eaa-bd37-eb0dee4add03
 1 Thunder Salvo (OTJ) 150 cond:NM id:a0bf0ea9-0929-4d33-815a-6df29c399e7e
 1 Tempered in Solitude (NEO) 165 cond:NM id:2cfd0693-6dba-4c0d-8c42-859d7bf38c40
 1 Unstable Amulet (MH3) 142 cond:NM id:9d9949f5-8d6c-4ea9-b203-99e8a57a6c60
@@ -147,7 +129,6 @@
 1 Warren Torchmaster (ECL) 163 cond:NM id:8f067a14-6667-4acf-b33d-e1149188a84d
 1 Human Torch, Johnny Storm (MSH) 136 cond:NM id:8f8659f6-a793-4edc-8401-d9126840c1c2
 1 Clamor Shaman (RNA) 96 cond:NM id:b3f073d7-f60a-44c1-aec9-cf42bbdb3153
-1 Guttersnipe (LTC) 220 cond:NM id:d1ade999-a59c-4594-a787-b68fbf90bbb2
 1 Shinka Gatekeeper (BOK) 117 cond:NM id:8fdaf49b-9524-4824-807e-c40fcb381742
 1 Onakke Ogre (M21) 155 cond:NM id:76e42d07-57d9-4de4-8d41-eb42dd1573ed
 1 Ghitu Journeymage (DOM) 126 cond:NM id:e4360bc9-76f0-4e82-8968-4c6c62a35ed1
@@ -165,13 +146,11 @@
 1 Jessica Jones, Private Eye (MSH) 139 cond:NM id:b48278fd-1d95-4ad6-9a51-f1c5a2ab9f4b
 1 Unsubtle Mockery (SOS) 136 cond:NM id:2b7cb1a3-761e-470e-a164-6e29dd9448cd
 1 Vampires' Vengeance (MOC) 289 cond:NM id:bdcfd9ee-9553-4080-a25c-d3552ddc7e82
-1 Fiery Temper (C19) 142 cond:NM id:fc8282aa-5347-44c7-8397-609aed82bc8c
 1 Voldaren Ambusher (MID) 166 cond:NM id:cceb4303-5d02-45f2-86f8-7e8deb774d58
 1 Neonate's Rush (MID) 151 cond:NM id:dee17e12-e08f-4449-9f49-05f20e0d1670
 1 Incite War (MRD) 96 cond:NM id:ee30527c-0eb1-4b66-9028-1607a960019a
 1 Go-Shintai of Ancient Wars (NEO) 144 cond:NM id:5b915e8d-b972-4ae1-a1c3-74d6623963c8
 1 Gempalm Incinerator (LGN) 94 cond:NM id:2687c311-fd0c-4fe0-bce8-e3f412216796
-1 Tablet of Discovery (SOS) 132 cond:NM id:13059664-a940-4a66-8100-0c90b884bab4
 1 Wrath of the Bloodmane (FRA) 96 cond:NM id:b5b55617-684a-4036-be9b-a3b24fc9cd5a
 1 Unexpected Request (FIN) 167 cond:NM id:0265fd20-a85d-49ce-b338-4c40843a5b18
 1 Act of Treason (M19) 127 cond:NM id:9160dde8-cd77-4967-a5f3-a676376c58f7
@@ -179,7 +158,6 @@
 1 Starke of Rath (TMP) 205 cond:NM id:de398b32-10a3-45aa-9886-76806e1602c6
 1 Arms Dealer (MMQ) 172 cond:NM id:dafea45d-be00-428d-a127-70e6a14efe3f
 1 Brazen Scourge (FDN) 191 cond:NM id:eb84b86c-3276-4fc1-a09d-47de388cb729
-1 Breath Weapon (CLB) 165 cond:NM id:0174e40a-0ef5-4439-91e6-3fc39f482520
 1 Bronzeplate Boar (NEO) 135 cond:NM id:7c8f5da8-13a8-4b39-8ddc-7661892924af
 1 Bladegraft Aspirant (ONE) 122 cond:NM id:2d6cf933-73fe-4e79-8d0b-29dc0f18b25d
 1 Burning-Tree Vandal (RNA) 94 cond:NM id:c5674753-17e4-4e35-a12c-13e1e077ec70
@@ -207,7 +185,6 @@
 1 Keldon Overseer (DOM) 134 cond:NM id:ec66b814-9c47-4d17-8c02-1d9be565c76c
 1 Kindlespark Duo (BLB) 142 cond:NM id:a839fba3-1b66-4dd1-bf43-9b015b44fc81
 1 Keldon Strike Team (DMU) 136 cond:NM id:4af4031e-b14e-4568-b047-b3d470d9b18e
-1 Laughing Mad (FIN) 143 cond:NM id:cd5b9daf-6325-4eb4-a069-4a8cc7807884
 1 Light Up the Stage (DSC) 166 cond:NM id:912b94c9-7200-452d-940f-df0a7cceb377
 1 Lithobraking (EOE) 142 cond:NM id:5a22024c-2c0f-4487-98d1-ee89cf3dba89
 1 Mark of Mutiny (M13) 141 cond:NM id:0b7c6e09-3a14-4cc4-ba6b-f1f45e7d9f2a
@@ -226,17 +203,14 @@
 1 Wildfire Howl (BLB) 162 cond:NM id:7392d397-9836-4df2-944d-c930c9566811
 1 Zurgo's Vanguard (TDM) 133 cond:NM id:a1aa3501-5738-4063-a7f4-51d2600b0041
 2 Tidings of War (HOB) 115 cond:NM id:38c16a0a-375e-48cb-9720-dbbc08c603ae
-2 Dwarven Mauler (HOB) 95 cond:NM id:bd0f0415-43af-4f5d-8999-853c5d42780d
 3 Shock (MKM) 144 cond:NM id:298747bb-eb40-4b58-bb22-4ac2bc1d795c
 3 Brute Force (PLC) 116 cond:NM id:82d43220-1e4e-4b61-9844-51c8bb5dde35
 2 Sarpadian Simulacrum (MH3) 135 cond:NM id:099c65d5-9dd3-41d3-9102-3f6cb30c7b8e
 2 Galvanic Discharge (MH3) 122 cond:NM id:32aa6e33-221f-414c-9b51-850d97a7e051
 2 Blazing Bomb (FIN) 130 cond:NM id:70f47277-ca47-428a-808f-0fb32e820a71
 3 Channeled Dragonfire (TDM) 102 cond:NM id:24204881-690c-4043-8771-20cb93385072
-2 Clockwork Percussionist (DSK) 130 cond:NM id:10986e5a-9fc6-41e2-8352-289328245171
 4 Cinder Wall (8ED) 182 cond:NM id:e9654472-b9b7-48aa-98d3-611807cf6d88
 2 Cinder Strike (ECL) 131 cond:NM id:6fb6faa4-236c-4cae-9140-0981c44d2392
-2 Experimental Synthesizer (NEO) 138 cond:NM id:c47931c9-685d-4b83-8299-bc347224b4e8
 2 Explosive Derailment (OTJ) 122 cond:NM id:f0e3df9c-0a86-4e6f-a3c7-84a883328a3d
 2 Free from Flesh (ONE) 131 cond:NM id:2c83600d-ea4d-4219-8dbb-34c4215a2005
 3 Fanatical Firebrand (FDN) 195 cond:NM id:d1296316-7781-4e98-95e6-7020648be6a5
@@ -251,15 +225,13 @@
 2 Orcish Spy (8ED) 208 cond:NM id:7f3948e0-8597-4927-90ce-affa949e3013
 2 Road Rage (DFT) 145 cond:NM id:fca022de-0c7b-48ea-b3b5-af28987a5070
 4 Drannith Stinger (IKO) 113 cond:NM id:612ee4be-e7a2-423c-a37c-7c6ca97f630e
-3 Coruscation Mage (BLB) 131 cond:NM id:dc2c1de0-6233-469a-be72-a050b97d2c8f
+2 Coruscation Mage (BLB) 131 cond:NM id:dc2c1de0-6233-469a-be72-a050b97d2c8f
 2 HYDRA Assault Robot (MSH) 137 cond:NM id:e3b23fff-7d3b-4341-b556-82136f8c113b
 6 Smaug's Fury (HOB) 111 cond:NM id:a16f203a-785e-4c78-9410-fb9f8a0ffa01
 7 Óin the Brave (HOB) 106 cond:NM id:9984b9ef-e81c-48f4-aa33-0504171a2d3c
-3 Ragged Short Spear (HOB) 108 cond:NM id:7bf81a8b-52ad-49f5-a3d4-22613cad3a3d
 4 Blood Petal Celebrant (INR) 144 cond:NM id:96db3d95-c0b8-42ff-956c-837f5f9cd40d
 3 Lightning Strike (TLA) 146 cond:NM id:5787b0e0-9469-4a6d-8b81-c992628e28c0
-4 Grab the Prize (DSK) 138 cond:NM id:50895202-f1a1-4840-a11a-55b78b8b5929
-5 Bothersome Noisemaker (HOB) 89 cond:NM id:cb25b11a-6bf5-4a9a-b60f-d4dcac3816d6
+3 Bothersome Noisemaker (HOB) 89 cond:NM id:cb25b11a-6bf5-4a9a-b60f-d4dcac3816d6
 3 Goblin-town Flunkies (HOB) 100 cond:NM id:ccff7382-8609-494c-aeee-cd1436456dd0
 2 Way of the Pyromancer (FRA) 254 cond:NM id:c1a00020-7c14-4503-a057-5763704bb83e
 2 Eardrum Rattler (FRA) 81 cond:NM id:5f8771f9-8128-4818-a11d-41ea368cf697
@@ -299,7 +271,7 @@
 2 Sunset Strikemaster (TDM) 126 cond:NM id:f8f1a2f2-526d-4b2c-985b-0acfdc21a2ee
 2 Scorching Dragonfire (DSK) 156 cond:NM id:a55f4f37-796a-4b18-a5ee-1d4f711f19b8
 5 Sure Strike (FDN) 209 cond:NM id:5de6a1e4-5c66-43e6-9f2a-2635bdab03f6
-2 Temur Battle Rage (CMM) 264 cond:NM id:375bc646-942e-4bf5-9c71-2c5471828e35
+1 Temur Battle Rage (CMM) 264 cond:NM id:375bc646-942e-4bf5-9c71-2c5471828e35
 2 Twin Bolt (TDM) 128 cond:NM id:688d8e93-d071-4089-9ef9-565ac4ae9ae0
 2 Thrill of Possibility (FDN) 210 cond:NM id:882b348c-076b-41d8-b505-063480636669
 2 Towashi Songshaper (NEO) 167 cond:NM id:f7ff9be1-765f-4001-a0ac-39c8099924eb
@@ -310,7 +282,6 @@
 2 Solstice Revelations (TLA) 153 cond:NM id:f22ac19f-66fb-4d54-9f09-495a20a29577
 2 Rampaging Classmate (SPE) 16 cond:NM id:58bd0a52-3e71-4059-b1c5-b3b3e3e99cfd
 5 Goblin Gathering (RNA) 104 cond:NM id:147bef05-4497-44d5-9dd6-fb5dc08e78f7
-2 Fiery Temper (INR) 154 cond:NM id:1d3a3a1d-c393-4a57-8a0e-5907d1722331
 2 Lavacore Elemental (PLC) 103 cond:NM id:d6b2f4de-fc41-4e68-8655-577616b10c7e
 7 Dori, Bearer of Friends (HOB) 94 cond:NM id:d2f60ad0-c887-4585-85f8-afcf72fb80d0
 2 Volcanic Villain (MSH) 159 cond:NM id:4f48ba40-9934-40fd-a251-e15a68e772d2
@@ -332,7 +303,6 @@
 2 Frontline War-Rager (EOE) 134 cond:NM id:fa232943-818b-4944-be60-2d80c806bf62
 2 Forgehammer Centurion (ONE) 130 cond:NM id:c4c2c914-e9a7-450b-88d9-8885fe0f6643
 2 Glassworks // Shattered Yard (DSK) 137 cond:NM id:fe32f667-8d9f-4414-913e-256cbc2fbc45
-2 Glimpse the Impossible (MH3) 124 cond:NM id:133ad0dd-5b61-4c38-9264-0b0e75b95d95
 5 Goblin Surprise (FDN) 200 cond:NM id:527dd5d4-5f72-40bb-8a9d-1f5ac3f81e2e
 2 Goblin Boarders (FDN) 87 cond:NM id:4409a063-bf2a-4a49-803e-3ce6bd474353
 2 Hero of the Games (2X2) 112 cond:NM id:9abd74bb-01b8-4382-90d4-0ffc43e5295d
@@ -437,7 +407,6 @@
 1 Rain of Rust (5DN) 76 cond:NM id:13a6ecc6-83c8-408b-8600-687cdb383ca9
 1 Rubblebelt Braggart (MKM) 143 cond:NM id:f90f8691-210a-4bf0-9fc2-fb2efcf057fb
 1 Spawn-Gang Commander (MH3) 140 cond:NM id:ecac9885-6f4e-4413-90dc-c8b44f883357
-1 Seize the Storm (MID) 158 cond:NM id:532e079f-55b7-4b92-b489-aed4d3becae7
 1 Sandworm (FIN) 155 cond:NM id:a6e021da-2397-4ad3-a07b-65c701df531a
 1 Survey the Wreckage (RTR) 107 cond:NM id:a6e750f9-ad86-4d60-98a3-78d11cd52cd1
 1 Skophos Warleader (THB) 154 cond:NM id:59c39c70-8360-4c7c-b5fa-61c42828609a
@@ -526,9 +495,7 @@
 1 Generous Visitor (NEO) 185 cond:NM id:d1066ccd-a932-4d05-98da-11ae4675364e
 1 Get a Leg Up (MKM) 161 cond:NM id:34e61e0f-d0f3-492a-92f1-36f72a91583a
 1 For the Family (SNC) 146 cond:NM id:052be93c-1970-4d05-a3d1-e87a6e51c423
-1 Gene Pollinator (EOE) 186 cond:NM id:ce7a8eec-a029-4ee1-b2d6-405d903d4640
 1 Gran Pulse Ochu (FIN) 189 cond:NM id:4dced21f-478c-4500-9484-af5864dea5cc
-1 Blossoming Defense (ECL) 167 cond:NM id:3cce80d0-b937-4325-a603-1278c110f244
 1 Warbriar Blessing (WOC) 137 cond:NM id:76fd958e-bcc6-4f6d-9566-b6cd875fa6c4
 1 Stocking the Pantry (BLB) 194 cond:NM id:50e95c7b-f0b2-4276-8c5e-4191b7ba35d1
 1 Gift of Strength (THB) 171 cond:NM id:75f5e144-4dd6-441f-b3e2-433aa82bdf7b
@@ -562,9 +529,7 @@
 1 Three Tree Scribe (BLB) 199 cond:NM id:ea2ca1b3-4c1a-4be5-b321-f57db5ff0528
 1 Tenderize (TMT) 133 cond:NM id:bc19807b-09e8-4923-abc3-d4bbe8cde5fc
 1 Terrain Elemental (KLD) 272 cond:NM id:32b89e5c-ffb4-406f-99d1-ec2797aca061
-1 Troublemaker Ouphe (WOE) 194 cond:NM id:7f7b2fc0-d3f6-4c4d-a163-986a372e5b12
 1 Titanic Growth (M20) 343 cond:NM id:0db41405-87a2-4a91-97f4-a8af2ffe8313
-1 Malevolent Rumble (MH3) 161 cond:NM id:a178cfe8-f9fa-4255-88d0-54a0bed079f5
 1 Saved by the Shell (TMT) 132 cond:NM id:f6314c7f-41dc-4bbd-99db-3a8a1d2977b2
 1 Setessan Skirmisher (THB) 200 cond:NM id:46739993-6afe-428d-bf63-b57649e38a65
 1 Surly Farrier (ECL) 196 cond:NM id:056f7f51-18a9-4d80-8928-decaf4d12c0d
@@ -603,7 +568,6 @@
 1 Rabid Bite (BLB) 394 cond:NM id:53a73200-b798-4bfd-a431-8b94e17b70be
 1 Petalmane Baku (BOK) 139 cond:NM id:7c7ba032-66d6-41bd-af4f-9853b031a474
 1 Hunter's Talent (BLB) 179 cond:NM id:e9a31863-9649-4a4f-99e4-c93729938bd7
-1 Nyxborn Hydra (MH3) 164 cond:NM id:902a969e-9f22-4e92-93eb-9d4536ca82e5
 1 Staggering Size (LCI) 214 cond:NM id:e34c4946-6c21-4ae1-9595-35933d38da52
 1 Squirrel Sovereign (BLC) 240 cond:NM id:b4356e13-655b-40b8-ad08-4e28b7464a3c
 1 Sylvan Scrying (10E) 302 cond:NM id:fafa5aac-d4b6-47c8-b148-3077e2077e53
@@ -618,7 +582,6 @@
 2 Meltstrider's Gear (EOE) 198 cond:NM id:d75629cb-91e2-46fa-9c80-6feb29e1ceb8
 2 Luxurious Libation (SNC) 152 cond:NM id:b3e0e818-db6a-453a-a1f0-a7fade6509d3
 2 Hemosymbic Mite (EOE) 190 cond:NM id:c14137a4-2d44-444c-ad50-e2edf9380571
-2 Horrific Assault (MH3) 157 cond:NM id:cfa6ed13-7bba-40c0-8e0e-4ffd3cea6241
 2 Fang of Shigeki (NEO) 183 cond:NM id:2dd0fef1-209f-4de5-a736-8f9bca2faa0a
 4 Almighty Brushwagg (IKO) 143 cond:NM id:71f2b7ac-8742-468d-b6a3-87881cb522ff
 2 Ankle Biter (OTJ) 153 cond:NM id:424972d6-3b2c-449b-b786-749a77020fa1
@@ -643,7 +606,7 @@
 3 Flesh Burrower (DSK) 178 cond:NM id:60499c90-a512-4abb-98eb-0735a7138421
 2 Fowl Strike (MH3) 155 cond:NM id:83b6c7ab-f42f-40d2-9cb6-89291d57e27f
 4 Wary Watchdog (DSK) 206 cond:NM id:25ed97f2-b47e-49b7-9b1a-694c4bbeca3b
-3 Origin of Metalbending (TLA) 187 cond:NM id:25749f9a-260d-4bdc-bd28-429c12faa4a5
+2 Origin of Metalbending (TLA) 187 cond:NM id:25749f9a-260d-4bdc-bd28-429c12faa4a5
 3 Wary Thespian (FDN) 235 cond:NM id:a3d62d04-0974-4cb5-9a35-5e996c6456e2
 2 Nightshade Dryad (MH3) 163 cond:NM id:71f9252d-241f-45ea-9d80-663150963b59
 3 Venomsac Lagac (DFT) 185 cond:NM id:9142b1c9-09d7-42e4-8138-6c15d31f2470
@@ -668,7 +631,7 @@
 3 Goobbue Gardener (FIN) 188 cond:NM id:b7c3544a-5dd5-423e-8a40-ac4803db8adc
 2 Something Worth Saving (FRA) 114 cond:NM id:02ee7817-40af-4fcf-a2df-eb218b669281
 4 Guardian of the Halls (HOB) 127 cond:NM id:4265caec-8c28-44cd-8e6b-90b5af926d3c
-6 Warg Tactics (HOB) 139 cond:NM id:b06d9cee-bb0f-4fe7-ab2a-b55d36461aec
+4 Warg Tactics (HOB) 139 cond:NM id:b06d9cee-bb0f-4fe7-ab2a-b55d36461aec
 8 Attercop (HOB) 116 cond:NM id:81263d5d-e402-4813-9458-161112da27ab
 5 Quarrel (HOB) 135 cond:NM id:5900a0b4-aa89-4019-94c9-7e9ea3b4792e
 3 Wargling (HOB) 140 cond:NM id:1ccbf823-846f-4f09-9c67-1deebb5d1d92
@@ -688,7 +651,6 @@
 1 Adaptive Sporesinger (ONE) 157 cond:NM id:3db6d202-9c6f-4485-9224-173b23de7054
 1 Ainok Artillerist (DTK) 171 cond:NM id:3a4c8964-06e4-4a24-9a7e-9cac0fb8518e
 1 Brambleguard Veteran (BLB) 165 cond:NM id:bac9f6f8-6797-4580-9fc4-9a825872e017
-1 Beast Within (SOC) 263 cond:NM id:2a000bb0-1dc4-4fda-b26d-d89cc8daf930
 1 Blanchwood Armor (FDN) 213 cond:NM id:1fd7ec1a-dafa-42ca-bc25-f6848fb03f60
 1 Break Down (PIP) 74 cond:NM id:3389f9d7-b8ae-4c51-90f9-b6385517914a
 1 Bearer of Memory (NEO) 174 cond:NM id:540ba70a-bea8-4512-83ba-92dab6d25b52
@@ -698,7 +660,6 @@
 1 Carnivorous Canopy (ONE) 162 cond:NM id:7b43ba43-f7ae-4e00-b797-2360c3ccd839
 1 Crossroads Watcher (ECL) 173 cond:NM id:6d62fcbb-f1a0-46ce-a4af-2a33bcc3ac8e
 1 Contagious Vorrac (ONE) 164 cond:NM id:18af2c85-e58f-4043-99d3-e90121348aca
-1 Evolution Witness (MH3) 151 cond:NM id:4d89283e-9783-4006-9294-4ae0473d2ce6
 1 Ember Weaver (A25) 169 cond:NM id:b3215b51-01df-4670-994d-b4d7a57b80f8
 1 Fear of Exposure (DSK) 177 cond:NM id:93bb4abc-5af1-4cf5-919b-244b6a36f8ec
 1 Grow from the Ashes (FDN) 225 cond:NM id:42525f8a-aee7-4811-8f05-471b559c2c4a
@@ -715,7 +676,6 @@
 1 Mona Lisa, Science Geek (TMT) 123 cond:NM id:c2164204-120c-4dff-86ac-46ca9012ccd9
 1 Maze's Mantle (ONE) 174 cond:NM id:bc79106b-9aa2-4add-b9ca-e3c7aafd9821
 1 Novel Nunchaku (TMT) 127 cond:NM id:f37ef012-c566-4d16-acf8-6079244907be
-1 Peregrin Took (LTR) 315 cond:NM id:fbbdd288-83ec-4be9-b55f-17771fd5ecc4
 1 Peregrin Took (LTR) 181 cond:NM id:f5baee8d-88e7-4468-94a9-66ca8e2caf15
 1 Quina, Qu Gourmet (FIN) 194 cond:NM id:4f352b5e-9731-4a8e-b872-db5d3bf32211
 1 Shattered Wings (EOE) 206 cond:NM id:bbece737-bd4f-4dc8-bf5c-f77930246ab1
@@ -819,7 +779,6 @@
 2 Diplomatic Relations (EOE) 177 cond:NM id:e0a104c5-61fb-4733-97ab-a31a15a49443
 2 Defiant Survivor (DSK) 175 cond:NM id:327772f3-5a87-47af-9308-c1119ad2711d
 4 Excavation Mole (IKO) 150 cond:NM id:3a1712dc-8f4c-407f-83ea-3a1c59c437d1
-2 Eldrazi Repurposer (MH3) 150 cond:NM id:37f79ba7-7b65-4387-b498-f770816ce8dd
 2 Eager Trufflesnout (FDN) 102 cond:NM id:a6e8433d-eb2a-43d1-b59b-7d70ff97c8e7
 2 Frantic Strength (DSK) 179 cond:NM id:bbd9d35d-7fd0-4193-9f7e-b8a59fae4ac5
 2 Grasping Longneck (DSK) 180 cond:NM id:7fddcd48-3efe-4b56-9d69-9659b3dc6021
@@ -828,7 +787,7 @@
 2 Hazardroot Herbalist (BLB) 174 cond:NM id:e2882982-b3a3-4762-a550-6b82db1038e8
 2 Heaped Harvest (BLB) 175 cond:NM id:3b5349db-0e0a-4b15-886e-0db403ef49cb
 2 Honored Dreyleader (BLB) 178 cond:NM id:bc5ee537-52e1-474a-9326-dfacc2a758ab
-2 Inspiring Call (FDN) 226 cond:NM id:3e241642-5172-4437-b694-f6aa159d5cd9
+1 Inspiring Call (FDN) 226 cond:NM id:3e241642-5172-4437-b694-f6aa159d5cd9
 3 Kraul Stinger (WAR) 165 cond:NM id:46b88fe9-2450-47ee-ac1e-bbbccbf5684f
 2 Loporrit Scout (FIN) 192 cond:NM id:a182bc66-bfda-4bf5-bd12-3de5dba60945
 2 Mutant Chain Reaction (TMT) 125 cond:NM id:8763e0ee-a48e-424f-8bce-132582d5944b

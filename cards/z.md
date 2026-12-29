@@ -8,22 +8,22 @@
 
 1 owned
 
-- 1x TMT 111 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L448)
+- 1x TMT 111 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L417)
 
 ## Zoo Escapees
 
 1 owned
 
-- 1x TMT 138 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L598)
+- 1x TMT 138 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L563)
 
 ## Zookeeper Mechan
 
 3 owned
 
-- 3x EOE 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L309)
+- 3x EOE 170 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L281)
 
 ## Zurgo's Vanguard
 
 1 owned
 
-- 1x TDM 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L227)
+- 1x TDM 133 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L204)

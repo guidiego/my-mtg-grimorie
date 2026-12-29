@@ -8,178 +8,178 @@
 
 2 owned
 
-- 2x FDN 102 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L823)
+- 2x FDN 102 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L782)
 
 ## Eardrum Rattler
 
 2 owned
 
-- 2x FRA 81 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L265)
+- 2x FRA 81 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L237)
 
 ## Earthbending Lesson
 
 2 owned
 
-- 2x TLA 176 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L855)
+- 2x TLA 176 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L814)
 
 ## Earthrumbler
 
 1 owned
 
-- 1x DFT 160 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L747)
+- 1x DFT 160 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L707)
 
 ## Edgar, Moonlit Sovereign
 
 2 owned
 
-- 2x FRA 257 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L885)
+- 2x FRA 257 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L844)
 
 ## Efflorescence
 
 2 owned
 
-- 2x SOS 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L809)
+- 2x SOS 144 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L769)
 
 ## Eldrazi Repurposer
 
 2 owned
 
-- 2x MH3 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L822)
+- 2x MH3 150 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L49)
 
 ## Electrostatic Bolt
 
 1 owned
 
-- 1x MRD 89 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L25)
+- 1x MRD 89 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L17)
 
 ## Electrostatic Field
 
 1 owned
 
-- 1x OTC 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L66)
+- 1x OTC 164 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L56)
 
 ## Electrostatic Infantry
 
 1 owned
 
-- 1x DMU 122 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L103)
+- 1x DMU 122 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L90)
 
 ## Elfhame Wurm
 
 1 owned
 
-- 1x DMU 161 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L768)
+- 1x DMU 161 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L728)
 
 ## Elfsworn Giant
 
 2 owned
 
-- 2x FDN 103 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L870)
+- 2x FDN 103 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L829)
 
 ## Elvish Regrower
 
 2 owned
 
-- 2x FDN 104 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L848)
+- 2x FDN 104 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L807)
 
 ## Ember Weaver
 
 1 owned
 
-- 1x A25 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L702)
+- 1x A25 169 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L663)
 
 ## Encroaching Dragonstorm
 
 1 owned
 
-- 1x TDM 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L746)
+- 1x TDM 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L706)
 
 ## Endrider Catalyzer
 
 1 owned
 
-- 1x DFT 124 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L104)
+- 1x DFT 124 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L91)
 
 ## Endrider Spikespitter
 
 2 owned
 
-- 2x DFT 125 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L468)
+- 2x DFT 125 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L437)
 
 ## Enraged Flamecaster
 
 1 owned
 
-- 1x ECL 135 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L190)
+- 1x ECL 135 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L168)
 
 ## Enraging Licid
 
 2 owned
 
-- 2x TMP 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L274)
+- 2x TMP 171 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L246)
 
 ## Environmental Scientist
 
 1 owned
 
-- 1x SOS 147 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L597)
+- 1x SOS 147 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L562)
 
 ## Equilibrium Adept
 
 2 owned
 
-- 2x TDM 106 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L467)
+- 2x TDM 106 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L436)
 
 ## Essence Burn
 
 1 owned
 
-- 1x FRA 369 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L62)
+- 1x FRA 369 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L52)
 
 ## Eumidian Terrabotanist
 
 2 owned
 
-- 2x EOE 180 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L641)
+- 2x EOE 180 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L604)
 
 ## Evolution Witness
 
 1 owned
 
-- 1x MH3 151 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L701)
+- 1x MH3 151 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L47)
 
 ## Excavation Mole
 
 4 owned
 
-- 4x IKO 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L821)
+- 4x IKO 150 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L781)
 
 ## Experimental Synthesizer
 
 2 owned
 
-- 2x NEO 138 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L239)
+- 2x NEO 138 nonfoil en NM → [bulk-box](../containers/bulk-box.grimoire#L29)
 
 ## Explorer's Cache
 
 1 owned
 
-- 1x LCI 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L553)
+- 1x LCI 184 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L520)
 
 ## Explosive Derailment
 
 2 owned
 
-- 2x OTJ 122 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L240)
+- 2x OTJ 122 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L214)
 
 ## Expressive Firedancer
 
 1 owned
 
-- 1x SOS 114 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L51)
+- 1x SOS 114 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L41)
 
 ## Extremis Elite
 
 2 owned
 
-- 2x MSC 763 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L266)
+- 2x MSC 763 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L238)

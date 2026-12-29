@@ -8,58 +8,58 @@
 
 2 owned
 
-- 2x SOI 187 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L361)
+- 2x SOI 187 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L331)
 
 ## Under the Skin
 
 2 owned
 
-- 2x DSK 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L842)
+- 2x DSK 203 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L801)
 
 ## Undercover Skrull
 
 3 owned
 
-- 3x MSH 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L675)
+- 3x MSH 194 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L638)
 
 ## Underfoot Underdogs
 
 2 owned
 
-- 2x TDM 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L362)
+- 2x TDM 129 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L332)
 
 ## Unexpected Request
 
 1 owned
 
-- 1x FIN 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L176)
+- 1x FIN 167 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L155)
 
 ## Unforgiving Aim
 
 1 owned
 
-- 1x ECL 200 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L728)
+- 1x ECL 200 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L688)
 
 ## Unholy Heat
 
 1 owned
 
-- 1x MH2 145 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L37)
+- 1x MH2 145 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L27)
 
 ## Unsparing Boltcaster
 
 3 owned
 
-- 3x TDM 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L363)
+- 3x TDM 130 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L333)
 
 ## Unstable Amulet
 
 1 owned
 
-- 1x MH3 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L143)
+- 1x MH3 142 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L125)
 
 ## Unsubtle Mockery
 
 1 owned
 
-- 1x SOS 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L166)
+- 1x SOS 136 nonfoil en NM → [to-sell-box](../containers/to-sell-box.grimoire#L147)
